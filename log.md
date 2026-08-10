@@ -1,5 +1,18 @@
 # Wiki 操作日志
 
+## [2026-08-10] ingest | 84 篇标注噪声 / 无 gold 可识别性 / 样本高效评测论文
+- 资料路径: `raw/papers/` 新增 84 篇 PDF（1979–2026，跨众包系统、诊断医学统计、计量经济学、弱监督、标签噪声学习、PPI/active testing、LLM-as-Judge 可信度七个社区）
+- 新建概念页 (1): wiki/concepts/annotation-noise-and-pipeline-quality.md —— 七大主题簇 + 全部 84 篇分簇索引表
+- 新建 source 页 (10): dawid-skene-1979-observer-error-rates-em.md, hcomp2013-baba-kashima-statistical-quality-estimation-crowdsourcing.md, 1605.07723-data-programming-creating-large-training-sets-quickly.md, 1711.10160-snorkel-weak-supervision.md, 2607.15455-design-based-supervised-learning-noisy-human-labels.md, 2606.15031-partial-identification-from-llm-prompts.md, 2605.29800-nine-judges-two-effective-votes.md, 2210.06812-crowdlab-consensus-labels-quality-scores.md, 2103.05331-active-testing-sample-efficient-model-evaluation.md, 2408.15204-confidence-driven-inference-llm-annotations.md
+- 更新页面: wiki/concepts/llm-as-judge.md（新增「误差相关性」「rating indeterminacy」「高一致率≠可替代人工标注」三节）、wiki/concepts/evaluation-methodology-foundations.md（新增「参考标签本身的噪声」板块）、wiki/researches/two-stage-annotation-noise-survey.md（交叉链接常驻概念页）、index.md、log.md
+- 关键发现:
+  * **多 judge 投票收益远低于名义值**：Nine Judges 实测 judge 误差相关后，9 个 judge 的 Kish 有效样本量≈2 票；Great Models Think Alike 显示模型越强误差越像。推论：无限 token 买到的是相关重复，不是有效通道数增长
+  * **高一致率不保证下游推断有效**：Confidence-Driven Inference 在 stance 任务 κ=0.57（三设定中最高）下，纯 LLM 的 odds-ratio 估计方向反了、覆盖率 0%
+  * **跨簇收敛的工程判据**：PA-DSL（簇 3）与 active testing/PPI（簇 6）独立地都要求「已知抽样概率的 gold 层」——回顾式、抽检规则未记录的流水线无法使用这整套工具。这为 Argonaut(2015) 的「复核预算里留随机抽检层」提供了理论必要性
+  * **MAR/MNAR 是定义性区分**：抽检只依赖已观测的 (A,x) 是 MAR 不是 MNAR；误标会导致选错整套估计方法
+  * **代理模型「不同」比「更准」值钱**（Active Testing）：随机森林代理评测 ResNet-18 胜过 ResNet 系代理；主动学习采集函数在评测场景反而更差（压制了评测需要的 aleatoric 不确定性）
+- **方法论说明**: 84 篇中 10 篇逐篇通读全文并建 source 页；其余 74 篇在概念页以分簇索引表收录（标题+ID+一句话），描述基于标题与 two-stage-annotation-noise-survey 的引用语境，**未通读全文**，概念页已就此显式标注
+
 ## [2026-07-08] ingest | 5 篇 Rubric 评测/训练论文（HealthBench + RaR + OpenRubrics + Reflect-and-Revise + RubricHub）
 - 资料路径: `raw/papers/2505.08775-healthbench.pdf`, `raw/papers/2507.17746-rubrics-as-rewards.pdf`, `raw/papers/2510.07743-scalable-synthetic-rubric.pdf`, `raw/papers/2510.09030-reflect-and-revise.pdf`, `raw/papers/2601.08430-rubrichub.pdf`
 - 新建 source 页 (5): healthbench.md, rubrics-as-rewards.md, openrubrics.md, reflect-and-revise.md, rubrichub.md
@@ -259,3 +272,11 @@
 - 摘要页: wiki/sources/tts-prism.md
 - 新建页面: wiki/entities/xiaomi.md
 - 更新页面: wiki/concepts/rubric-based-evaluation.md（添加跨模态语音评测章节）, wiki/concepts/llm-as-judge.md（添加语音 Judge 模型段落）, index.md, log.md
+
+## [2026-08-07] research | 两阶段标注噪声建模立论查证
+- 调研页: wiki/researches/two-stage-annotation-noise-survey.md
+- workflow: thesis-verification（六维文献查证 + 三路先验工作猎手 + 三视角对抗评审 + 首席裁定）
+- 裁定: 需换方向。贡献 1（两阶段形式化）被 Baba & Kashima KDD 2013 完整覆盖；贡献 2（无 gold 可识别性）被 Tai & Zhou AoAS 2025 占据且「有向排除性约束」在二值下与 Lu 2010 饱和表观测等价、是空杠杆；贡献 3（LLM 第三通道）操作/理论/经验三层全不成立；贡献 4（实证）是唯一可升级为主贡献者，但需用 provenance 探针重构以打破自证循环
+- 推荐路线: 备选 A「设计-识别格点」——随机化质检可见性 + provenance 探针 gold 子集 + 10% 已知概率随机抽检层
+- 新增 PDF (5): 1605.04481-anchoring-and-agreement-in-syntactic-annotations.pdf, aij2013-turkontrol-pomdp-control-crowdsourcing-workflows.pdf, jmlr2016-spectral-methods-meet-em-optimal-crowdsourcing.pdf, pvldb2015-argonaut-macrotask-crowdsourcing-complex-data-processing.pdf, hcomp2013-baba-kashima-statistical-quality-estimation-crowdsourcing.pdf
+- 更新页面: index.md, log.md
