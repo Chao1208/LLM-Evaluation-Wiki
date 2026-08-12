@@ -2,7 +2,7 @@
 title: "两阶段标注噪声建模立论查证（thesis-verification）"
 type: analysis
 created: 2026-08-07
-updated: 2026-08-10
+updated: 2026-08-12
 tags: [标注噪声, 两阶段流水线, 可识别性, 众包质检, verification-bias, LLM-as-Judge, 立论查证, ICML-2027]
 sources: [dawid-skene-1979-observer-error-rates-em.pdf, hcomp2013-baba-kashima-statistical-quality-estimation-crowdsourcing.pdf, lu-joseph-2010-bayesian-verification-reference-standard-bias.pdf, dendukuri-joseph-2001-bayesian-conditional-dependence-multiple-diagnostic-tests.pdf, 2607.15455-design-based-supervised-learning-noisy-human-labels.pdf, 2606.15031-partial-identification-from-llm-prompts.pdf, 2603.00039-care-confounder-aware-aggregation.pdf, 2601.22336-dependence-aware-label-aggregation-ising.pdf, 2605.29800-nine-judges-two-effective-votes.pdf, 2502.04313-great-models-think-alike.pdf, pvldb2015-argonaut-macrotask-crowdsourcing-complex-data-processing.pdf, 1605.04481-anchoring-and-agreement-in-syntactic-annotations.pdf, aij2013-turkontrol-pomdp-control-crowdsourcing-workflows.pdf, jmlr2016-spectral-methods-meet-em-optimal-crowdsourcing.pdf, 2503.05965-validating-llm-judge-rating-indeterminacy.pdf, 2405.19707-genvideo-demamba-ai-generated-video-detection.pdf]
 ---
@@ -133,11 +133,11 @@ sources: [dawid-skene-1979-observer-error-rates-em.pdf, hcomp2013-baba-kashima-s
 
 ### 维度 6：目标 estimand 与目标会议
 
-**结论：caption 腿的 estimand 存在性本身可疑；ICML 2027 时间线只能外推。**
+**结论：~~caption 腿的 estimand 存在性本身可疑~~ caption 腿的 estimand 可识别性可疑（2026-08-12 更正：原文证的是不可识别，非不存在，详见下表）；ICML 2027 时间线只能外推。**
 
 | 标题 | 年份 | 会议 | ID | 关键假设 | 与我们的差异 |
 |---|---|---|---|---|---|
-| Validating LLM-as-a-Judge Systems under Rating Indeterminacy | 2025 | arXiv | 2503.05965 | 存在 rating indeterminacy 时 $Y^*$ 不是良定义单一潜真值 | 若 caption 腿属此情形，可识别性定理只是在刻画误设模型的伪真参数 |
+| [Validating LLM-as-a-Judge Systems under Rating Indeterminacy](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md) | 2025 | **NeurIPS 2025** | 2503.05965 | ~~存在 rating indeterminacy 时 $Y^*$ 不是良定义单一潜真值~~ **2026-08-12 已核实更正：原文把响应集分布 $\theta^\star$ 明确设为存在的目标参数（*"is our target parameter"*），证的是 Thm 3.1/C.4 $\theta^\star$ 从强制单选数据不可识别（可识别 ⟺ 任务 fully specified）与 Thm C.7 度量不秩一致；全文无存在性证明（`no single`/`single correct`/`one true` 命中 0 次）** | ~~若 caption 腿属此情形，可识别性定理只是在刻画误设模型的伪真参数~~ **改判：若 caption 腿属此情形，问题是 $\theta^\star$ 不可识别，而不是不存在 —— 这留出设计空间（完全指定任务 / 改引出方式可恢复识别），依据见摘要页** |
 | Transparent Human Evaluation for Image Captioning（THumB 1.0） | 2021 | arXiv | 2111.08940 | 分解式人工 caption 评测 | caption 腿协议参考 |
 | CapArena: Benchmarking Detailed Image Captioning in the LLM Era | 2025 | arXiv | 2503.12329 | caption 评测 arena | 同上 |
 | DOCCI: Descriptions of Connected and Contrasting Images | 2024 | arXiv | 2404.19753 | 高质量 caption 数据集 | 同上 |
@@ -316,7 +316,7 @@ Hansen et al.（CSCW 2013, FamilySearch indexing）里 arbitrator 看到双方�
 
 positivity 是否失效，以及失效层的占比。若存在结构性零抽检概率的层，那些层的第二阶段混淆矩阵完全不可识别、任何第三通道都救不回，sharp bounds 宽度由 1/inf π 支配。查法：经验倾向分布的下分位数与零覆盖层的样本占比。
 
-caption 质量判断的 estimand 是否存在。若属 Guerdan et al. 刻画的 rating indeterminacy 情形，Y* 不是良定义的单一潜真值，可识别性定理只是在刻画一个误设模型的伪真参数。查法：在几百条样本上采集允许多选/区间的 response-set 标注，用 Guerdan 的框架或 Chew et al.（arXiv:2604.07591）的方差成分判别法区分 global-truth 与合法变异。结论若不利，就把 caption 腿降级为泛化性展示，estimand 改为 response-set 泛函，主实验全部压在合成视频腿上。
+caption 质量判断的 estimand 是否~~存在~~**可识别**。~~若属 Guerdan et al. 刻画的 rating indeterminacy 情形，Y* 不是良定义的单一潜真值，可识别性定理只是在刻画一个误设模型的伪真参数。~~ **2026-08-12 更正**：查原文（[摘要页](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md)）后改判 —— Guerdan et al. 把响应集分布 $\theta^\star$ 明确设为**存在的**目标参数，证的是它从强制单选数据中**不可识别**（Thm 3.1/C.4：可识别 ⟺ 任务 fully specified）以及强制单选度量与多标签度量**不秩一致**（Thm C.7），**没有做存在性证明**。所以这一未知量应当读作"estimand 是否可识别"，而不是"是否存在"；**这个区别是决定性的：不可识别有设计空间**（完全指定任务、加 Maybe/Tie 选项、改引出方式引出 response-set 都能恢复识别），"不存在"才是无路可走。查法：在几百条样本上采集允许多选/区间的 response-set 标注，用 Guerdan 的框架或 Chew et al.（arXiv:2604.07591）的方差成分判别法区分 global-truth 与合法变异 —— 方向仍成立，但**须注明：Guerdan 原文并未提供任何检测判据**（全文 `hypothesis test`/`statistical test`/`diagnos*` 命中均为 0，它给的恰是不可检测性定理），判据是我们自建的，见 GTbyLLM `specs/03`。结论若不利，就把 caption 腿降级为泛化性展示，estimand 改为 response-set 泛函，主实验全部压在合成视频腿上。
 
 有向 A→Q 与共享潜难度 D 在纯观测数据上是否可辨别。Albert & Dodd 的结论是通道少时不可辨别；我们需要知道在 K≥3、instance-dependent、且有 LLM 通道时是否仍然如此。查法：先做数值可辨别性实验（两个 DGP 各自生成、用对方模型拟合，看似然比与后验能否区分、需要多少样本），再决定是否值得投入证定理。这个实验一周内可以跑完，而它直接决定 A 的定理 (3) 有没有东西可证。
 
@@ -332,7 +332,7 @@ ICML 2027 的具体截止日期与 track 结构。目前只确认地点为南美
 | 我们的抽检机制是 MNAR 还是 MAR | 决定 setting 是否存在 | (A,x)→R 的 AUC + 访谈未记录规则 + provenance 探针直测 | 最高（2 周） |
 | ~~Sato & Miyazawa (LRE 2022) 是否含二次审核阶段~~ **已核实：含 review 阶段** | 若含，贡献 1 在离散类别层也被占满 | 2026-08-10 已查（LREC 2020 全文 + Springer 图注 + 官方代码输入格式） | ~~高~~ **已结：贡献 1 确认被占，猎手 B 概率上调至 85+** |
 | positivity 是否失效及失效层占比 | 决定 sharp bounds 是否平凡地宽 | 经验倾向下分位数 + 零覆盖层占比 | 高 |
-| caption 腿的 estimand 是否存在 | 若属 rating indeterminacy，定理只刻画伪真参数 | response-set 标注 + Guerdan 框架 / Chew 方差成分判别 | 高 |
+| caption 腿的 estimand 是否~~存在~~**可识别** | ~~若属 rating indeterminacy，定理只刻画伪真参数~~ **2026-08-12 更正：若属 rating indeterminacy，$\theta^\star$ 是不可识别（Thm 3.1/C.4）而非不存在——有设计空间** | response-set 标注 + Guerdan 框架 / Chew 方差成分判别（**判据须自建：Guerdan 原文无检测判据**，见 [摘要页](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md) 与 GTbyLLM `specs/03`） | 高 |
 | 有向 A→Q 与共享潜难度 D 是否可辨别 | 直接决定备选 A 的定理 (3) | 数值可辨别性实验（两 DGP 交叉拟合，1 周） | 高 |
 | Hansen et al. (CSCW 2013) 的 arbitrator 机制是否被形式化 | related work 不能下断言 | 2026-08-10 **未获全文**：ACM DL/RG 均 Cloudflare+订阅墙、BYU ScholarsArchive 检索 500、三方 OA 查询均 closed。间接证据（摘要 + 59 篇引文上下文）一致指向 field experiment 式经验对比，无建模痕迹，但**仍不下断言** | 中（转为「联系作者」路径） |
 | LOKI / LongCap-Arena / VELA 标注协议是否含质检结构 | 「为什么不用公开数据」的压力点 | 全文附录 / 联系作者 | 中 |

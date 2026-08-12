@@ -2,7 +2,7 @@
 title: "标注噪声与标注流水线质量"
 type: concept
 created: 2026-08-10
-updated: 2026-08-10
+updated: 2026-08-12
 tags: [标注噪声, 标注流水线, 众包, 可识别性, 核验偏差, 选择性标注, 弱监督, 标签聚合, PPI, 主动测试, LLM-as-Judge]
 sources: [dawid-skene-1979-observer-error-rates-em.pdf, hcomp2013-baba-kashima-statistical-quality-estimation-crowdsourcing.pdf, lu-joseph-2010-bayesian-verification-reference-standard-bias.pdf, dendukuri-joseph-2001-bayesian-conditional-dependence-multiple-diagnostic-tests.pdf, pvldb2015-argonaut-macrotask-crowdsourcing-complex-data-processing.pdf, aij2013-turkontrol-pomdp-control-crowdsourcing-workflows.pdf, jmlr2016-spectral-methods-meet-em-optimal-crowdsourcing.pdf, aistats2012-kim-bayesian-classifier-combination.pdf, icml2019-li-exploiting-worker-correlation-label-aggregation.pdf, ijcai2021-gemalmaz-yin-confirmation-bias-label-aggregation.pdf, 1605.07723-data-programming-creating-large-training-sets-quickly.pdf, 1711.10160-snorkel-weak-supervision.pdf, 2607.15455-design-based-supervised-learning-noisy-human-labels.pdf, 2606.15031-partial-identification-from-llm-prompts.pdf, 2605.29800-nine-judges-two-effective-votes.pdf, 2210.06812-crowdlab-consensus-labels-quality-scores.pdf, 2103.05331-active-testing-sample-efficient-model-evaluation.pdf, 2408.15204-confidence-driven-inference-llm-annotations.pdf]
 ---
@@ -140,13 +140,15 @@ sources: [dawid-skene-1979-observer-error-rates-em.pdf, hcomp2013-baba-kashima-s
 
 推论：**近乎无限的 LLM token 买到的是高度相关的重复，不是有效通道数的增长**。LLM 通道的条件独立性/外生性是待检验的经验命题，而不能作为假设直接使用。
 
-另一条重要结论来自 rating indeterminacy 研究：当任务本身允许多个合法答案时，$Y^*$ 不是良定义的单一潜真值——此时任何「可识别性定理」只是在刻画一个误设模型的伪真参数。这是 caption 质量、开放式回答等主观任务的根本困难。
+另一条重要结论来自 rating indeterminacy 研究：当评分准则允许多个"都对"的解释时，作为目标参数的**响应集分布 $\theta^\star$ 从强制单选（forced-choice）数据中不可识别** —— 强制单选是不可逆的信息压缩，无穷多个 $\theta^\star$ 与同一个观测分布相容（[Validating LLM-as-a-Judge under Rating Indeterminacy](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md) Thm 3.1）。对本页的直接修正：**indeterminacy 不是标注噪声**，它是目标参数的一部分、不该被"消噪"，只有标注误差 $E$ 才该被衰减；把两者混为一谈会导致用 Dawid–Skene 类模型去清理本应保留的合法变异。
+
+> **更正说明（2026-08-12）**：本段此前写作"$Y^*$ 不是良定义的单一潜真值——此时任何「可识别性定理」只是在刻画一个误设模型的伪真参数"。经查原文全文，该表述不准确：原文把 $\theta^\star$ 明确设为**存在的**目标参数，证明的是**不可识别性**与**度量不可比性**，未做存在性证明；且原文既未提出任何校准方法，也未采集任何人类响应集数据（人类侧 $\theta^\star$ 全由扫描参数 $\beta^H$ 逆映射构造）。核验依据见[摘要页「常见误读更正」](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md#常见误读更正本页重点)。
 
 | 论文 | 年份 | 会议/期刊 | 关键点 |
 |---|---|---|---|
 | [Nine Judges, Two Effective Votes](../sources/2605.29800-nine-judges-two-effective-votes.md) | 2026 | arXiv 2605.29800 | 相关误差使 judge 面板有效票数远低于名义数 |
 | Great Models Think Alike | 2025 | arXiv 2502.04313 | CAPA 度量模型间误差相似度，削弱 AI oversight |
-| Validating LLM-as-a-Judge under Rating Indeterminacy | 2025 | arXiv 2503.05965 | $Y^*$ 非良定义时定理只刻画伪真参数 |
+| [Validating LLM-as-a-Judge under Rating Indeterminacy](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md) | 2025 | NeurIPS 2025 / arXiv 2503.05965 | 响应集分布可识别 ⟺ 任务完全指定；indeterminacy 是目标参数而非噪声 |
 | Bridge Human-LLM Judgments | 2025 | arXiv 2508.12792 | 人类与 LLM 判断的桥接 |
 | Efficient Inference with a Noisy LLM Judge | 2026 | arXiv 2601.05420 | 噪声 judge 下的高效推断 |
 | Best Arm Identification with LLM Judges + Limited Human Audit | 2026 | arXiv 2601.21471 | LLM judge + 少量人工审计做模型选择 |

@@ -1,5 +1,23 @@
 # Wiki 操作日志
 
+## [2026-08-12] ingest + 更正 | Validating LLM-as-a-Judge Systems under Rating Indeterminacy（补建摘要页并更正三处二手转述）
+- 资料路径: `raw/papers/2503.05965-validating-llm-judge-rating-indeterminacy.pdf`（早已入库，此前无摘要页）
+- 摘要页: wiki/sources/2503.05965-validating-llm-judge-rating-indeterminacy.md（新建）
+- 更新页面: wiki/concepts/llm-as-judge.md（「Rating Indeterminacy」一节重写并加更正说明）、wiki/concepts/annotation-noise-and-pipeline-quality.md（簇 5 段落 + 索引表条目更正）、wiki/concepts/evaluation-methodology-foundations.md（「Estimand 存在性」段更正，并标明上表三种校准法的真实来源）、index.md、log.md
+- **更正三条二手转述**（核验方式：pymupdf 全文提取 + 关键词命中统计，69 页 v4）:
+  * ❌"提出三种校准法（直接 prompting / 校准网络 / 微调 verifier）" → 原文全文 `calibrat*` 仅 1 次命中且在参考文献（Gao et al. 2411.04424）、`verifier` **0 次**、`fine-tun*` 0 次 / `finetun*` 1 次（QLoRA 参考文献）。误传来源已定位为 wiki/sources/rubric-based-reasoning-data-survey.md 的 P5（LLM-Rubric 一系），属张冠李戴
+  * ❌"证明单一潜真值不存在" → 原文把响应集分布 $\theta^\star$ **明确设为存在的目标参数**（*"is our target parameter"*），证明的是 **不可识别**（Thm 3.1/C.4：可识别 ⟺ 任务完全指定）与 **度量不可比**（Thm C.7 单调性必要条件）。`no single`/`single correct`/`one true` 全文 0 次命中；"缺乏 definitive ground truth"是它引用的 perspectivism 文献立场
+  * ❌"有人类响应集数据" → NeurIPS checklist 第 14/15 项作者自答 `[NA]`（p.68，*"does not involve crowdsourcing nor research with human subjects"*）；§4.1 原话 *"the true human response set distribution is unknown"*。人类侧 $\theta^\star$ 全由扫描参数 $\beta^H$ 逆映射构造，只有 LLM 侧真跑了两种引出（$\hat\beta^J$ 实测）
+- 关键发现:
+  * **原文给的是不可检测性定理，不是检测方法**：全文 `hypothesis test`/`statistical test`/`diagnos*` 均 0 次命中。Thm C.4 的逆否 = 从强制单选数据既不能证实也不能证伪 indeterminacy → 要判定必须**改 elicitation**，不是回顾式数据分析
+  * **indeterminacy ≠ 标注噪声**：原文严格三分（$\theta^\star$ 非退化 = 该保留的目标参数；$E \ne I$ 标注误差 = 该衰减；$F$ 强制单选选择效应 = 该消除）。混为"噪声"会导致用 Dawid–Skene 类模型清理本应保留的合法变异
+  * **崩坏需要两个条件同时成立**（Appendix E 合成实验）："任务未完全指定" **且** "人机选择效应非对称"（$\mathrm{sign}(\Gamma^H-1) \ne \mathrm{sign}(\Gamma^J-1)$）；任务完全指定或效应对称时各度量表现接近
+  * **31% 是单任务案例不是均值**：Civil Comments 上强制单选榜首 Claude Sonnet 3.5 比真正最优的 GPT o3-Mini（强制单选榜仅第 4）差 31%
+  * **资源含义**：完全指定任务每 item 1 个评分 ≈ 未完全指定任务每 item 3 个评分（省约 66%）；每 item 仅 1–3 个评分时**任何度量都选不出好 judge**
+  * **原文自列局限 2 是可攻位置**：Assumption C.1/C.2 施加**跨标注者同质性**（$E$、$F$ 固定），原文明写 *"Future work should explore relaxing this assumption."* 而它因完全无人类被试，结构上无法自己做这件事
+- **方法论说明**: 摘要页主要素材为已逐词核实的外部 spec 稿；本轮独立复核了三条关键主张（关键词命中统计、checklist p.68 原文、Thm 3.1/C.4/C.7 与 §5 建议原句），复核结果与素材一致，未发现出入
+- **补充更正（同日，经主持人批准扩范围）**: wiki/researches/two-stage-annotation-noise-survey.md 的三处残留旧表述（第 136 行维度 6 结论、第 140 行维度 6 文献表、第 319 行第六节未知量、第 335 行未知量汇总表）已就地更正为「estimand 是否**可识别**」，保留原文并加删除线以维持查证记录文档的可追溯风格。要点：$\theta^\star$ 是不可识别（Thm 3.1/C.4）而非不存在，**不可识别有设计空间**（完全指定任务 / 加 Maybe-Tie 选项 / 改引出方式可恢复识别），"不存在"才无路可走；原查法（response-set 标注 + Guerdan 框架 / Chew 方差成分判别）方向保留，但注明 **Guerdan 原文不提供任何检测判据**（`hypothesis test`/`statistical test`/`diagnos*` 命中 0），判据系我们自建（GTbyLLM `specs/03`）
+
 ## [2026-08-12] ingest | 71 篇盲验证 / 锚定实测 / 抽检设计 / 评测作弊论文
 - 资料路径: `raw/papers/` 新增 71 篇 PDF（1974–2026，跨法庭科学、医学影像筛查、工业质量控制、审计统计、教育测量、因果实验设计、LLM 安全评测）
 - **入库前去重**: 删除 6 个 md5 完全相同的冗余文件（3 个与已入库 PDF 重名不同名：`2405.11919-klie-*`、`arxiv2306-yang-*`、`emnlp2016-berzak-*`；3 对内部重复：`arxiv2605.06993-*`、`eurradiol2022-cooper-*`、`iitk-kundu-*`）

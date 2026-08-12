@@ -2,7 +2,7 @@
 title: "LLM-as-Judge"
 type: concept
 created: 2026-04-09
-updated: 2026-07-08
+updated: 2026-08-12
 tags: [LLM-as-Judge, 自动评测, 评测方法论, GPT-4-Judge, MT-Bench, decomposed-evaluation, adaptive-rubric, 语音评测, rubric-RM, 误差相关性]
 sources: [raw/report/Rubric-Based推理数据调研报告.md, raw/report/Rubric-Forge：基于 Rubric 的 LLM 自动评分系统.md, raw/benchmarks/AdvancedIF/README.md, raw/benchmarks/HealthBench-simple-evals/README.md, 2306.05685-mt-bench-chatbot-arena.pdf, 2304.08485-llava.pdf, 2023.acl-long.870.pdf, 2603.21362-adarubric.pdf, 2509.16093-dece.pdf, 2603.25133-rubriceval.pdf, 2603.22744-lh-bench.pdf, 2603.18557-cross-lingual-judge.pdf, 2601.22025-mves-framework.pdf, raw/papers/tts-prism.pdf, 2505.08775-healthbench.pdf, 2510.07743-scalable-synthetic-rubric.pdf, 2605.29800-nine-judges-two-effective-votes.pdf, 2502.04313-great-models-think-alike.pdf, 2503.05965-validating-llm-judge-rating-indeterminacy.pdf]
 ---
@@ -93,9 +93,27 @@ LLM 输出多维概率分布，通过小型前馈神经网络（含评审者特�
 
 这与 [HealthBench](../benchmarks/healthbench.md) 的 grader 元评测形成互补视角：单 judge 与人类专家的一致性可以做到接近专家间一致性，但这**不意味着多个 judge 的集成能线性地继续提升可信度**。详见 [标注噪声与标注流水线质量](annotation-noise-and-pipeline-quality.md)。
 
-### Rating Indeterminacy：潜真值未必存在
+### Rating Indeterminacy：目标参数不可识别（2026-08-12 更正）
 
-当任务本身允许多个合法答案时（caption 质量、开放式回答等主观任务），单一潜真值 $Y^*$ 不是良定义的。Validating LLM-as-a-Judge under Rating Indeterminacy（arXiv:2503.05965）指出：此时任何"judge 与真值一致性"的度量都在刻画一个误设模型的伪真参数。实践含义是——先确认 estimand 存在，再谈校准。
+当评分准则允许多个"都对"的解释时，**同一个标注者**可能认为多个选项都合理 —— 这是
+[Validating LLM-as-a-Judge Systems under Rating Indeterminacy](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md)
+（arXiv:2503.05965, NeurIPS 2025）定义的 rating indeterminacy。它与 inter-rater disagreement、
+与标注误差都不是一回事。
+
+原文的核心结果：作为目标参数的**响应集分布 $\theta^\star$ 从强制单选（forced-choice）数据中
+不可识别**（Thm 3.1：可识别 ⟺ 任务被完全指定），且强制单选类度量与多标签类度量之间要秩一致
+需要一个实践中很少成立的单调性条件（Thm C.7）。实践含义是**改引出方式**：能完全指定就加
+Maybe / Tie 选项；否则引出多标签响应集评分并用 MSE 类度量；已有强制单选数据则补采 20–100 个
+item 的成对辅助语料估 $F$；实在不行用 KL-D(h,j)（不是 (j,h)）。
+
+> **更正说明（2026-08-12）**：本节此前写作"单一潜真值 $Y^\star$ 不是良定义的……任何 judge 与
+> 真值一致性的度量都在刻画一个误设模型的伪真参数"。经查原文全文，这一表述不准确：原文把
+> $\theta^\star$ **明确设为存在的目标参数**（*"is our target parameter"*），证明的是它
+> **不可识别**、度量**不可比**，**没有做任何存在性证明**。"NLP 任务缺乏 definitive ground truth"
+> 是原文引用的 perspectivism 文献立场，非其定理。此外原文**未提出任何校准方法**
+> （`calibrat*` 全文仅 1 次命中且在参考文献，`verifier` 0 次），也**未采集任何人类响应集数据**
+> （NeurIPS checklist 第 14/15 项自答 `[NA]`）。核验依据与命中统计见
+> [摘要页的「常见误读更正」一节](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md#常见误读更正本页重点)。
 
 ### 高一致率 ≠ 可替代人工标注
 

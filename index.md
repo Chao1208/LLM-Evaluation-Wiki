@@ -1,10 +1,11 @@
 # LLM Evaluation Wiki 索引
 
-> 最后更新: 2026-08-12 | 总页面数: 164 | 资料摘要页: 127 | raw/papers PDF: 239
+> 最后更新: 2026-08-12 | 总页面数: 165 | 资料摘要页: 128 | raw/papers PDF: 239
 
 ## 资料摘要
 | 页面 | 类型 | 摘要 | 日期 |
 |------|------|------|------|
+| [Validating LLM-as-a-Judge under Rating Indeterminacy](wiki/sources/2503.05965-validating-llm-judge-rating-indeterminacy.md) | 论文 | NeurIPS 2025, 响应集分布可识别 ⟺ 任务完全指定；强制单选榜首 judge 下游差 31%；**含常见误读更正**（原文无校准方法、未证真值不存在、无人类响应集数据） | 2026-08-12 |
 | [Cooper 乳腺筛查第二读者盲化](wiki/sources/eurrad2021-cooper-blinding-second-reader-mammography.md) | 论文 | European Radiology 2021, 111.9 万女性/43 中心；alliterative bias 单向且仅在一阶段召回时出现（74.7% vs 69.8%），非盲绕过仲裁 | 2026-08-12 |
 | [Mikulová 预标注偏差](wiki/sources/lrec2022-mikulova-pre-annotation-bias.md) | 论文 | LREC 2022, 准确率未降（UAS 96.5 vs 96.5）、速度 1.7×，但 κ 上升且作者自陈这正是偏倚——偏倚在无 gold 时观测不可见 | 2026-08-12 |
 | [FBI 验证与盲验证](wiki/sources/fbi-frd501-verification-and-blind-verification.md) | 流程标准 | FBI FRD-501, verification 与 blind verification 的定义、适用条件与偏差治理理由（无实证数据） | 2026-08-12 |
@@ -164,7 +165,7 @@
 | 页面 | 摘要 | 资料数 |
 |------|------|--------|
 | [Rubric-Based 评测方法论](wiki/concepts/rubric-based-evaluation.md) | 细粒度评分标准替代模糊打分，五大原则、六阶段构建流程、四种指标体系、自动 Rubric 生成前沿、rubric-as-reward、语音模态扩展 | 16 |
-| [LLM-as-Judge](wiki/concepts/llm-as-judge.md) | 用 LLM 作为自动评审者，三种校准方法，一致率基准，评测分解与自适应前沿（DeCE/AdaRubric/UCS），Rubric-RM，误差相关性、rating indeterminacy 与上下文框架攻击，语音 Judge | 17 |
+| [LLM-as-Judge](wiki/concepts/llm-as-judge.md) | 用 LLM 作为自动评审者，三种校准方法，一致率基准，评测分解与自适应前沿（DeCE/AdaRubric/UCS），Rubric-RM，误差相关性、rating indeterminacy（2026-08-12 更正为「目标参数不可识别」）与上下文框架攻击，语音 Judge | 17 |
 | [标注噪声与标注流水线质量](wiki/concepts/annotation-noise-and-pipeline-quality.md) | 参考标签自身的噪声：十二个主题簇（标签聚合/两阶段流水线/核验偏差与可识别性/弱监督依赖/judge 误差相关性/PPI 与 active testing/噪声基准/盲验证跨领域先例/锚定效应实测/抽检与验收抽样设计/干预设计买识别力/部分识别与自适应推断），155 篇文献索引 | 27 |
 | [评测感知与评测作弊](wiki/concepts/evaluation-awareness-and-gaming.md) | 被测者知道自己在被评测：评测感知 AUC、sandbagging、对 automated judge 的上下文框架攻击，以及高风险考核的 bunching 检验方法学 | 3 |
 | [数字人视频重建质量评测方法](wiki/concepts/digital-human-video-evaluation.md) | 数字人视频重建评测全景：自动指标（CSIM/LPIPS/FVD/LSE 等）、人工 MOS/成对对比、VLM-as-Judge 新范式 | 0 |

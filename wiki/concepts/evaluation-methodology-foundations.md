@@ -2,7 +2,7 @@
 title: "评测方法论基础"
 type: concept
 created: 2026-04-22
-updated: 2026-08-10
+updated: 2026-08-12
 tags: [评测方法论, 综述, 统计方法, 信度, 幻觉, 过拟合, 交叉验证, 标注噪声, 可识别性]
 sources: [2503.05965-validating-llm-judge-rating-indeterminacy.pdf]
 ---
@@ -71,7 +71,9 @@ sources: [2503.05965-validating-llm-judge-rating-indeterminacy.pdf]
 2. **MAR 与 MNAR 是定义性区分，不是修辞**。抽检/复核若只依赖已观测量（标注结果 $A$、样本特征 $x$），机制是 MAR，倾向可估、IPW 可用；只有抽检者动用了 $(A,x)$ 之外关于真值的信息才是 MNAR。误标为 MNAR 会导致选错整套估计方法。
 3. **自由度充分性不能推可识别性**。Jones et al.（Biometrics 2009，引 Goodman 1974）明确否掉「自由度 ≥ 参数个数 ⇒ 可识别」。该论证只能反向用（参数维数大于可观测维数 ⇒ 不可识别）。
 
-**Estimand 存在性先于一切**：若任务属 rating indeterminacy 情形（多个合法答案并存），单一潜真值 $Y^*$ 不存在，此时讨论「与真值的一致率」是无意义的（arXiv:2503.05965）。
+**Estimand 的可识别性先于一切**：若任务属 rating indeterminacy 情形（评分准则允许多个"都对"的解释），作为目标参数的**响应集分布从强制单选数据中不可识别**——可识别 ⟺ 任务被完全指定（[Validating LLM-as-a-Judge under Rating Indeterminacy](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md) Thm 3.1）。此时"与单一 gold label 的一致率"度量的对象随假设而变，出路是改引出方式（加 Maybe/Tie 选项、或引出多标签响应集），而不是换个度量。
+
+> **更正说明（2026-08-12）**：本段此前写作"单一潜真值 $Y^*$ **不存在**，此时讨论一致率是无意义的（arXiv:2503.05965）"。经查原文：它把响应集分布明确设为**存在的**目标参数，证明的是**不可识别**与**度量不可比**，未做存在性证明。另需注意上表「校准」行列出的三种校准方法（直接 Prompting / 校准网络 / 微调 Verifier）来自 [Rubric-Based 推理数据调研报告](../sources/rubric-based-reasoning-data-survey.md)（LLM-Rubric 一系），**与 arXiv:2503.05965 无关**——该文全文无任何校准方法。核验依据见[摘要页「常见误读更正」](../sources/2503.05965-validating-llm-judge-rating-indeterminacy.md#常见误读更正本页重点)。
 
 ## 相关页面
 
