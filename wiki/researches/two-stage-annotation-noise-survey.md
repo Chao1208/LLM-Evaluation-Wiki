@@ -2,7 +2,7 @@
 title: "两阶段标注噪声建模立论查证（thesis-verification）"
 type: analysis
 created: 2026-08-07
-updated: 2026-08-07
+updated: 2026-08-10
 tags: [标注噪声, 两阶段流水线, 可识别性, 众包质检, verification-bias, LLM-as-Judge, 立论查证, ICML-2027]
 sources: [dawid-skene-1979-observer-error-rates-em.pdf, hcomp2013-baba-kashima-statistical-quality-estimation-crowdsourcing.pdf, lu-joseph-2010-bayesian-verification-reference-standard-bias.pdf, dendukuri-joseph-2001-bayesian-conditional-dependence-multiple-diagnostic-tests.pdf, 2607.15455-design-based-supervised-learning-noisy-human-labels.pdf, 2606.15031-partial-identification-from-llm-prompts.pdf, 2603.00039-care-confounder-aware-aggregation.pdf, 2601.22336-dependence-aware-label-aggregation-ising.pdf, 2605.29800-nine-judges-two-effective-votes.pdf, 2502.04313-great-models-think-alike.pdf, pvldb2015-argonaut-macrotask-crowdsourcing-complex-data-processing.pdf, 1605.04481-anchoring-and-agreement-in-syntactic-annotations.pdf, aij2013-turkontrol-pomdp-control-crowdsourcing-workflows.pdf, jmlr2016-spectral-methods-meet-em-optimal-crowdsourcing.pdf, 2503.05965-validating-llm-judge-rating-indeterminacy.pdf, 2405.19707-genvideo-demamba-ai-generated-video-detection.pdf]
 ---
@@ -11,6 +11,8 @@ sources: [dawid-skene-1979-observer-error-rates-em.pdf, hcomp2013-baba-kashima-s
 
 > 撰写者：调研 Agent（workflow: thesis-verification）
 > 时间：2026-08-07 16:35
+>
+> 增补：调研 Agent，2026-08-10 13:19（北京时间）——第六节补三条付费墙论文的「核实结果」（Tai & Zhou / Sato & Miyazawa / Hansen et al.），并更新第七节落盘清单与未知量清单。
 
 本页记录一轮完整的立论查证（thesis verification）：对「两阶段标注流水线噪声建模 v0.1」这一论文立论做六维度文献查证、三路先验工作猎手、三视角对抗评审，并收录首席裁定全文。**结论是需换方向**——v0.1 作为「无 gold 标注流水线可识别性理论」论文已经死了，但项目资源足以支撑另一条能过的路线。
 
@@ -278,9 +280,37 @@ differentiation statement：「PA-DSL establishes design-valid inference for an 
 
 Tai & Zhou（AoAS 2025）是否允许 index test 与不完美参考标准在给定真值后条件相关。这是全案唯一的翻盘点：若允许，贡献 2 的最后一角也没了，A 的定理 (2) 必须重新定位。查法：机构订阅或 Project Euclid 购买全文，或直接联系作者索取；同时检索 2026 年引用它的论文里对其假设集的复述。这是优先级最高的一条文献任务，一天内可以有结果。
 
+> **核实结果（2026-08-10，调研 Agent）：不允许——它假设 index test 与不完美参考标准条件独立。**
+> 结论等级：**高置信但非全文确证**（全文付费墙 $30，未购买；证据来自 Google Scholar 已索引的全文片段与出版页元数据，不是二手复述）。
+> 关键直接证据（Scholar 全文索引返回的原文片段，逐字）：
+> - 「Assumption 2 is commonly used in existing literature when solely addressing imperfect gold standard bias (Zhou, Castelluccio and Zhou (2005), Wang and Zhou (2014)).」
+> - 「This assumption is plausible when T and S derive information from distinct sources. Due to the complete missingness of D, Assumptions 1 and 2 cannot be empirically validated.」
+> - 「To validate Assumption 2, we note that, in our application, PET scans detect amyloid plaques through imaging techniques, while CST assesses cognitive and functional performance, re…」
+> - 「Scenario G: In this scenario we analyze the impact of violating Assumption 2. … Thus, T and S are correlated and the correlation coefficient is 0.355. The remaining aspects are consistent with Scenario E.」
+> 判读：Assumption 2 是加在 index test $T$（CST）与不完美参考标准 $S$（amyloid PET）之间的条件独立假设——它被归给「只处理 imperfect gold standard bias」的既有文献（Zhou-Castelluccio-Zhou 2005、Wang-Zhou 2014，均属条件独立 LCA 传统），其合理性论证是「$T$ 与 $S$ 取自 distinct sources」（典型的条件独立辩护话术），且模拟里专设 Scenario G 用 $\mathrm{corr}(T,S)=0.355$ 来「违背 Assumption 2」。**能被相关性违背的假设就是条件独立假设。**
+> 反向排查（对抗性检索，均为**零命中**，用以排除「其实允许条件相关」）：`"Craft Story 21" "conditionally dependent"`、`"conditional dependence"`（仅命中其他 AD 论文）、`"conditionally independent given D"`、`"copula"`、`"Conditional independence"` 与唯一锚句的合取式检索。即全文中没有任何「放松条件独立 / 条件协方差参数化」的痕迹。
+> **对备选 A 的影响：差异线 (i) 成立，A 的定理 (2) 给 go（不必重新定位）。** 但注意两处收窄：(a) 它的 Assumption 1 是「$R \perp S \mid T, X, D$」型的非可忽略核验建模（片段：「the probability of undergoing verification through S is independent of the result of S, conditional on T , X, …」），即抽检可依赖真值 $D$——这一块我们没有增量；(b) 「Assumptions 1 and 2 cannot be empirically validated」是它自己承认的软肋，正是我们「随机化可见性使假设可检验」的攻击面，应写进 differentiation statement。
+> 仍未确证的部分：Assumption 2 的完整数学表述（条件集是 $D$ 还是 $(D,X)$）、Theorem 编号与识别论证细节。要闭环需买全文或索取 SUPPA（`10.1214/25-AOAS2081SUPPA`，Project Euclid 对该 PDF 有 Imperva 拦截 + 订阅墙双重限制，本轮 8 种路径全部失败）。检索关键词留给下一轮：`Tai Zhou Assumption 2 conditional independence T S given D`、`aoas2081suppa`、联系作者 `pkutqc@pku.edu.cn` / `azhou@math.pku.edu.cn`。
+
 Sato & Miyazawa（Language Resources and Evaluation 2022, 10.1007/s10579-022-09617-0）是否含二次审核阶段。它是 Baba-Kashima 的同名后继且明确搬到 classification 任务上。若含审核阶段，贡献 1 在「离散类别 + 主观性 + 无 gold」这一层也被完整占掉，猎手 B 自己说概率应上调到 85 以上。查法：Springer 机构订阅、ResearchGate、联系作者。
 
+> **核实结果（2026-08-10，调研 Agent）：含审核（review）阶段，已确证。**
+> 证据等级：**已确证**——通过其会议前身 [LREC 2020 全文 PDF](../../raw/papers/lrec2020-sato-miyazawa-quality-estimation-partially-subjective-classification.pdf)（`2020.lrec-1.29`，同作者同方法，LRE 2022 属 "LREC 2020: Selected Papers" 专辑扩展版）+ Springer 版 Fig.1/Fig.2 图注 + 官方开源实现的输入格式三方交叉确证。
+> - LREC 2020 原文 §2：「we suppose a two-stage workflow of crowdsourcing that consists of a creation stage and a review stage」；Fig.1 标题即 "Two-stage workflow of crowdsourcing"。
+> - Springer LRE 2022 版 Fig.1 图注（从 `link.springer.com/.../figures/1` 取得）仍是 "Two-stage workflow of crowdsourcing"，Fig.2 为 "Graphical model of the proposed method"——两阶段结构在期刊版保留。
+> - 官方实现 `github.com/FairyDevicesRD/statistical-quality-estimation` 的输入就是 `creation.tsv`（creator_id, class_id, artifact_id）+ `review.tsv`（artifact_id, reviewer_id, class_id），另有可选 `qualification_review.tsv`——数据契约层面确认 review 阶段是模型的一等公民。
+> **对贡献 1 的影响：确认贡献 1 在「离散类别 + 主观性 + 无 gold」这一层也被占满**，猎手 B 的杀死概率应按其自述上调（78 → 85+）。但三处结构差异仍成立，且比 Baba-Kashima 更干净地支持我们：(1) 其潜变量是单纯形上的连续 quality 向量 $q_u$（Dirichlet 生成 + reviewer 端 `softmax(β·arctanh(q))`），不是类别真值 + 类条件误差算子；(2) **reviewer 看的是 artifact（语音）而非 creator 的标签**——原文明确「The reviewers were not notified of the speaker's attitude at the recording time」，即刻意盲化，与我们要打破的有向锚定正好相反；(3) review 覆盖完整（每条 2–3 名 reviewer，共 80,472 条 review / 32,148 条 artifact），**无抽检选择机制**；(4) 其「专家参照」只有 342 条、由作者之一亲自打，作者自己说众包工人做不了（认知负荷 + 需专业知识）——这恰好佐证我们「非专家人力 + 固化 rubric」路线的必要性。
+> 未获取：LRE 2022 期刊版正文 PDF（Springer 订阅墙，$39.95；Unpaywall/S2/OpenAlex 均 closed，无 repository 副本）。差异是否在期刊版被改写尚未逐字核对，但图注与开源代码一致，风险低。检索关键词留给下一轮：`Sato Miyazawa LRE 2023 57 31-56 full text`、`fairydevices 品質推定`。
+
 Hansen et al.（CSCW 2013, FamilySearch indexing）里 arbitrator 看到双方结果这一有向机制是否被形式化。查法：ACM DL 订阅或 BYU ScholarsArchive。据 CSCW 该时期范式判断很可能是描述性机制比较，但没读到正文之前不能在 related work 里下断言。
+
+> **核实结果（2026-08-10，调研 Agent）：未获全文；间接证据一致指向「未被形式化建模」，但按铁律不下断言。**
+> 已确证的元信息（Crossref + Semantic Scholar + Scholar 摘要）：作者 Derek L. Hansen, Patrick J. Schone, Douglas Corey, Matthew Reid, Jake Gehring；CSCW 2013 pp. 649–660；DOI `10.1145/2441776.2441848`；被引 59（S2）/ 77（Scholar）。
+> 摘要逐字（Scholar 全文页）：「Using historical data, we show the relationship between prior experience and native language on transcriber agreement. We then present **a field experiment comparing the effectiveness (accuracy) and efficiency (time) of two quality control mechanisms**: (1) Arbitration -- the existing mechanism wherein two volunteers independently transcribe records and disagreements go to an arbitrator, and (2) Peer Review -- a mechanism wherein one volunteer's work is reviewed by another volunteer. Peer Review is significantly more efficient, though not as effective for certain fields as Arbitration. **Design suggestions** for FamilySearch Indexing and related crowdsourcing initiatives are provided.」
+> 间接证据（S2 引文上下文，59 篇引用者的原文片段）：所有可见复述都把它当作**机制对比的经验研究**（"found that peer review is significantly more efficient than arbitration in terms of time, but is not as effective in terms of accuracy in certain fields"；"filter outputs based on output agreements (with/without arbitration) and peer review"；ACM CSUR 2018《Quality Control in Crowdsourcing》综述亦如此归类）。**没有任何一篇引用者提到它提出了生成模型、潜变量模型、估计量或可识别性结论**；后续把 arbitration 当方法用的工作（如 UbiComp 2018 的 "a-b-arbitrate"）也只是当流程用。
+> 关键点：它的 arbitration 机制里 arbitrator 只在**两名志愿者不一致时**被触发，这与「按分歧触发复核」的偏差文献（Miller 1998 discrepant analysis，本页维度 3）同构；这层偏差 28 年前已被量化，我们不能把它当新洞见。
+> 获取失败路径（记录以免重复劳动）：ACM DL 全文与 PDF 均 Cloudflare 拦截 + 订阅墙；Unpaywall/OpenAlex/S2 三方均报 closed 且 `any_repository_has_fulltext: false`；BYU ScholarsArchive 站内检索接口持续 HTTP 500；ResearchGate 有条目页（`publication/262296282`）但 Cloudflare 拦截。检索关键词留给下一轮：`Hansen Schone CSCW 2013 familysearch preprint`、`scholarsarchive.byu.edu Hansen 2013 crowdsourcing`、直接联系 Derek Hansen（BYU School of Technology）。
+> **写作约束：related work 里只能写「Hansen et al. (2013) compare arbitration and peer review empirically in a field experiment」，不得断言「未形式化」，也不得断言「已形式化」。**
 
 我们自己的抽检机制究竟是 MNAR 还是 MAR。这是最重要的未知量，且它不是文献问题。查法见第五节第一项；注意「R 依赖 Y 而不仅依赖 (A,x)」这一命题本身在无 gold 时构成循环，所以只能靠三条侧证：R 对 (A,x) 的不可完全预测性、访谈得到的未记录规则、以及 provenance 探针子集上的直接检验（这是唯一的直接手段，也是必须做 pilot 的另一个理由）。
 
@@ -298,13 +328,13 @@ ICML 2027 的具体截止日期与 track 结构。目前只确认地点为南美
 
 | 未知量 | 为何关键 | 查法 | 优先级 |
 |---|---|---|---|
-| Tai & Zhou 是否允许 index test 与参考标准条件相关 | 全案唯一翻盘点 | Project Euclid 全文 / 联系作者 / 查 2026 年引用文献对其假设的复述 | 最高（1 天） |
+| ~~Tai & Zhou 是否允许 index test 与参考标准条件相关~~ **已核实：不允许（假设条件独立）** | 全案唯一翻盘点 | 2026-08-10 已查（Scholar 全文片段 + Euclid 元数据）；差异线 (i) 成立，定理 (2) go | ~~最高~~ **已结（残留：Assumption 2 完整表述待全文/SUPPA）** |
 | 我们的抽检机制是 MNAR 还是 MAR | 决定 setting 是否存在 | (A,x)→R 的 AUC + 访谈未记录规则 + provenance 探针直测 | 最高（2 周） |
-| Sato & Miyazawa (LRE 2022) 是否含二次审核阶段 | 若含，贡献 1 在离散类别层也被占满 | Springer 订阅 / ResearchGate / 联系作者 | 高 |
+| ~~Sato & Miyazawa (LRE 2022) 是否含二次审核阶段~~ **已核实：含 review 阶段** | 若含，贡献 1 在离散类别层也被占满 | 2026-08-10 已查（LREC 2020 全文 + Springer 图注 + 官方代码输入格式） | ~~高~~ **已结：贡献 1 确认被占，猎手 B 概率上调至 85+** |
 | positivity 是否失效及失效层占比 | 决定 sharp bounds 是否平凡地宽 | 经验倾向下分位数 + 零覆盖层占比 | 高 |
 | caption 腿的 estimand 是否存在 | 若属 rating indeterminacy，定理只刻画伪真参数 | response-set 标注 + Guerdan 框架 / Chew 方差成分判别 | 高 |
 | 有向 A→Q 与共享潜难度 D 是否可辨别 | 直接决定备选 A 的定理 (3) | 数值可辨别性实验（两 DGP 交叉拟合，1 周） | 高 |
-| Hansen et al. (CSCW 2013) 的 arbitrator 机制是否被形式化 | related work 不能下断言 | ACM DL / BYU ScholarsArchive | 中 |
+| Hansen et al. (CSCW 2013) 的 arbitrator 机制是否被形式化 | related work 不能下断言 | 2026-08-10 **未获全文**：ACM DL/RG 均 Cloudflare+订阅墙、BYU ScholarsArchive 检索 500、三方 OA 查询均 closed。间接证据（摘要 + 59 篇引文上下文）一致指向 field experiment 式经验对比，无建模痕迹，但**仍不下断言** | 中（转为「联系作者」路径） |
 | LOKI / LongCap-Arena / VELA 标注协议是否含质检结构 | 「为什么不用公开数据」的压力点 | 全文附录 / 联系作者 | 中 |
 | ICML 2027 截止日期与 track 结构 | 倒排时间线 | 2026 年 10 月起每两周查 icml.cc/Conferences/FutureMeetings | 中 |
 
@@ -319,6 +349,13 @@ ICML 2027 的具体截止日期与 track 结构。目前只确认地点为南美
 | `jmlr2016-spectral-methods-meet-em-optimal-crowdsourcing.pdf` | Spectral Methods meet EM |
 | `pvldb2015-argonaut-macrotask-crowdsourcing-complex-data-processing.pdf` | Argonaut（含 TaskGrader 与两层 review hierarchy） |
 | `hcomp2013-baba-kashima-statistical-quality-estimation-crowdsourcing.pdf` | Baba & Kashima（HCOMP 2013 摘要版；KDD 2013 正文版未获取） |
+
+2026-08-10 补充落盘（付费墙论文核实轮）：
+
+| 文件 | 论文 | 说明 |
+|---|---|---|
+| `aoas2025-tai-zhou-simultaneous-adjustment-verification-imperfect-gold-firstpage.pdf` | Tai & Zhou（AoAS 2025）**首页预览版**（1 页，含题名/作者/摘要/引言首段/关键词） | 全文与 SUPPA 仍在订阅墙内；来源 Project Euclid `PreviewFirstPage` 端点 |
+| `lrec2020-sato-miyazawa-quality-estimation-partially-subjective-classification.pdf` | Sato & Miyazawa, Quality Estimation for Partially Subjective Classification Tasks via Crowdsourcing（LREC 2020，6 页全文，CC-BY-NC） | LRE 2022 期刊版（10.1007/s10579-022-09617-0）的会议前身，用于确证两阶段 creation+review 结构 |
 
 **未获取**（付费墙 / 无开放 PDF，留 URL）：
 

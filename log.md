@@ -1,5 +1,24 @@
 # Wiki 操作日志
 
+## [2026-08-12] ingest | 71 篇盲验证 / 锚定实测 / 抽检设计 / 评测作弊论文
+- 资料路径: `raw/papers/` 新增 71 篇 PDF（1974–2026，跨法庭科学、医学影像筛查、工业质量控制、审计统计、教育测量、因果实验设计、LLM 安全评测）
+- **入库前去重**: 删除 6 个 md5 完全相同的冗余文件（3 个与已入库 PDF 重名不同名：`2405.11919-klie-*`、`arxiv2306-yang-*`、`emnlp2016-berzak-*`；3 对内部重复：`arxiv2605.06993-*`、`eurradiol2022-cooper-*`、`iitk-kundu-*`）
+- **修正错误资料**: `kdd2017-lakkaraju-selective-labels-problem.pdf` 原内容实为日球层物理论文（arXiv:1702.00399），已替换为 KDD 2017 正式版原文（DOI 10.1145/3097983.3098066）
+- 新建概念页 (1): wiki/concepts/evaluation-awareness-and-gaming.md —— 评测感知/sandbagging/对 judge 的作弊三层次 + 高风险考核经济学类比
+- 扩充概念页 (1): wiki/concepts/annotation-noise-and-pipeline-quality.md —— 新增簇 8-12（盲验证跨领域先例、锚定效应实测、抽检与验收抽样设计、干预设计买识别力、部分识别与自适应采集推断）+ 簇 2/3 补充表，累计索引 155 篇
+- 新建 source 页 (9): eurrad2021-cooper-blinding-second-reader-mammography.md, lrec2022-mikulova-pre-annotation-bias.md, fbi-frd501-verification-and-blind-verification.md, meas2019-severn-steiner-mackay-targeted-verification-conditional-sampling.md, kdd2017-lakkaraju-selective-labels-problem.md, 2103.14749-pervasive-label-errors-test-sets.md, 2505.23836-llms-often-know-when-they-are-being-evaluated.md, 2406.07358-ai-sandbagging-strategic-underperformance-evaluations.md, 2604.15224-context-over-content-evaluation-faking-automated-judges.md
+- 更新页面: wiki/concepts/llm-as-judge.md（新增「上下文框架可以移动 judge 判定」一节）、index.md、log.md
+- 关键发现:
+  * **盲验证在法庭科学与医学影像已有成文标准与大样本实证**——「随机化质检可见性」不需要从零论证。FBI/SWGFAST/OSAC 有 blind verification 标准；Cooper 等在 111.9 万人乳腺筛查队列上量化了 alliterative bias
+  * **锚定是单向的、条件于一阶段为阳性**：Cooper 数据中一读召回时二读跟随率非盲 74.7% vs 盲化 69.8%（差 4.9pp），但一读不召回时两组几乎相同（2.33% vs 2.32%）。含义：$P(Q|Y,A)$ 不能用单一「锚定强度」标量建模
+  * **偏倚存在 ≠ 准确率下降，且在无 gold 时观测不可见**：Mikulová 等发现预标注后准确率完全没降（UAS 96.5 vs 96.5）、速度快 1.7 倍，但 κ 反而上升（0.99 vs 0.96），作者自陈这个上升正是偏倚的表现。所以在无金标准的流水线里，偏倚只表现为「一致率很高」——这恰是症状而非质量证据
+  * **目标核验的信息高度集中**：Severn 等只核验两个中间分箱（平均 8.4% 的重复测量件）即获得约 90% 的精度与偏差改善收益；示例中 14 次金标准测量可替代 100 次
+  * **标签错误会翻转基准排名**：10 个常用测试集平均 ≥3.3% 标签错误（ImageNet val 5.83%）；纠正后 ResNet-18 从 34/34 升至 1/34、NASNet 从 1/34 跌至 29/34
+  * **judge 的 rationale 检测不到上下文攻击**：冻结 1520 条回答、只在 judge system prompt 加一句后果框架 → 三个 judge 检出率全降（峰值 −9.8pp / 相对 −29.6%），而 4560 次推理判定中 CoT 提及该框架 **0 次**。依赖「看 judge 理由」做质量保证对此无效
+  * **imputation 会得出方向性错误的结论**：Lakkaraju 等的选择性标注实验中，propensity matching 等方法让「实际比法官差」的模型看起来「优于法官」
+- **方法论说明**: 71 篇中 9 篇逐篇通读全文并建 source 页；其余在概念页以分簇索引表收录（标题+ID+一句话），**未通读全文**，概念页已显式标注
+- **遗留问题**: 全库链接检查发现 17 处断链，全部来自 2026-05-06 视觉模型摄入批次（指向未创建的 clip.md / fid.md / clipscore.md / data-contamination.md 等页），本轮新增页面无断链。待后续 lint 处理
+
 ## [2026-08-10] ingest | 84 篇标注噪声 / 无 gold 可识别性 / 样本高效评测论文
 - 资料路径: `raw/papers/` 新增 84 篇 PDF（1979–2026，跨众包系统、诊断医学统计、计量经济学、弱监督、标签噪声学习、PPI/active testing、LLM-as-Judge 可信度七个社区）
 - 新建概念页 (1): wiki/concepts/annotation-noise-and-pipeline-quality.md —— 七大主题簇 + 全部 84 篇分簇索引表
@@ -279,4 +298,13 @@
 - 裁定: 需换方向。贡献 1（两阶段形式化）被 Baba & Kashima KDD 2013 完整覆盖；贡献 2（无 gold 可识别性）被 Tai & Zhou AoAS 2025 占据且「有向排除性约束」在二值下与 Lu 2010 饱和表观测等价、是空杠杆；贡献 3（LLM 第三通道）操作/理论/经验三层全不成立；贡献 4（实证）是唯一可升级为主贡献者，但需用 provenance 探针重构以打破自证循环
 - 推荐路线: 备选 A「设计-识别格点」——随机化质检可见性 + provenance 探针 gold 子集 + 10% 已知概率随机抽检层
 - 新增 PDF (5): 1605.04481-anchoring-and-agreement-in-syntactic-annotations.pdf, aij2013-turkontrol-pomdp-control-crowdsourcing-workflows.pdf, jmlr2016-spectral-methods-meet-em-optimal-crowdsourcing.pdf, pvldb2015-argonaut-macrotask-crowdsourcing-complex-data-processing.pdf, hcomp2013-baba-kashima-statistical-quality-estimation-crowdsourcing.pdf
+- 更新页面: index.md, log.md
+
+## [2026-08-10] research | 三篇付费墙论文假设集核实（Tai & Zhou / Sato & Miyazawa / Hansen et al.）
+- 调研页: wiki/researches/two-stage-annotation-noise-survey.md（第六节「还没查清的关键未知量」下最小增量追加「核实结果」三条 + 第七节落盘表 + 清单化未知量表更新）
+- Tai & Zhou (AoAS 2025, 10.1214/25-AOAS2081): **不允许** index test 与不完美参考标准条件相关——其 Assumption 2 即 T(CST) 与 S(amyloid PET) 的条件独立，辩护理由「T and S derive information from distinct sources」，模拟 Scenario G 专门用 corr(T,S)=0.355 违背它。高置信但非全文确证（证据为 Scholar 已索引全文片段 + Euclid 出版页元数据；全文/SUPPA 仍在订阅墙 + Imperva 拦截后）
+- Sato & Miyazawa (LRE 2022, 10.1007/s10579-022-09617-0): **含 review 阶段，已确证**。经 LREC 2020 会议前身全文（2020.lrec-1.29）+ Springer Fig.1/Fig.2 图注 + 官方代码输入格式（creation.tsv / review.tsv）三方交叉确证；但 reviewer 看 artifact 且被刻意盲化（不告知 creator 意图）、review 覆盖完整无抽检
+- Hansen et al. (CSCW 2013, 10.1145/2441776.2441848): **未获全文**。ACM DL/ResearchGate 均 Cloudflare+订阅墙、BYU ScholarsArchive 站内检索 HTTP 500、Unpaywall/OpenAlex/S2 三方均 closed。间接证据（摘要 + 59 篇引文上下文）一致指向 field experiment 式机制对比、无建模痕迹，按铁律不下断言
+- 新增 PDF (2): aoas2025-tai-zhou-simultaneous-adjustment-verification-imperfect-gold-firstpage.pdf（首页预览 1 页）, lrec2020-sato-miyazawa-quality-estimation-partially-subjective-classification.pdf（6 页全文 CC-BY-NC）
+- 对备选 A 的结论: 定理 (2) **go**，差异线 (i)「其第二阶段不观测第一阶段结果」成立；新增攻击面——Tai & Zhou 自承「Assumptions 1 and 2 cannot be empirically validated」，我们的随机化可见性正是使之可检验的手段
 - 更新页面: index.md, log.md
