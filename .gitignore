@@ -10,6 +10,13 @@ Thumbs.db
 
 # Directories not tracked
 project/
+openspec/
+.claude/commands/opsx/
+.claude/skills/
+HANDOFF.md
 raw/benchmarks/
 raw/github/
 Clippings/
+
+# 真实交付数据（含标注员/审核员真实姓名）——本仓库是 public，不得推送
+raw/assets/*.xlsx
