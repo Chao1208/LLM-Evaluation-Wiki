@@ -37,6 +37,16 @@
 - **方法论说明**: 71 篇中 9 篇逐篇通读全文并建 source 页；其余在概念页以分簇索引表收录（标题+ID+一句话），**未通读全文**，概念页已显式标注
 - **遗留问题**: 全库链接检查发现 17 处断链，全部来自 2026-05-06 视觉模型摄入批次（指向未创建的 clip.md / fid.md / clipscore.md / data-contamination.md 等页），本轮新增页面无断链。待后续 lint 处理
 
+## [2026-08-12] ingest | 阈值处操纵与 bunching 检验相关论文 8 篇
+- 主题: 监控统计量在公开阈值处被扭曲的跨领域证据与检验工具（教育考试评分、环境审计、汽车检测、实验室检测），以及 bunching / McCrary 密度检验一族方法
+- 关键书目核实: Dee, Dobbie, Jacob & Rockoff 的期刊版为 **AEJ: Applied 11(3):382–423, 2019**（非仅 NBER w22165）；Blomquist, Newey, Kumar & Liang 的期刊版为 **JPE 129(8):2320–2343, 2021**，且其结论方向为**负面**——「阈值处的堆积本身不构成识别」，故 bunching 是可用的**检验**指纹而非识别杠杆
+- 另核实通过: QE 11(3):839–870 (Gerard-Rokkanen-Rothe, 操纵下 sharp bounds) ✓、J. Law & Econ 33(1):233–276 (Feinstein, detection controlled estimation) ✓、QJE 128(4):1499–1545 (Duflo-Greenstone-Pande-Ryan, 第三方审计者) ✓
+- 新增 PDF (8): w22165-causes-consequences-test-score-manipulation-regents.pdf, w22207-teacher-discretion-grading-high-stakes-tests.pdf, w19259-truth-telling-third-party-auditors-india.pdf, w24136-on-bunching-and-identification-of-taxable-income-elasticity.pdf, mccrary-2007-manipulation-running-variable-density-test-nber-t0334.pdf, bokhove-2023-are-some-school-inspectors-more-lenient-than-others.pdf, zoorob-2021-thc-concentration-discontinuity-20-percent-threshold.pdf, checco-2020-adversarial-attacks-on-crowdsourcing-quality-control.pdf
+- 检索条件（**必须随结论一并引用**）: WebSearch 全会话配额已耗尽，Google Scholar 不可用，Semantic Scholar 持续 429。全部 165 条查询（OpenAlex 91 / Crossref 52 / arXiv 22）走 API **标题与摘要字段**匹配，**无任何全文检索通道**。故本轮「未检索到」不得被引为「该方向为学术空白」
+- 遗留缺口: ① 会计/OB「主管评分宽容化」是否有门限版本（找到 Bol TAR 86:1549–1575, 2011 等核心文献，但摘要无阈值堆积内容）② arXiv `peer prediction` + `external incentives` 查询 429 未取回 ③ MSA / Gage R&R attribute agreement analysis 仍未查成
+- 归属概念页: wiki/concepts/evaluation-awareness-and-gaming.md
+- 更新页面: index.md, log.md
+
 ## [2026-08-10] ingest | 84 篇标注噪声 / 无 gold 可识别性 / 样本高效评测论文
 - 资料路径: `raw/papers/` 新增 84 篇 PDF（1979–2026，跨众包系统、诊断医学统计、计量经济学、弱监督、标签噪声学习、PPI/active testing、LLM-as-Judge 可信度七个社区）
 - 新建概念页 (1): wiki/concepts/annotation-noise-and-pipeline-quality.md —— 七大主题簇 + 全部 84 篇分簇索引表
