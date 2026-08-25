@@ -416,3 +416,27 @@
 - 术语分歧（已在页内标注矛盾）：Wolter 1983 p.7 把 correlation bias 读作异质性并称原叫法 misnomer；Freedman/Stark/Wachter 2000（Berkeley TR 557，同时落盘 `raw/papers/freedman-2000-a-probability-model-for-census-adjustment.pdf`，56,333 B / 13 页）摘要逐字「Correlation bias is distinguished from heterogeneity」⇒ 二者对同一术语定义冲突；以 1949 原文为准，其 `r` 是组间检出概率相关，即异质性通道，行为反应通道 1949 年未建模
 - 检索条件：WebSearch 4 次（各 10–13 条结果，0 条给出可下载全文）+ Crossref / OpenAlex / Unpaywall / Semantic Scholar / CORE / Persée / Internet Archive advancedsearch 与 metadata API；tandfonline 与 HathiTrust 均 curl 超时（未能判定其可得性）
 - 更新页面: `index.md`（资料摘要表新增一行）、`log.md`（本条）
+
+## 2026-08-25 — 维护 | raw/papers 改为「manifest 入库 + PDF 本地缓存」的分层管理
+
+- 起因：`raw/papers/` PDF 已 **1297 篇 / 3.36 GB**，全量走 git-LFS 会持续吃配额，且把出版商 PDF 放进仓库分发有版权风险。用户选定「分层」方案。
+- 新的真值源：`raw/papers/manifest.jsonl`（1297 行，451 KB，每行 `stem/title/arxiv/acl/doi/url/sha256/bytes/access`）
+- 三层落地：
+
+  | 层 | 数量 | 体积 | 入库方式 |
+  |---|---|---|---|
+  | manifest | 1297 条 | 0.45 MB | git |
+  | `access: arxiv` / `acl`（可重取） | 983 | 2.65 GB | gitignore，`scripts/fetch_papers.py` 取回 |
+  | `access: unknown`（无稳定公开 URL） | 314 | 0.71 GB | 留在 git-LFS |
+
+- 本次对索引的操作：`git rm --cached` 972 篇已跟踪的可重取 PDF（**只动 index，磁盘上 1297 篇一篇没删**），并 `git add -f` 14 篇新增的不可重取 PDF。
+- 新增脚本 3 个：`scripts/build_manifest.py`（扫盘重建，人工字段优先）、`scripts/fetch_papers.py`（按 manifest 补齐 + 校验 sha256）、`scripts/enrich_arxiv_titles.py`（arXiv API 补权威标题 + 查文件名错配）
+- 端到端验证：把 `2103.14749-pervasive-label-errors-test-sets.pdf` 移开后用 `fetch_papers.py --stem` 重取，sha256 与 manifest 逐字节一致（`605c6a72f3a970db…`）；随后 `fetch_papers.py --verify` 全量校验 **1297/1297 命中，0 warning 0 error**——即 manifest 与磁盘当前完全一致，可作为后续错配检测的基线
+- 修掉一个会静默产生 404 的 bug：`RX_ACL` 贪婪匹配把描述性 slug 也算进 ACL id，导致 `2024.cl-3.1-analyzing-dataset-annotation-quality-management-in-the-wild` 的 URL 变成 `/2024.cl-3.1-analyzing-….pdf`。改为要求 id 以 `.\d+` 收尾；7 条 acl URL 现已逐条 curl 验证全部 200。
+- `title_source` 字段：`build_manifest.py` 从 PDF 首页猜的标题有 171 条明显是页眉页脚垃圾（「Educational Research Review 9 (2013) 129–144」这类）。`enrich_arxiv_titles.py` 写入权威标题时标 `title_source: arxiv`，并把该字段加进 `CURATED`，否则下次重建会把权威标题悄悄降级回猜的那个。
+- arXiv 标题补全结果：**975 个 id 全部解析成功（0 未解析），976 条写入 `title_source: arxiv`**；剩余 321 条无 `title_source`（PDF 猜的，其中大部分是 `access: unknown`）。
+- 错配检测结果：**10 条被标记，逐条核完 0 条是真错配**——9 条是简称型 slug（`2009.03300-mmlu`、`2203.02155-instructgpt`、`2303.08774-gpt4`、`2304.08485-llava`、`2307.09288-llama2`、`2301.12597-blip2`、`2509.16093-dece`、`2601.22025-mves-framework` 等，文件名用昵称、标题用全称，token 重叠必然为 0）；1 条是改名（`2505.18102-publish-llm-benchmark-without-giving-true-answers-away` 的 arXiv 现标题是 *CapBencher: Give Your LLM Benchmark a Built-in Alarm for Test-Set Overfitting*，已 pdftotext 核对首页确认磁盘上就是 CapBencher 版本，同一篇改了题）。
+- 顺手做了检测器的回归验证：把三个已知错配的历史 slug 拿去和其 arXiv id 的真标题比，重叠度均为 **0.00**（`autoeval-done-right` vs MUCM-Net、`dalle3-caption` vs Vietoris–Rips、`internvl-2.5` vs [CLS] Token）⇒ 这个检测确实抓得住该类错误。但它对昵称型文件名也会误报，所以是「送人眼看」的信号，不能当自动判死。
+- 一个实际影响速度的发现：`http://export.arxiv.org` 会 301 跳 https，而本网络到该端点单次往返约 20 s 且与批量大小无关 ⇒ 已把端点改为 https、批量提到 100、超时提到 120 s，并把标题缓存到 `.cache/arxiv_titles.json` 使中断可续跑（前两次全量重跑都在 429 与连接挂死上白烧了时间）。
+- **未做、需单独决策**：此前已推送的历史里仍留着约 3 GB 的 LFS 对象。要回收必须改写历史 + `git lfs prune --remote`，不在本次范围内。另：早先担心的 LFS 配额并未触发，2.4 GB 那次 push 实际成功（`Uploading LFS objects: 100% (1035/1035), 2.4 GB`）。
+- 更新页面: `CLAUDE.md`（新增「论文 PDF 的分层管理」一节、刷新规模数字）、`.gitignore`、`index.md`（表头）、`log.md`（本条）

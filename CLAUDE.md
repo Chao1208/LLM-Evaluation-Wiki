@@ -82,28 +82,86 @@ python3 judge_per_dim.py --case 05_心力衰竭 --dim solution
 
 ### 当前 Wiki 规模
 
-~98 个 Wiki 页面，~73 个已摄取资料源，49 篇论文 PDF。涵盖：评测方法论、Rubric 评测、多模态评测、医疗评测、代码评测、金融评测等。
+172 个 Wiki 页面（其中 134 个资料摘要页），论文语料 1297 篇（见 `raw/papers/manifest.jsonl`）。涵盖：评测方法论、Rubric 评测、多模态评测、医疗评测、代码评测、金融评测、标注噪声与识别性等。
+
+注意「1297 篇入库」不等于「1297 篇已通读」——多数条目只是语料索引，概念页里凡未逐篇读全文的都已在页内显式标注。引用某篇的具体数字前请核实原文。
 
 ## 目录结构
 
 ```
 raw/                    # 原始资料（只读，不可修改）
   news/                 # 互联网新闻、公众号文章
-  papers/               # 学术论文（PDF / Markdown）
+  papers/               # 学术论文 PDF（本地缓存，见下节）+ manifest.jsonl（入库）
   report/               # 行业报告、技术报告、白皮书
   blog/                 # 个人博客、技术博客文章
   chats/                # 聊天记录、讨论摘录
   benchmarks/           # 历史评测集合、评测记录、评测数据
   assets/               # 下载的图片和附件
+scripts/                # 语料管理脚本（manifest 构建 / 论文拉取 / 元数据补全）
 wiki/                   # LLM 生成和维护的 Wiki 页面
   entities/             # 实体页：模型、机构、人物、产品、数据集
   concepts/             # 概念页：评测方法论、指标、技术概念、理论框架
   sources/              # 资料摘要：每个摄取的原始资料对应一个摘要页
   analyses/             # 分析页：查询产生的深度分析、对比报告
   benchmarks/           # 评测专页：每个评测基准/评测集的详细页面
+  researches/           # 专项调研页
 index.md                # 全局索引：所有页面的目录与摘要
 log.md                  # 操作日志：按时间记录所有摄取、查询、维护活动
 ```
+
+## 论文 PDF 的分层管理
+
+`raw/papers/` 下的 PDF **不是仓库内容，是本地缓存**。真值源是 `raw/papers/manifest.jsonl`（一行一篇 JSON，1297 条 / 约 450 KB，入库）。这样做的原因：PDF 总量已 3.36 GB，全部走 git-LFS 会持续消耗配额，且把出版商 PDF 放进仓库分发存在版权风险。
+
+### 三层结构
+
+| 层 | 内容 | 数量 / 体积 | 是否入库 | 恢复方式 |
+|---|---|---|---|---|
+| manifest | stem / title / title_source / arxiv / acl / doi / url / sha256 / bytes / access | 1297 条 / 0.45 MB | ✅ 入库 | git |
+| 可重取 PDF | `access: arxiv` 或 `acl`——有稳定公开 URL | 983 / 2.65 GB | ❌ gitignore | `python3 scripts/fetch_papers.py` |
+| 不可重取 PDF | `access: unknown`——付费墙、机构报告、无稳定 URL | 314 / 0.71 GB | ✅ 留在 git-LFS | `git lfs pull` |
+
+`access` 由文件名前缀自动推断（arXiv ID → `arxiv`，ACL Anthology ID → `acl`，其余 → `unknown`）。**保守原则：拿不准就留 `unknown`、留在 LFS**——判断错方向会永久丢文件。人工确认某篇有稳定公开 URL 后，可手改 manifest 的 `access` 与 `url`，重建时人工值优先。
+
+`unknown` 里混着一批其实可重取的（按作者-年份命名的 WMT / ACL 论文就是），只是文件名推不出 id。这是刻意的：宁可多占 LFS，不可丢文件。
+
+`title` 有两种来源，靠 `title_source` 区分：`arxiv` 是 API 权威标题；无此字段的是 `build_manifest.py` 从 PDF 首页猜的，其中有一百多条是页眉页脚垃圾（「Published as a conference paper at ICLR 2024」这类），**不可当元数据用**，只用来做错配检测。
+
+### 脚本
+
+```bash
+python3 scripts/build_manifest.py --report      # 扫描 PDF 重建 manifest（保留人工字段）
+python3 scripts/fetch_papers.py                 # 补齐缺失的可重取 PDF，校验 sha256
+python3 scripts/fetch_papers.py --verify        # 额外校验已存在文件（全量约 3.4 GB，几分钟）
+python3 scripts/enrich_arxiv_titles.py          # 从 arXiv API 补真实标题并查文件名错配
+python3 scripts/enrich_arxiv_titles.py --offline  # 只用已有缓存重算，不联网
+```
+
+`enrich_arxiv_titles.py` 把取到的标题缓存在 `.cache/arxiv_titles.json`（已 gitignore），中断可续跑，不会重复打 API。
+
+### 两条硬规则
+
+1. **新增可重取论文**：直接放进 `raw/papers/`，跑 `build_manifest.py`，只提交 manifest 变更。PDF 会被 gitignore 挡住，这是预期行为。
+2. **新增不可重取论文**（付费墙等）：必须 `git add -f raw/papers/<name>.pdf` 显式入库，并在 manifest 里把 `access` 保持为 `unknown`、`note` 写清来源。
+
+### 已知的文件名错配问题
+
+本语料已出现过 **5 次**「文件名写的是 A、内容其实是 B」：
+
+| 原文件名 | 实际内容 | 处理 |
+|---|---|---|
+| `kdd2017-lakkaraju-selective-labels-problem` | 一篇日球层物理论文（arXiv:1702.00399） | 重新下载正确的 KDD 2017 原文替换 |
+| `2405.15925-autoeval-done-right` | MUCM-Net 皮肤病分割 | 更名为 `2405.15925-mucm-net-*` |
+| `bmcph2022-fulcher-lqas-*` | BC 省药物中毒死亡时空趋势 | 更名为 `hu-2022-spatial-temporal-trends-*` |
+| `dalle3-caption` | Vietoris–Rips 复形同调下界 | 更名为 `2309.06222-lower-bounds-on-the-homology-*` |
+| `internvl-2.5` | [CLS] Token Tells Everything | 更名为 `2412.05819-cls-token-tells-everything-*` |
+
+后四例是同一个模式：下载脚本落错了文件，但文件**内容完好**，只是名字骗人——所以修法是改名而不是重新下载（已按 sha256 逐一确认内容在新名下完整保留）。
+
+**manifest 的 sha256 + `enrich_arxiv_titles.py` 的标题比对就是为了让这类错误在入库时暴露**，而不是等到有人引用了才发现。摄取新论文时应跑一次 `enrich_arxiv_titles.py`；引用某篇论文的具体数字前，先确认读的是文件内容而不是文件名。
+
+注意 `enrich_arxiv_titles.py` 对 arXiv API 打得比较猛（100 id/批），会撞 HTTP 429。撞到就加大 `--sleep` 只补空标题条目重跑，不必全量重来。
+
 
 ## 页面规范
 

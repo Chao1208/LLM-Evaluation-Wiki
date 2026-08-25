@@ -1,6 +1,6 @@
 # LLM Evaluation Wiki 索引
 
-> 最后更新: 2026-08-22 | 总页面数: 166 | 资料摘要页: 130 | raw/papers PDF: 243
+> 最后更新: 2026-08-25 | 总页面数: 172 | 资料摘要页: 134 | 论文语料: 1297 篇（manifest 入库；其中 314 篇留在 git-LFS，其余按需 `python3 scripts/fetch_papers.py` 取回）
 
 ## 资料摘要
 | 页面 | 类型 | 摘要 | 日期 |
