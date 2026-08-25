@@ -5,6 +5,7 @@
 ## 资料摘要
 | 页面 | 类型 | 摘要 | 日期 |
 |------|------|------|------|
+| [Sekar & Deming 1949：由两份名单估计生命事件总数与登记完整度](wiki/sources/sekar-1949-on-a-method-of-estimating-birth-and-death-rates-and-the-extent-of-registration.md) | 论文 | JASA 44(245):101-115，dual-system estimation / Chandrasekar–Deming 方法奠基文献。四格分类 `N̂=C+N₁+N₂+N₁N₂/C`；匹配上的条目按假设正确、不核查（p.102）；p.106 逐字「correlation signifies heterogeneity in the population」；偏差精确式 `−N²S₁S₂r/ΣN_ip₁p₂` ⇒ 零偏差 ⟺ `S₁S₂r=0`（异质性为零只是充分条件）；方向由 `r` 符号定、`r>0` 仅为作者 surmise；Singur 1945/46 实证与后分层取最大值的用法 | 2026-08-25 |
 | [Horowitz & Manski 1992：数据有误差时的识别与稳健性](wiki/sources/horowitz-manski-1992-identification-and-robustness-in-the-presence-of-errors-in-data.md) | 论文 | SSRI 工作论文（发表版 Econometrica 1995, 63(2):281-302）。contaminated/corrupted sampling 下 P₁₁、P₁ 的 tight 界与四个 regime；trivial（1−λ≤Q≤λ，双边触界）与 identification breakdown（min[Q,1−Q]，单边触界）是两个门槛；Q 永在识别集内 ⇒ 不可否证 P₁=P₁₁=Q；逐坐标区间乘积（箱）是外界而非锐识别集；命题 4／推论 4.1 给出尊重随机占优的泛函与单调 g 的线性泛函 ∫g dψ 的锐界；推论 5.1 给 plug-in ± λ×gross-error sensitivity 的一阶界（疑为外界） | 2026-08-22 |
 | [图不完整下的排序部分识别（Crippa & Fedchenko）](wiki/sources/2410.18272-partially-identified-rankings-from-pairwise-interactions.md) | 论文 | econ.EM 2410.18272，成对交互图不完整时排序的部分识别：SST 非参数模型下需图直径≤2 才点识别；moment-inequality 式的锐识别集刻画 + 似然比检验；观测量在被观测边上精确无偏，部分识别来源是图不完整而非观测偏置 | 2026-08-21 |
 | [排序模型混合的代数几何可识别性](wiki/sources/2201.13132-identifiability-of-mixtures-of-ranking-models.md) | 论文 | cs.LG 2201.13132，两组分 BTL/MNL-3-slate/Plackett-Luce 混合的一般可识别性（generic identifiability），Gröbner 基+Zariski 闭集框架；混合权重为待点识别连续参数，不设上界、不用传递性反推 | 2026-08-21 |
@@ -104,7 +105,7 @@
 | [临床预测模型评估](wiki/sources/clinical-prediction-model-eval.md) | 论文 | BMJ 2024, TRIPOD+AI 指南，区分度/校准/决策曲线 | 2026-04-21 |
 | [ML 模型评估方法论](wiki/sources/ml-model-evaluation.md) | 论文 | Varoquaux & Colliot 2023, 交叉验证/偏差-方差/评估指标 | 2026-04-21 |
 | [过拟合与模型调优](wiki/sources/overfitting-model-tuning.md) | 论文 | Montesinos López 2022, 正则化/超参调优/验证策略 | 2026-04-21 |
-| [MT-Bench & Chatbot Arena](wiki/sources/mt-bench-chatbot-arena.md) | 论文 | LMSYS, 80 题多轮基准 + 众包 ELO 对战，GPT-4 Judge 与人类一致率 >80% | 2026-04-21 |
+| [MT-Bench & Chatbot Arena](wiki/sources/mt-bench-chatbot-arena.md) | 论文 | LMSYS, 80 题多轮基准 + 众包匿名对战；排序量只有 average win rate（全文无 Bradley–Terry / 无 Elo，Elo→BT 切换见 arXiv:2403.04132）；一致率 S1 63–70% / S2 81–87%；人类票带「与 GPT-4 不一致才复核」的单向二阶段修正（75% 认可、34% 改选） | 2026-08-24 |
 | [GPT-4 Technical Report](wiki/sources/gpt4-technical-report.md) | 论文 | OpenAI, 多模态大模型，Bar Exam 90th 百分位，MMLU 86.4%，可预测扩展 | 2026-04-21 |
 | [InstructGPT](wiki/sources/instructgpt.md) | 论文 | OpenAI, RLHF 对齐里程碑，1.3B InstructGPT 优于 175B GPT-3，SFT→RM→PPO | 2026-04-21 |
 | [Chain-of-Thought Prompting](wiki/sources/chain-of-thought.md) | 论文 | Google, CoT 推理提示，>100B 模型涌现能力，GSM8K +39pp | 2026-04-21 |

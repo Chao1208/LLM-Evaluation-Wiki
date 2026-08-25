@@ -386,3 +386,33 @@
 - 遗留缺口: ① Storey 2002 / Efron 等 2001 全文与题录未取（最上游）② Menon-van Rooyen-Ong-Williamson ICML 2015 题录已由 `1303.1208` 印刷页 46 一手确证，**全文未获**（未试 PMLR v37 站内）③ `2111.00980` 未读 ④ `arXiv:1607.00071`（operator theoretic nonparametric mixture models）与 *EJS* 2022 `10.1214/22-ejs1987` 未读 ⑤ MPE × ranking / pairwise comparison 交集**未检索到**（五条 arXiv 交集查询全 0，但通道受限）⑥ 众包聚合（Dawid-Skene，annotator 混淆矩阵跨 item 共享）这条最接近「多个混合比例共享同一污染源」的支线本轮一个查询都没发出
 - 归属页面: wiki/concepts/mixture-proportion-one-sided-identifiability.md
 - 更新页面: index.md, log.md
+
+## 2026-08-24 19:33 — 勘误 | MT-Bench/Chatbot Arena 页的 Elo 归属错误（底材首次可读后全文核对）
+
+- 背景：`raw/papers/` 有 84 份 PDF 此前在本工作副本里是 git-lfs 指针（131–133 B），`git lfs pull` 后首次可读；`2306.05685-mt-bench-chatbot-arena.pdf`（1,580,141 B，`arXiv:2306.05685v4 [cs.CL] 24 Dec 2023`，pdftotext 30 页 / 2,710 行 / 88,433 字节）在其中
+- 更正页面 (1): `wiki/sources/mt-bench-chatbot-arena.md` —— 该页此前把「ELO 评分体系」与一张 Arena ELO 表归给本篇论文
+- 逐字事实（探针口径＝含该词的**行数**）：本篇全文 `Bradley` **0 行**、`\bElo\b` **0 行**、`\bBT\b` **0 行**、`confidence|interval|bootstrap` **0 行**、`sample size` **0 行**、`ground.?truth` **0 行**；唯一排序量是 **average win rate**（§4.1 Metrics 逐字）；`leaderboard` 仅 2 行且不给统计方法
+- 逐个数字核过：`1225`/`1195`/`1155`/`1010`/`930`/`826`（Arena ELO）与 `7.90`/`6.57`（Claude-v1 / Vicuna-13B 的 MT-Bench 分）在全文命中 **0 次**；`8.99`/`7.94`/`4.53`/`2.61` 命中 ⇒ 已把前 8 个移出「据本篇论文」，另立「据 LMSYS 在线排行榜（非本篇论文，抓取时点未知）」小节
+- Elo → Bradley–Terry 的官方切换出处：**arXiv:2403.04132** p4 逐字「previous evolutions of our online interface have reported different ranking scores, such as the Elo score (Elo, 1967) instead of the BT coefficients. We made this change because the BT coefficients are better for the purpose of statistical estimation.」（该 PDF 已在库：`2403.04132-chatbot-arena-open-platform-evaluating-llms-human-preference.pdf`，`Bradley` 13 行 / `\bBT\b` 23 行 / `\bElo\b` 4 行）
+- 同时补入的领域知识：一致率两套口径 S1（含 tie，R=33%）与 S2（去 tie，R=50%）及 Table 5/6 全部数值；人 × 人 S2 为 81%（第 1 轮）/ 82%（第 2 轮），S1 仅 63%/67%；Chatbot Arena 侧**未报告**人 × 人一致率；人类专家票带一个「仅当与 GPT-4 judge 不一致才展示其判词并询问是否合理」的单向二阶段修正（75% 认为合理、34% 愿意改选择，p7 + 附录 C.1 + Figure 18），原文未说明公开的 3K expert votes 是修正前还是修正后；采集界面允许 skip 最多 5 题、数学/推理题可看参考解，两者规模均未报告
+- `tags` 变更：去掉 `ELO-rating`，加 `average-win-rate`
+- 未处理但已发现（留待裁定）：`wiki/sources/interrater-reliability.md` 有 3 处与底材不符（底材 `weighted` 0 行、`ordinal` 0 行、`prevalence` 0 行，而该页写了 weighted kappa 与 prevalence problem；该页写「McHugh 建议 ≥0.61」而底材逐字是「any kappa below 0.60 indicates inadequate agreement」），且漏了 McHugh 的 Table 3（κ² ⇒ 可靠数据比例）与 SEκ/CI 公式；`wiki/sources/internvl-2.5.md` 的 `sources` 所指 PDF 内容实为另一篇（[CLS] Token Tells Everything…）
+- 检索条件：**本轮零网络检索、零下载**（WebSearch 配额会话级 200/200 已耗尽）⇒ 一切「0 命中」只对该份底材成立，不得读作该方向空白
+- 更新页面: `wiki/sources/mt-bench-chatbot-arena.md`（重写为 143 行）、`index.md`（资料摘要表第 107 行一行改写）、`log.md`（本条）
+
+## 2026-08-25 11:15 — 摄取 | Sekar & Deming 1949（JASA 44:101-115）全文一手核
+
+- 底材落盘：`raw/papers/sekar-1949-on-a-method-of-estimating-birth-and-death-rates-and-the-extent-of-registration.pdf`（15 页，3,009,798 B，`file -b` ＝ `PDF document, version 1.5`）
+- 全文来源：Internet Archive 期刊扫描件 `sim_journal-of-the-american-statistical-association_1949-03_44_245`（33,872,321 B 整期 PDF），按刊页↔PDF 页 +6 的偏移抽出第 107–121 PDF 页；备用副本 `dli.ernet.232704`（Digital Library of India，JASA Vol XLIV 1949）未使用
+- 出版社渠道全部封闭：Unpaywall 对 `10.1080/01621459.1949.10483294` 与 2004 年《The American Statistician》摘录本 `10.1198/0003130042935` 均返回 `oa_status: closed`、`oa_locations: []`
+- 新建页面 (1): `wiki/sources/sekar-1949-on-a-method-of-estimating-birth-and-death-rates-and-the-extent-of-registration.md`
+- 关键逐字事实（页码经逐页 pdftotext + 渲染图双核）：
+  - p.102 「C, the number of entries recorded in I and also in R (such entries, being found on both lists, are assumed to be correct without investigation)」⇒ 匹配上的条目按假设正确、不核查；只在单侧出现的条目才送核查（分出 N₁/N₂/X）
+  - p.105 「So if p₂₁ > p₂₂, the total number of events is underestimated and if p₂₁ < p₂₂, the converse. We surmise that p₂₁ > p₂₂ is likely to be the case.」⇒ 方向两向都可能，「向下偏」是 surmise 不是定理；数值例 −6.7%
+  - p.106 「It is important to note that correlation signifies heterogeneity in the population…」⇒ 「相关 ＝ 异质性」这层 1949 原文自己写了
+  - p.106–107 偏差精确式 `−N²S₁S₂r / ΣN_i p₁⁽ⁱ⁾p₂⁽ⁱ⁾`，S₁²/S₂² 为组间加权方差、r 为组间加权相关 ⇒ 零偏差 ⟺ `S₁S₂r = 0`（异质性为零只是**充分**条件，r=0 时异质性不为零也无偏）
+  - p.111 「The highest figure obtained by breaking the population into groups in various ways … is to be accepted as nearest the true figure」⇒ 后分层细化取最大值的单侧用法
+  - 全文显式方程**均无编号**（正文与附录皆行间无编号）⇒ 只能给页码，给不出式号
+- 术语分歧（已在页内标注矛盾）：Wolter 1983 p.7 把 correlation bias 读作异质性并称原叫法 misnomer；Freedman/Stark/Wachter 2000（Berkeley TR 557，同时落盘 `raw/papers/freedman-2000-a-probability-model-for-census-adjustment.pdf`，56,333 B / 13 页）摘要逐字「Correlation bias is distinguished from heterogeneity」⇒ 二者对同一术语定义冲突；以 1949 原文为准，其 `r` 是组间检出概率相关，即异质性通道，行为反应通道 1949 年未建模
+- 检索条件：WebSearch 4 次（各 10–13 条结果，0 条给出可下载全文）+ Crossref / OpenAlex / Unpaywall / Semantic Scholar / CORE / Persée / Internet Archive advancedsearch 与 metadata API；tandfonline 与 HathiTrust 均 curl 超时（未能判定其可得性）
+- 更新页面: `index.md`（资料摘要表新增一行）、`log.md`（本条）
