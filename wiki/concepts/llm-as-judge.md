@@ -211,6 +211,7 @@ item 的成对辅助语料估 $F$；实在不行用 KL-D(h,j)（不是 (j,h)）�
 - [Reflect-and-Revise](../sources/reflect-and-revise.md)
 - [RubricHub](../sources/rubrichub.md)
 - [标注噪声与标注流水线质量](annotation-noise-and-pipeline-quality.md) — judge 误差相关性、无 gold 可识别性、有限标注预算下的有效推断
-- [评测感知与评测作弊](evaluation-awareness-and-gaming.md) — 上下文框架攻击、sandbagging、评测感知
 - [Nine Judges, Two Effective Votes](../sources/2605.29800-nine-judges-two-effective-votes.md)
+- [推理链结构审计（NLI 超图 + AND–OR 搜索）](../sources/2607.19678-reference-free-reasoning-audit-hypergraph.md) — judge 在开放式高风险推理上系统性**过度接受**（特异度低至 0.041），把 LLM 降级为局部 NLI 标注器的替代方案
+- [标注饱和点取决于指标](../sources/2605.29797-metric-dependent-annotation-saturation.md) — 人类分歧信号要 N≈20–50 名标注者才稳，5 人测不出逐题歧义度
 - [两阶段标注噪声建模立论查证](../researches/two-stage-annotation-noise-survey.md)

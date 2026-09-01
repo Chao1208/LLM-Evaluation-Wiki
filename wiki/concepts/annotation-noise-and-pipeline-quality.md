@@ -341,3 +341,4 @@ sources: [dawid-skene-1979-observer-error-rates-em.pdf, hcomp2013-baba-kashima-s
 - [两阶段标注噪声建模立论查证](../researches/two-stage-annotation-noise-survey.md) — 本页知识体系的来源调研与裁定
 - [评测感知与评测作弊](evaluation-awareness-and-gaming.md) — 盲化思路的另一应用面；bunching 检验与簇 12 的密度检验同源
 - [HealthBench](../benchmarks/healthbench.md) — grader-医师一致性≈医师间一致性的对照数据点
+- [标注饱和点取决于指标](../sources/2605.29797-metric-dependent-annotation-saturation.md) — "每题标几个人"的答案随目标指标变：分布匹配 N≈10，熵/分歧排序 N≈20–50；Dawid–Skene 在分布型目标上反噬
