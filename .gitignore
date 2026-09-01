@@ -14,6 +14,9 @@ openspec/
 .claude/commands/opsx/
 .claude/skills/
 HANDOFF.md
+SESSION_HANDOFF*.md
+.playwright-mcp/
+agent-tools/
 raw/benchmarks/
 raw/github/
 Clippings/
