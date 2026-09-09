@@ -287,6 +287,13 @@ entities 目录下的页面需要在 frontmatter 中额外标注 `entity_type`�
 - 详情: ...
 ```
 
+## Commit 节律（2026-09-09 立）
+
+- **有更新就 commit，Agent 自主控制节奏，不需要询问用户。**
+- 每完成一个逻辑单元的工作（一次 ingest、一篇 research、一轮 lint 修复等）即 commit 一次，不攒大杂烩提交。
+- Commit message 用一行英文概括本次变更内容（沿用现有风格，如 "Add researches 009-010 ..."）。
+- 会话结束前检查 `git status`，不留未提交的改动。
+
 ## 研究纪律（2026-08-14 立，源自五轮连续押错的复盘）
 
 详见 [`wiki/researches/006-final-verdict-stop.md`](wiki/researches/006-final-verdict-stop.md) §5。
