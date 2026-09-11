@@ -13,7 +13,8 @@
 |---|---|---|---|---|
 | Zheng et al. 2023（MT-Bench, NeurIPS 2023 D&B） | `2306.05685-mt-bench-chatbot-arena.pdf` | 1,580,141 | 29 | 已获取 |
 | Kohli 2026（Nine Judges, Two Effective Votes） | `2605.29800-nine-judges-two-effective-votes.pdf` | 488,272 | 14 | 已获取 |
-| Kim et al. 2025（Correlated Errors in LLMs, ICML 2025） | `2506.07962-correlated-errors-in-large-language-models.pdf` | 4,893,467 | 29 | 已获取（arXiv 版；PMLR 267:30038–30066 正式版未单独归档） |
+| Kim et al. 2025（Correlated Errors in LLMs，arXiv 版） | `2506.07962-correlated-errors-in-large-language-models.pdf` | 4,893,467 | 29 | 已获取（arXiv v1，首页有 `arXiv:2506.07962v1 [cs.CL] 9 Jun 2025` 水印） |
+| Kim et al. 2025（**ICML 2025 正式版**，PMLR 267:30038–30066） | `icml2025-kim-correlated-errors-in-large-language-models.pdf` | 5,245,867 | 29 | 已获取（2026-09-11 16:09 补档，见 §五） |
 | Dawid & Skene 1979 | `dawid-skene-1979-observer-error-rates-em.pdf` | 802,649 | 10 | 已获取 |
 
 ## 二、本次新增归档（12 个文件，覆盖 12 条文献 + 1 条部分获取）
@@ -50,3 +51,23 @@
 - **Thakur 两版标题差异**：arXiv v6（2406.12624）与 GEM² 2025 正式版（2025.gem-1.33）**标题字面完全相同**（*Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges*），两版均为 27 页；差别只在正式版有 Anthology 页眉与 pp. 404–430。区分靠年份与 venue，不靠标题。
 - **Pavlick & Kwiatkowski 的 Anthology 编号**：核实报告只给了 TACL 卷页与 DOI，本次补定为 `Q19-1043`（Anthology 页标题逐字匹配）。
 - **Lu & Rajapakse 的第一作者名**：OpenAlex 把第一作者显示为 “Weirui Lu” 并挂了 ORCID，但同一记录的 `raw_author_name` 是 “W. Lu”、原始署名邮箱是 `wei.lu@ap.sony.com`，NTU 机构库同人条目署名 “Lu, Wei.” — **OpenAlex 的 display_name 应属消歧错误，正字是 Wei Lu**，写参考文献时按 “Lu, W.”。
+
+## 五、补档（2026-09-11 16:09）：Kim et al. 2025 ICML 正式版
+
+| 项 | 内容 |
+|---|---|
+| 引文键 | Kim et al. 2025（ICML 2025 正式版） |
+| 文件名 | `icml2025-kim-correlated-errors-in-large-language-models.pdf` |
+| 来源 URL | `https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25e/kim25e.pdf`（此即 PMLR 官方 BibTeX 里 `pdf =` 字段登记的地址，也是卷索引页 “Download PDF” 的链接目标；`proceedings.mlr.press/v267/kim25e/kim25e.pdf` 这条路径返回 404 HTML，未采用） |
+| 字节数 / 页数 | 5,245,867 / 29 |
+| 下载时间 | 2026-09-11 16:09 |
+| 状态 | 已获取 |
+| 校验 | 首 5 字节 `%PDF-`；`file` = PDF 1.5；pypdf 29 页；首页首行标题 “Correlated Errors in Large Language Models”；**首页含 ICML/PMLR 版式脚注「Proceedings of the 42 nd International Conference on Machine Learning, Vancouver, Canada. PMLR 267, 2025. Copyright 2025 by the author(s).」，且无 arXiv 水印** —— 确认是 PMLR 排版而非 arXiv 排版 |
+| 命名依据 | 本目录**无既有 `pmlr-*` 命名先例**；既有 ICML 论文一律是 `icml<year>-<第一作者>-<slug>`（`icml2019-li-…`、`icml2022-akbari-…`、`icml2024-xia-…`），故跟随该形式 |
+| 与 arXiv 版并存 | `2506.07962-…pdf`（arXiv v1，29 页，4,893,467 B）保留不动；两份页数相同，靠首页水印 / 脚注区分 |
+
+**核对结果两项：**
+
+1. **起止页确为 30038–30066。** PMLR v267 卷索引条目：`Proceedings of the 42nd International Conference on Machine Learning, PMLR 267:30038-30066`；PMLR 官方 BibTeX（key `pmlr-v267-kim25e`）：`pages = {30038--30066}`。旁证一致：紧邻的上一条 `kim25d` 止于 30037，且 30038 + 29 − 1 = 30066，与 PDF 页数吻合。注意 PDF 内部的版权脚注只写 “PMLR 267, 2025”、**不印页码**，页码只能取自卷索引 / BibTeX。
+2. **第一作者署名两处不一致（需裁定）。** PMLR 的**元数据**写全名：卷索引 authors = “Elliot Myunghoon Kim, Avi Garg, Kenny Peng, Nikhil Garg”，官方 BibTeX = `author = {Kim, Elliot Myunghoon and Garg, Avi and Peng, Kenny and Garg, Nikhil}`；但**camera-ready PDF 的作者行只印 “Elliot Kim”**（`Elliot Kim * 1 Avi Garg* 2 Kenny Peng * 1 Nikhil Garg 1`），与 arXiv 版署名一致。即出版方登记 = Elliot Myunghoon Kim、纸面署名 = Elliot Kim。参考文献若跟出版方官方 BibTeX，则 `Kim, E. M.` 成立（现状可保留）；若跟纸面署名，则应改 `Kim, E.`。
+
