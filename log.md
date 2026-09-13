@@ -3,6 +3,24 @@
 > 2026-08-30 由 549 行压缩至百行以内；**全文备份: `raw/log-full-backup-20260830.md`**（md5 69feb9b3…）。
 > 压缩原则：每条目保留 日期 | 类型 | 结论与关键产出路径；数字细节、评审过程、禁引清单等查全文备份或对应页面。
 > ⚠ 禁引约束（HW 全链、D=7.72、出厂率点估计等 7+2 条）正式版本在 `openspec/specs/evidence-integrity/spec.md`，不依赖本日志。
+> ⚠ 2026-09-13 合并 github/main 时远端仍是**未压缩**的 442 行 log 世系；本文件保留压缩格式，远端独有的两条（08-21 / 08-20）已压缩收录于下，长文原样可从 `git show <merge>^2:log.md` 取回。
+
+## [2026-09-13] merge | 同步 github/main（raw/papers manifest 化 + 语料扩容 + 9 个新页）
+- 两侧自 `e1c58d1` 分叉：本地 10 个 commit（researches 004–010、judge 聚合 source 群、log 压缩）vs 远端 4 个。已 merge，非 fast-forward。
+- 远端的结构性改造（**以远端为准**）：`raw/papers/` 从「PDF 全量入 LFS」改为「`manifest.jsonl` 为真值源 + PDF 本地缓存」三层制——可重取的（access: arxiv|acl）gitignore、按需 `scripts/fetch_papers.py` 取回；不可重取的（unknown）留 LFS。新增 `scripts/{build_manifest,fetch_papers,enrich_arxiv_titles}.py`。详见 CLAUDE.md「论文 PDF 的分层管理」。
+- 远端新增 9 页：concepts 2（mixture-proportion 单边可识别性、sign-solvability 定性矩阵论）+ sources 7（Sekar-Deming 1949、Horowitz-Manski 1992、2410.18272、2201.13132、2307.02191、1806.02051、2509.22242）；另 MT-Bench 页 Elo 归属勘误、4 份错配 PDF 更名、10 组重复 PDF 各删一份。
+- 冲突 3 处均按「两侧都保留」解决：`.gitignore`（本地 `raw/assets/*.xlsx` 禁推规则 + 远端 papers 缓存策略）、`index.md`（新增行按日期归并 + 表头重算）、`log.md`（保留压缩格式 + 收录远端独有两条）。`CLAUDE.md` 自动合并干净。
+- **过程事故（已恢复，无数据丢失）**：前两次 merge 在 LFS smudge 阶段被超时中断，留下半完成工作区（分别删了 128 / 98 个 PDF），均以 `git restore --source=HEAD` 复原并核对 `git diff HEAD` 为空；第三次改用 `GIT_LFS_SKIP_SMUDGE=1` 通过。**教训：本仓库任何涉及大量 LFS 文件的 git 操作都应先关 smudge，事后再 `git lfs checkout`。**
+
+## [2026-08-21] ingest | 排序部分识别两篇全文核（远端条目，压缩收录）
+- source 页 2：`wiki/sources/2410.18272-partially-identified-rankings-from-pairwise-interactions.md`、`wiki/sources/2201.13132-identifiability-of-mixtures-of-ranking-models.md`。
+- Crippa & Fedchenko：部分识别来源是**图不完整**（观测量在被观测边上精确无偏），非参数 SST 下需图直径 ≤2 才点识别，锐识别集用 moment-inequality 刻画 + 似然比检验。Zhang et al.：两组分 BTL/MNL/PL 混合的一般可识别性走代数几何（Gröbner 基 + Zariski 闭集），混合权重是待点识别连续参数。
+
+## [2026-08-20] ingest | 标注者变异导致排行榜重排：跨领域实测两篇（远端条目，压缩收录）
+- source 页 2：`wiki/sources/1806.02051-why-rankings-of-biomedical-challenges-interpreted-with-care.md`、`wiki/sources/2509.22242-clinical-uncertainty-impacts-ml-evaluations.md`；归属 `wiki/concepts/annotation-noise-and-pipeline-quality.md`。
+- **「换参考标注者会换冠军」2018 年已有大样本实测**（Nature Communications）：13 组两两观察者比较中 15%/46%/62% 换序；bootstrap 下「冠军仍是冠军」的任务在 DSC/HD/HD95 只占 21%/11%/9%。**把标注置信度写进指标同样重排**（ML4H 2025）：CheXpert-Pneumothorax 上 s-AUROC 与普通 AUROC 排序 R² 仅 0.465（同任务 AP 0.983）。根因是报告缺失：66% 挑战赛任务未描述参考标注如何产生。
+- 已标注的反面事实：`arXiv:2605.04624`（AuditRepairBench）**v2 已由作者撤稿**，其 "evaluator-channel ranking instability" 与真人标注通道无关，不得引用。
+- 检索条件（须随结论引用）：该轮 **WebSearch 零调用**（配额耗尽）、**OpenReview 全通道不可达**，故「未检索到」不得作空白证据。遗留：Gordon et al. 2021 *The Disagreement Deconvolution* 未获全文。
 
 ## [2026-09-01] ingest | Kohli 2026 另两篇（标注饱和 + 推理链结构审计）
 - 起因：追查 [Nine Judges, Two Effective Votes](wiki/sources/2605.29800-nine-judges-two-effective-votes.md) 作者的近期工作，找到同人 2026 年另两篇，均建 source 页 + PDF 入 `raw/papers/`。

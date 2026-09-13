@@ -23,3 +23,19 @@ Clippings/
 
 # 真实交付数据（含标注员/审核员真实姓名）——本仓库是 public，不得推送
 raw/assets/*.xlsx
+
+# --- raw/papers is a local cache, not repo content ---------------------------
+# raw/papers/manifest.jsonl is the source of truth for the corpus; the PDFs are
+# fetched on demand by scripts/fetch_papers.py. See CLAUDE.md "论文 PDF 的分层管理".
+#
+# Exception: papers with no stable public URL (manifest `access: unknown`) stay
+# tracked in git-LFS, because we cannot prove we could get them back. Those files
+# are ALREADY tracked, and .gitignore does not affect tracked files -- so this
+# pattern only stops NEW pdfs from being added by accident.
+# To add a new unfetchable paper on purpose:  git add -f raw/papers/<name>.pdf
+raw/papers/*.pdf
+
+# tool caches (arXiv title lookups etc.)
+.cache/
+__pycache__/
+*.pyc
