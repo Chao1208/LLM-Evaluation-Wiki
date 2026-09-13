@@ -11,6 +11,10 @@
 - 远端新增 9 页：concepts 2（mixture-proportion 单边可识别性、sign-solvability 定性矩阵论）+ sources 7（Sekar-Deming 1949、Horowitz-Manski 1992、2410.18272、2201.13132、2307.02191、1806.02051、2509.22242）；另 MT-Bench 页 Elo 归属勘误、4 份错配 PDF 更名、10 组重复 PDF 各删一份。
 - 冲突 3 处均按「两侧都保留」解决：`.gitignore`（本地 `raw/assets/*.xlsx` 禁推规则 + 远端 papers 缓存策略）、`index.md`（新增行按日期归并 + 表头重算）、`log.md`（保留压缩格式 + 收录远端独有两条）。`CLAUDE.md` 自动合并干净。
 - **过程事故（已恢复，无数据丢失）**：前两次 merge 在 LFS smudge 阶段被超时中断，留下半完成工作区（分别删了 128 / 98 个 PDF），均以 `git restore --source=HEAD` 复原并核对 `git diff HEAD` 为空；第三次改用 `GIT_LFS_SKIP_SMUDGE=1` 通过。**教训：本仓库任何涉及大量 LFS 文件的 git 操作都应先关 smudge，事后再 `git lfs checkout`。**
+- **PDF 落盘现状（经核查，含一处自我更正）**：manifest 1355 条，本机磁盘仅 373 篇。核查结论：这 4 个远端 commit **不是在本工作副本产生的**——`git reflog show github/main` 显示本地对它们只有 2026-09-13 的 `fetch`，而本副本自己的推送记录都是 4–5 月的 `update by push`；两个挂载卷与 home 下也只有这一个 clone（按缺失文件名与 `manifest.jsonl` 全盘搜索均零命中）。
+  缺失的 982 篇**并未丢失**：971 篇的 LFS 对象仍在 GitHub（已实测单篇 `git lfs fetch github 1904fce --include …`，本地对象 317→318、字节数与 manifest 一致）、3 篇是改过名的（按 sha256=LFS oid 在历史中匹配到旧名）、仅 8 篇从未进过 git（只能按 manifest 的 arXiv url 重下）。
+  **更正**：先前把恢复路径说成「跑 fetch_papers.py 从 arXiv 下 2.65 GB」，实际首选是 GitHub LFS（远端 commit 自述其 ~3 GB LFS 对象未回收）；且先前断言「那批语料在远端机器上」属未经核实的推断，已按上述可核查事实改写。
+- 本轮登记：新增 `scripts/register_new_papers.py`（**只追加**，因 `build_manifest.py` 按磁盘重建会覆盖 manifest、在缓存不全时静默删记录），把本地 58 篇登记入 manifest（1297→1355，逐字校验原 1297 条零丢失零改动）；并按策略把 37 个可重取却仍被跟踪的 PDF `git rm --cached`（文件留盘、manifest 有 url+sha256、历史里也在）。
 
 ## [2026-08-21] ingest | 排序部分识别两篇全文核（远端条目，压缩收录）
 - source 页 2：`wiki/sources/2410.18272-partially-identified-rankings-from-pairwise-interactions.md`、`wiki/sources/2201.13132-identifiability-of-mixtures-of-ranking-models.md`。
