@@ -5,6 +5,12 @@
 > ⚠ 禁引约束（HW 全链、D=7.72、出厂率点估计等 7+2 条）正式版本在 `openspec/specs/evidence-integrity/spec.md`，不依赖本日志。
 > ⚠ 2026-09-13 合并 github/main 时远端仍是**未压缩**的 442 行 log 世系；本文件保留压缩格式，远端独有的两条（08-21 / 08-20）已压缩收录于下，长文原样可从 `git show <merge>^2:log.md` 取回。
 
+## [2026-09-14] recovery | 从 git-LFS 历史恢复 974 篇 PDF（本机语料补齐至 1347/1355）
+- 新增 `scripts/restore_from_lfs.py`：按 manifest 从 commit `1904fce` 的 LFS 指针恢复 PDF（`git cat-file blob | git lfs smudge`），**每篇落盘前校验 sha256**（manifest 的 sha256 即 LFS oid），幂等可重跑。补上了仓库此前缺的这条恢复路径——`fetch_papers.py` 只会从 arXiv 重下，而这些论文的字节就在 LFS 里。
+- 执行：6 路并行各约 437 MB，**971 篇全部成功、0 失败**；另按 oid 在历史中匹配旧名恢复 3 篇改名件（`dalle3-caption`→2309.06222、`internvl-2.5`→2412.05819、`2405.15925-autoeval-done-right`→2405.15925-mucm-net，正是 CLAUDE.md 错配表里那几个）。
+- **独立验证抓到一个自造 bug（已修）**：盘上曾有 201 个 132 字节的 LFS 指针存根，来源是先前为绕开 smudge 超时而用 `GIT_LFS_SKIP_SMUDGE=1 git restore`，事后漏做 `git lfs checkout`；漏检原因是用了 `find -size -1k`——**`find` 的 `-size` 向上取整到整块，`-1k` 只匹配空文件**，132 字节永远匹配不上。已改为按文件头判断（`%PDF` vs `version https://git-lfs`），并用 `git lfs pull` 补齐。
+- 终态核对（逐篇 sha256）：manifest 1355 条 / 盘上真实 PDF **1347 篇 / 异常 0 / 指针存根 0 / 无 .restore-tmp 残留**，`raw/papers` 3.6 GB。仍缺 8 篇（1906.03711、2406.07791、2503.19828、2505.23183、2509.20287、2603.03319、2608.03437、2608.10045），均从未进过 git；本机 arXiv 三个域名全部 `curl exit 35`（SSL 被拦），待网络可用时跑 `fetch_papers.py`。
+
 ## [2026-09-13] merge | 同步 github/main（raw/papers manifest 化 + 语料扩容 + 9 个新页）
 - 两侧自 `e1c58d1` 分叉：本地 10 个 commit（researches 004–010、judge 聚合 source 群、log 压缩）vs 远端 4 个。已 merge，非 fast-forward。
 - 远端的结构性改造（**以远端为准**）：`raw/papers/` 从「PDF 全量入 LFS」改为「`manifest.jsonl` 为真值源 + PDF 本地缓存」三层制——可重取的（access: arxiv|acl）gitignore、按需 `scripts/fetch_papers.py` 取回；不可重取的（unknown）留 LFS。新增 `scripts/{build_manifest,fetch_papers,enrich_arxiv_titles}.py`。详见 CLAUDE.md「论文 PDF 的分层管理」。

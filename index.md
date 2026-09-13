@@ -1,11 +1,12 @@
 # LLM Evaluation Wiki 索引
 
-> 最后更新: 2026-09-13 | 总页面数: 190 | 资料摘要页: 144 | 论文语料: manifest 1355 条（真值源）
+> 最后更新: 2026-09-14 | 总页面数: 190 | 资料摘要页: 144 | 论文语料: manifest 1355 条（真值源）
 >
-> ⚠ **本机磁盘只有 373 篇 PDF**，其余 982 篇按 `raw/papers` 缓存策略未落盘。恢复路径（已实测）：
-> 974 篇的 LFS 对象仍在 GitHub 上，用 `git lfs fetch github 1904fce` 取回（其中 3 篇改过名，需按 manifest 的 sha256 匹配旧名）；
-> 剩 8 篇从未进过 git，只能按 manifest 里的 arXiv url 重下。**在 PDF 补齐前绝不可跑 `scripts/build_manifest.py`**——
-> 它按磁盘现状重建并覆盖 manifest，会静默删掉这 982 条真值记录；只需登记新论文时用 `scripts/register_new_papers.py`（只追加）。
+> **本机磁盘 1347 篇 PDF，全部经 sha256 逐篇核对与 manifest 一致（2026-09-14 核）。** 仍缺 8 篇（见下），
+> 均从未进过 git，只能按 manifest 里的 arXiv url 重下，而本机 arXiv 全域直连被拦（curl exit 35），待网络可用时跑 `scripts/fetch_papers.py`。
+> 从 git 历史恢复 PDF 用 `scripts/restore_from_lfs.py`（LFS 对象仍在远端；manifest 的 `sha256` 即 LFS oid，故恢复结果可逐字校验）。
+> ⚠ **PDF 未补齐时绝不可跑 `scripts/build_manifest.py`**——它按磁盘现状重建并覆盖 manifest，会静默删掉缺失篇的真值记录；
+> 只登记新论文请用 `scripts/register_new_papers.py`（只追加）。
 >
 > **重启入口见 [`HANDOFF.md`](HANDOFF.md)**；项目管理骨架见 `openspec/`
 > （6 个 spec = 已验证事实与纪律，1 个 change = 待业务侧决策的提案）。
