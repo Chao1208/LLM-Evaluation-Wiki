@@ -5,6 +5,12 @@
 > ⚠ 禁引约束（HW 全链、D=7.72、出厂率点估计等 7+2 条）正式版本在 `openspec/specs/evidence-integrity/spec.md`，不依赖本日志。
 > ⚠ 2026-09-13 合并 github/main 时远端仍是**未压缩**的 442 行 log 世系；本文件保留压缩格式，远端独有的两条（08-21 / 08-20）已压缩收录于下，长文原样可从 `git show <merge>^2:log.md` 取回。
 
+## [2026-10-31] ingest-raw | portfolio S-A（标签质量审计）6 篇、S-C（多元视角）13 篇 PDF 入 raw/papers（manifest 已重建）
+- 仅入库原文，未建摘要页；报告见 portfolio `Project/notebooks/2026-10-31_后续方向调研A-标签质量审计_v1.0.html`、`..._后续方向调研C-多元视角_v1.0.html`。遗留：PhyloLM（2404.04671）PDF 第 53 页后缺失；2510.22954 疑似重复归档，待 lint。撰写者：主 session agent（portfolio）· 2026-10-31 18:55
+
+## [2026-10-31] ingest-raw | portfolio S-B 调研（判官同质化）新增 7 篇 PDF 入 raw/papers（manifest 已重建）
+- 2211.13972 算法单一化与结果同质化、2307.05862 生态系统层面同质结果、2404.04671 PhyloLM、2407.09435 MUSCLE、2011.09161 PCT（负翻转）、2610.18786 LLM 集成增益分解、2609.29769 Rubric 判官「错在同一处」。仅入库原文，未建摘要页；报告见 portfolio `Project/notebooks/2026-10-31_后续方向调研B-判官同质化_v1.0.html`。撰写者：survey agent（S-B）· 2026-10-31 18:45
+
 ## [2026-09-14] recovery | 从 git-LFS 历史恢复 974 篇 PDF（本机语料补齐至 1347/1355）
 - 新增 `scripts/restore_from_lfs.py`：按 manifest 从 commit `1904fce` 的 LFS 指针恢复 PDF（`git cat-file blob | git lfs smudge`），**每篇落盘前校验 sha256**（manifest 的 sha256 即 LFS oid），幂等可重跑。补上了仓库此前缺的这条恢复路径——`fetch_papers.py` 只会从 arXiv 重下，而这些论文的字节就在 LFS 里。
 - 执行：6 路并行各约 437 MB，**971 篇全部成功、0 失败**；另按 oid 在历史中匹配旧名恢复 3 篇改名件（`dalle3-caption`→2309.06222、`internvl-2.5`→2412.05819、`2405.15925-autoeval-done-right`→2405.15925-mucm-net，正是 CLAUDE.md 错配表里那几个）。
