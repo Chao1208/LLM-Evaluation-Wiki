@@ -1,0 +1,4825 @@
+{
+ "provenance": {
+  "script": "scan_vendor_latest.py",
+  "api": "https://hf-mirror.com/api/models",
+  "orgs_file": "config/open_weights_vendor_orgs.yaml",
+  "time": "2026-12-08 16:15"
+ },
+ "vendors": {
+  "阿里": {
+   "origin": "CN",
+   "orgs": [
+    "Qwen"
+   ],
+   "repos": [
+    {
+     "id": "Qwen/Qwen4-35B-A3B-FP8",
+     "created": "2026-12-03",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 91155,
+     "sha": "96ea0a8503cae69ab63ba4710bce595e50d2998e",
+     "license": "apache-2.0",
+     "params": 56823261843,
+     "safetensors_bytes": 60165780266,
+     "n_files": 55
+    },
+    {
+     "id": "Qwen/Qwen4-35B-A3B",
+     "created": "2026-12-03",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 133411,
+     "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+     "license": "apache-2.0",
+     "params": 56823261843,
+     "safetensors_bytes": 113646722552,
+     "n_files": 55
+    },
+    {
+     "id": "Qwen/Qwen-Image-2.1-Turbo",
+     "created": "2026-10-09",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 30878
+    },
+    {
+     "id": "Qwen/Qwen-Image-2.1-PE-I2I",
+     "created": "2026-09-20",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 6682,
+     "sha": "72927bc08afc99b7888ceb7d7d51a12db3700bbd",
+     "license": "other",
+     "params": 9409813744,
+     "safetensors_bytes": 18819721168,
+     "n_files": 15
+    },
+    {
+     "id": "Qwen/Qwen-Image-2.1-PE-T2I",
+     "created": "2026-09-20",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 5827
+    },
+    {
+     "id": "Qwen/Qwen-Image-2.1",
+     "created": "2026-09-14",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 299903
+    },
+    {
+     "id": "Qwen/Qwen-Drive-1.0-4B",
+     "created": "2026-08-27",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 6638,
+     "sha": "28484089a7cc8c335cf5089fb0745cf7c49b6eaa",
+     "license": "apache-2.0",
+     "params": 4539265536,
+     "safetensors_bytes": 13738477996,
+     "n_files": 25
+    },
+    {
+     "id": "Qwen/Qwen3.8-Flash-Next-FP8",
+     "created": "2026-08-24",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 486692,
+     "sha": "7fb48d708ca6cd8eeed8f4db0433be18af96984f",
+     "license": "other",
+     "params": 179999981459,
+     "safetensors_bytes": 185523317458,
+     "n_files": 144
+    },
+    {
+     "id": "Qwen/Qwen3.8-Flash-Next",
+     "created": "2026-08-24",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 634048,
+     "sha": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+     "license": "other",
+     "params": 179999981459,
+     "safetensors_bytes": 360000192888,
+     "n_files": 144
+    },
+    {
+     "id": "Qwen/Qwen3.8-27B-FP8",
+     "created": "2026-08-13",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 5813135
+    },
+    {
+     "id": "Qwen/Qwen3.8-2.4T-A95B",
+     "created": "2026-08-08",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 29615
+    },
+    {
+     "id": "Qwen/Qwen3.8-2.4T-A95B-FP8",
+     "created": "2026-08-08",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 7737
+    },
+    {
+     "id": "Qwen/Qwen3.8-27B",
+     "created": "2026-08-05",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 4291920
+    },
+    {
+     "id": "Qwen/Qwen3-ForcedAligner-0.6B-hf",
+     "created": "2026-06-26",
+     "pipeline": "token-classification",
+     "gated": null,
+     "downloads": 54634
+    },
+    {
+     "id": "Qwen/Qwen3-ASR-0.6B-hf",
+     "created": "2026-06-26",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 276357
+    }
+   ]
+  },
+  "DeepSeek": {
+   "origin": "CN",
+   "orgs": [
+    "deepseek-ai"
+   ],
+   "repos": [
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+     "created": "2026-10-17",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 525780,
+     "sha": "08c8657f02291e11b6f6b63e0e16014f8e748518",
+     "license": "mit",
+     "params": 763205315794,
+     "safetensors_bytes": 510296708312,
+     "n_files": 84
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+     "created": "2026-09-10",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 541956,
+     "sha": "314113f8a7dadb388215396ba5fbee2c610a04d6",
+     "license": "mit",
+     "params": 763205315794,
+     "safetensors_bytes": 510296708312,
+     "n_files": 90
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+     "created": "2026-08-31",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 21776,
+     "sha": "6821d6ad3681a4b137b066b76094fa82ebd0a380",
+     "license": "mit",
+     "params": 304646824126,
+     "safetensors_bytes": 167819404368,
+     "n_files": 84
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+     "created": "2026-08-13",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 38228,
+     "sha": "72e1d3230f6c080a530b0a1d46f8eb4602340597",
+     "license": "mit",
+     "params": 1650497936906,
+     "safetensors_bytes": 892744322880,
+     "n_files": 92
+    },
+    {
+     "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+     "created": "2026-07-31",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 923623,
+     "sha": "7872f01b1d1fe23eabc4c98b48bffcef5a386062",
+     "license": "mit",
+     "params": 304180418494,
+     "safetensors_bytes": 166886535336,
+     "n_files": 74
+    },
+    {
+     "id": "deepseek-ai/eagle3_gemma4_12b_ttt7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1082,
+     "sha": "0bc24c312350910419cf371e54082f040d65cc82",
+     "license": null,
+     "params": 2362269185,
+     "safetensors_bytes": 4724540282,
+     "n_files": 3
+    },
+    {
+     "id": "deepseek-ai/eagle3_qwen3_14b_ttt7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1055
+    },
+    {
+     "id": "deepseek-ai/eagle3_qwen3_8b_ttt7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1413
+    },
+    {
+     "id": "deepseek-ai/eagle3_qwen3_4b_ttt7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1365
+    },
+    {
+     "id": "deepseek-ai/dflash_gemma4_12b_block7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1129
+    },
+    {
+     "id": "deepseek-ai/dflash_qwen3_14b_block7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 401
+    },
+    {
+     "id": "deepseek-ai/dflash_qwen3_8b_block7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 698
+    },
+    {
+     "id": "deepseek-ai/dflash_qwen3_4b_block7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 6452
+    },
+    {
+     "id": "deepseek-ai/dspark_gemma4_12b_block7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1017
+    },
+    {
+     "id": "deepseek-ai/dspark_qwen3_14b_block7",
+     "created": "2026-06-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1820
+    }
+   ]
+  },
+  "智谱": {
+   "origin": "CN",
+   "orgs": [
+    "zai-org"
+   ],
+   "repos": [
+    {
+     "id": "zai-org/GLM-5.3-Flash-BF16",
+     "created": "2026-08-25",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 48660,
+     "sha": "f9fed3bbc82291073373d67452e9f25317ef7577",
+     "license": "mit",
+     "params": 321323031390,
+     "safetensors_bytes": 642652070880,
+     "n_files": 130
+    },
+    {
+     "id": "zai-org/GLM-5.3-BF16",
+     "created": "2026-08-25",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 12524,
+     "sha": "abf42e6c0e53bc29a875511301e7b7fcd220315b",
+     "license": "other",
+     "params": 753329940480,
+     "safetensors_bytes": 1506667387408,
+     "n_files": 291
+    },
+    {
+     "id": "zai-org/GLM-5.3-Flash",
+     "created": "2026-08-25",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 5482947,
+     "sha": "46a050bec13002ad29ee795c16e61cf4fa3c4a9c",
+     "license": "mit",
+     "params": 321323031390,
+     "safetensors_bytes": 328337455672,
+     "n_files": 74
+    },
+    {
+     "id": "zai-org/GLM-5.3",
+     "created": "2026-08-25",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 627866,
+     "sha": "ba32f8c19c8738e2c57c71798c601d477a7bf844",
+     "license": "other",
+     "params": 753329940480,
+     "safetensors_bytes": 755632050320,
+     "n_files": 156
+    },
+    {
+     "id": "zai-org/GLM-5.2",
+     "created": "2026-06-16",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1002857,
+     "sha": "cf457fa734ab149ffef225f80893eb38c6ff5cdc",
+     "license": "mit",
+     "params": 753329940480,
+     "safetensors_bytes": 1506667387408,
+     "n_files": 295
+    },
+    {
+     "id": "zai-org/GLM-5.2-FP8",
+     "created": "2026-06-16",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 42389,
+     "sha": "f33c6dc501ee5a2c7e35155653b1b1abbc320951",
+     "license": "mit",
+     "params": 753329940480,
+     "safetensors_bytes": 755632050320,
+     "n_files": 150
+    },
+    {
+     "id": "zai-org/SCAIL-2",
+     "created": "2026-06-09",
+     "pipeline": "image-to-video",
+     "gated": null,
+     "downloads": 13279
+    },
+    {
+     "id": "zai-org/GLM-5.1-FP8",
+     "created": "2026-04-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 24405
+    },
+    {
+     "id": "zai-org/GLM-5.1",
+     "created": "2026-04-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 109785
+    },
+    {
+     "id": "zai-org/GLM-5",
+     "created": "2026-02-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 172123
+    },
+    {
+     "id": "zai-org/GLM-5-FP8",
+     "created": "2026-02-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 29837
+    },
+    {
+     "id": "zai-org/GLM-OCR",
+     "created": "2026-01-30",
+     "pipeline": "image-to-text",
+     "gated": null,
+     "downloads": 2460284
+    },
+    {
+     "id": "zai-org/GLM-4.7-Flash",
+     "created": "2026-01-19",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 974786
+    },
+    {
+     "id": "zai-org/GLM-Image",
+     "created": "2026-01-08",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 27192
+    },
+    {
+     "id": "zai-org/GLM-4.7-FP8",
+     "created": "2025-12-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 13203
+    }
+   ]
+  },
+  "月之暗面": {
+   "origin": "CN",
+   "orgs": [
+    "moonshotai"
+   ],
+   "repos": [
+    {
+     "id": "moonshotai/Kimi-K3.1-Pro",
+     "created": "2026-11-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 139722,
+     "sha": "80aff651e9b2d2f5b9f70f92a0a7a77054418e16",
+     "license": "other",
+     "params": 2780110363392,
+     "safetensors_bytes": 1561293160568,
+     "n_files": 112
+    },
+    {
+     "id": "moonshotai/Kimi-K3",
+     "created": "2026-06-13",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 472654,
+     "sha": "0352df43ab9ad7b90c37b473adbcdda2d4a7a66b",
+     "license": "other",
+     "params": 2779931837184,
+     "safetensors_bytes": 1560936091448,
+     "n_files": 119
+    },
+    {
+     "id": "moonshotai/Kimi-K2.7-Code",
+     "created": "2026-06-11",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 316676
+    },
+    {
+     "id": "moonshotai/Kimi-K2.6",
+     "created": "2026-04-14",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 128247,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "moonshotai/Kimi-K2.5",
+     "created": "2026-01-01",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 266885,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "moonshotai/Kimi-K2-Thinking",
+     "created": "2025-11-04",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 58466,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "moonshotai/Kimi-Linear-48B-A3B-Base",
+     "created": "2025-10-30",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4650
+    },
+    {
+     "id": "moonshotai/Kimi-Linear-48B-A3B-Instruct",
+     "created": "2025-10-30",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 31403,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "moonshotai/Kimi-K2-Instruct-0905",
+     "created": "2025-09-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 13715
+    },
+    {
+     "id": "moonshotai/Kimi-K2-Instruct",
+     "created": "2025-07-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 185377
+    },
+    {
+     "id": "moonshotai/Kimi-K2-Base",
+     "created": "2025-07-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 11345
+    },
+    {
+     "id": "moonshotai/Kimi-VL-A3B-Thinking-2506",
+     "created": "2025-06-21",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 20004
+    },
+    {
+     "id": "moonshotai/Kimi-Dev-72B",
+     "created": "2025-06-16",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4340
+    },
+    {
+     "id": "moonshotai/Kimi-Audio-7B",
+     "created": "2025-04-25",
+     "pipeline": "text-to-speech",
+     "gated": null,
+     "downloads": 583
+    },
+    {
+     "id": "moonshotai/Kimi-Audio-7B-Instruct",
+     "created": "2025-04-25",
+     "pipeline": "text-to-speech",
+     "gated": null,
+     "downloads": 8371
+    }
+   ]
+  },
+  "腾讯": {
+   "origin": "CN",
+   "orgs": [
+    "tencent"
+   ],
+   "repos": [
+    {
+     "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
+     "created": "2026-11-30",
+     "pipeline": "text-ranking",
+     "gated": null,
+     "downloads": 736
+    },
+    {
+     "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-2B",
+     "created": "2026-11-30",
+     "pipeline": "text-ranking",
+     "gated": null,
+     "downloads": 797
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-m-hy05-RoboTwin",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 35
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-s-rynn1.1",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-m-hy05",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-s-hy05",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-nano-hy05",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-m-umt5",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-s-umt5",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0-nano-umt5",
+     "created": "2026-11-27",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "tencent/Hy-Embodied-Apexio-1.0",
+     "created": "2026-11-27",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "tencent/WePocketModel1.0-4B-MLX",
+     "created": "2026-11-25",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1202
+    },
+    {
+     "id": "tencent/WePocketModel1.0-2B-MLX",
+     "created": "2026-11-25",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2106
+    },
+    {
+     "id": "tencent/OmniEVIE-4B",
+     "created": "2026-11-24",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 2651
+    },
+    {
+     "id": "tencent/WeMM-Ecom-35B-A3B-GPTQ",
+     "created": "2026-11-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2300
+    }
+   ]
+  },
+  "百度": {
+   "origin": "CN",
+   "orgs": [
+    "baidu"
+   ],
+   "repos": [
+    {
+     "id": "baidu/Unlimited-SVG",
+     "created": "2026-11-25",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 28491,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "baidu/ERNIE-5.5-Flash-Preview-BF16",
+     "created": "2026-11-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3047,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "baidu/ERNIE-5.5-Flash-Preview-FP8",
+     "created": "2026-11-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2138,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "baidu/ERNIE-5.5-Flash-Preview",
+     "created": "2026-11-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 14052,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "baidu/Unlimited-OCR-2",
+     "created": "2026-10-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 393588
+    },
+    {
+     "id": "baidu/ERNIE-5.5-Flash-Base",
+     "created": "2026-10-21",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 7464
+    },
+    {
+     "id": "baidu/ERNIE-5.5-Flash-Base-BF16",
+     "created": "2026-10-21",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3335
+    },
+    {
+     "id": "baidu/Unlimited-OCR",
+     "created": "2026-06-19",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 4613337
+    },
+    {
+     "id": "baidu/NAVA",
+     "created": "2026-05-29",
+     "pipeline": "text-to-video",
+     "gated": null,
+     "downloads": 1607
+    },
+    {
+     "id": "baidu/ERNIE-Image-Aes",
+     "created": "2026-05-18",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 4743,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "baidu/ERNIE-Image",
+     "created": "2026-04-07",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 2236
+    },
+    {
+     "id": "baidu/ERNIE-Image-Turbo",
+     "created": "2026-04-02",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 1973
+    },
+    {
+     "id": "baidu/Qianfan-OCR",
+     "created": "2026-03-18",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 16385
+    },
+    {
+     "id": "baidu/ERNIE-4.5-VL-28B-A3B-Thinking",
+     "created": "2025-11-07",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2842,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "baidu/Qianfan-VL-70B",
+     "created": "2025-09-16",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 277
+    }
+   ]
+  },
+  "MiniMax": {
+   "origin": "CN",
+   "orgs": [
+    "MiniMaxAI"
+   ],
+   "repos": [
+    {
+     "id": "MiniMaxAI/MiniMax-H3-Image-PE",
+     "created": "2026-11-08",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 7688,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-H3-Image",
+     "created": "2026-11-03",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 1406142
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+     "created": "2026-10-17",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 134643,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-Music3",
+     "created": "2026-08-07",
+     "pipeline": "text-to-audio",
+     "gated": null,
+     "downloads": 5360
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-H3",
+     "created": "2026-07-28",
+     "pipeline": "image-text-to-video",
+     "gated": null,
+     "downloads": 5552572
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M3-MXFP8",
+     "created": "2026-06-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 104570,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M3",
+     "created": "2026-06-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 376483,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M2.7",
+     "created": "2026-04-09",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 145196,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M2.5",
+     "created": "2026-02-12",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 173026,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M2.1",
+     "created": "2025-12-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 12499
+    },
+    {
+     "id": "MiniMaxAI/VTP-Large-f16d64",
+     "created": "2025-12-16",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 1781
+    },
+    {
+     "id": "MiniMaxAI/VTP-Base-f16d64",
+     "created": "2025-12-16",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 622
+    },
+    {
+     "id": "MiniMaxAI/VTP-Small-f16d64",
+     "created": "2025-12-16",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 709
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M2",
+     "created": "2025-10-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 92977
+    },
+    {
+     "id": "MiniMaxAI/MiniMax-M1-40k-hf",
+     "created": "2025-07-01",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 617
+    }
+   ]
+  },
+  "阶跃星辰": {
+   "origin": "CN",
+   "orgs": [
+    "stepfun-ai"
+   ],
+   "repos": [
+    {
+     "id": "stepfun-ai/Step-5-Preview-NVFP4",
+     "created": "2026-10-14",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1784,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "stepfun-ai/Step-5-Preview-BF16",
+     "created": "2026-09-20",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 2800,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "stepfun-ai/Step-5-Preview",
+     "created": "2026-09-20",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 13585,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "stepfun-ai/Step-3.7-Flash-GGUF",
+     "created": "2026-05-28",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 23543
+    },
+    {
+     "id": "stepfun-ai/Step-3.7-Flash-NVFP4",
+     "created": "2026-05-27",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1669,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "stepfun-ai/Step-3.7-Flash-FP8",
+     "created": "2026-05-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2475,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "stepfun-ai/Step-3.7-Flash",
+     "created": "2026-05-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 13466,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "stepfun-ai/Step-3.5-Flash-Base",
+     "created": "2026-03-02",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2167
+    },
+    {
+     "id": "stepfun-ai/Step-3.5-Flash-Base-Midtrain",
+     "created": "2026-03-02",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2902
+    },
+    {
+     "id": "stepfun-ai/NextStep-1.1-Pretrain-256px",
+     "created": "2026-02-16",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 942
+    },
+    {
+     "id": "stepfun-ai/Step-3.5-Flash-GGUF-Q8_0",
+     "created": "2026-02-07",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 101
+    },
+    {
+     "id": "stepfun-ai/Step3-VL-10B-FP8",
+     "created": "2026-02-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 332
+    },
+    {
+     "id": "stepfun-ai/Step-3.5-Flash-GGUF-Q4_K_S",
+     "created": "2026-02-01",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1224
+    },
+    {
+     "id": "stepfun-ai/Step-3.5-Flash-FP8",
+     "created": "2026-02-01",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 689
+    },
+    {
+     "id": "stepfun-ai/Step-3.5-Flash",
+     "created": "2026-02-01",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 170677
+    }
+   ]
+  },
+  "面壁智能": {
+   "origin": "CN",
+   "orgs": [
+    "openbmb"
+   ],
+   "repos": [
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-Q3_gud-LCO-GGUF",
+     "created": "2026-11-26",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 9009
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-Q4_K_M-LCO-GGUF",
+     "created": "2026-11-26",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3848
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-LiteRT",
+     "created": "2026-11-25",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 154,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-GPTQ",
+     "created": "2026-11-24",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1806
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-DSpark-GGUF",
+     "created": "2026-11-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 8407
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-DSpark",
+     "created": "2026-11-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3156,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-MLX",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3526
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-GGUF",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 122223
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-Base",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1220
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-Midtrain",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1227,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B-SFT",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1392,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openbmb/MiniCPM5-15B-A2.5B",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 16940,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openbmb/MiniCPM-OCR-Jev-gguf",
+     "created": "2026-10-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 52710
+    },
+    {
+     "id": "openbmb/MiniCPM-OCR-1.0-DSpark-gguf",
+     "created": "2026-10-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 18210
+    },
+    {
+     "id": "openbmb/MiniCPM-OCR-1.0-DSpark",
+     "created": "2026-10-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 20633
+    }
+   ]
+  },
+  "上海人工智能实验室": {
+   "origin": "CN",
+   "orgs": [
+    "internlm"
+   ],
+   "repos": [
+    {
+     "id": "internlm/Sage-Med-Preview",
+     "created": "2026-11-27",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2298,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "internlm/Sage-Interaction",
+     "created": "2026-11-23",
+     "pipeline": "any-to-any",
+     "gated": null,
+     "downloads": 2437,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "internlm/Sage-S2.1-Flash",
+     "created": "2026-11-15",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 3178,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "internlm/Sage-S2.1-Flash-FP8",
+     "created": "2026-11-13",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1200,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "internlm/Sage-SciPerception",
+     "created": "2026-11-06",
+     "pipeline": "other",
+     "gated": null,
+     "downloads": 2820
+    },
+    {
+     "id": "internlm/Sage-S2.1",
+     "created": "2026-10-23",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 3043,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "internlm/Sage-S2.1-FP8",
+     "created": "2026-10-23",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 987,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "internlm/AdvancedMathBench-AutoVerifier",
+     "created": "2026-09-29",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1404
+    },
+    {
+     "id": "internlm/Intern-Decision-4B",
+     "created": "2026-09-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 6935
+    },
+    {
+     "id": "internlm/Intern-Decision-2B",
+     "created": "2026-09-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2336
+    },
+    {
+     "id": "internlm/Intern-Decision-0.8B",
+     "created": "2026-09-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 4430
+    },
+    {
+     "id": "internlm/Atria-Dawn-Preview-Ascend-w8a8",
+     "created": "2026-09-15",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 667
+    },
+    {
+     "id": "internlm/Intern-S2-397B",
+     "created": "2026-09-13",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 836
+    },
+    {
+     "id": "internlm/Atria-Dawn-Preview-FP8",
+     "created": "2026-09-12",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 130
+    },
+    {
+     "id": "internlm/Intern-S2-397B-FP8",
+     "created": "2026-09-11",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 467
+    }
+   ]
+  },
+  "零一万物": {
+   "origin": "CN",
+   "orgs": [
+    "01-ai"
+   ],
+   "repos": [
+    {
+     "id": "01-ai/Yi-Coder-9B-Chat",
+     "created": "2024-08-21",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 11268
+    },
+    {
+     "id": "01-ai/Yi-Coder-1.5B-Chat",
+     "created": "2024-08-21",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2418
+    },
+    {
+     "id": "01-ai/Yi-Coder-1.5B",
+     "created": "2024-08-15",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 821
+    },
+    {
+     "id": "01-ai/Yi-Coder-9B",
+     "created": "2024-08-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 11685
+    },
+    {
+     "id": "01-ai/Yi-1.5-9B-Chat-16K",
+     "created": "2024-05-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 10652,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "01-ai/Yi-1.5-34B-Chat-16K",
+     "created": "2024-05-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 10077,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "01-ai/Yi-1.5-9B-32K",
+     "created": "2024-05-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 10130,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "01-ai/Yi-1.5-34B-32K",
+     "created": "2024-05-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 10185,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "01-ai/Yi-1.5-6B-Chat",
+     "created": "2024-05-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 6494,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "01-ai/Yi-1.5-9B",
+     "created": "2024-05-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 17210,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "01-ai/Yi-1.5-34B",
+     "created": "2024-05-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 10757
+    },
+    {
+     "id": "01-ai/Yi-1.5-6B",
+     "created": "2024-05-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 15579
+    },
+    {
+     "id": "01-ai/Yi-1.5-34B-Chat",
+     "created": "2024-05-10",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 18263
+    },
+    {
+     "id": "01-ai/Yi-1.5-9B-Chat",
+     "created": "2024-05-10",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 17870
+    },
+    {
+     "id": "01-ai/Yi-9B-200K",
+     "created": "2024-03-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 9902
+    }
+   ]
+  },
+  "字节跳动": {
+   "origin": "CN",
+   "orgs": [
+    "ByteDance-Seed"
+   ],
+   "repos": [
+    {
+     "id": "ByteDance-Seed/Cola2",
+     "created": "2026-11-06",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3580,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE",
+     "created": "2026-11-05",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "ByteDance-Seed/Cross-Layer-TopK-CLT",
+     "created": "2026-11-05",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 815
+    },
+    {
+     "id": "ByteDance-Seed/GenFirst",
+     "created": "2026-10-29",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "ByteDance-Seed/PAR",
+     "created": "2026-07-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ByteDance-Seed/TaskMem",
+     "created": "2026-06-02",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 2252,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ByteDance-Seed/SimArt",
+     "created": "2026-05-19",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ByteDance-Seed/Cola-DLM",
+     "created": "2026-05-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 79,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ByteDance-Seed/Stable-DiffCoder-8B-Instruct",
+     "created": "2026-01-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1326
+    },
+    {
+     "id": "ByteDance-Seed/Stable-DiffCoder-8B-Base",
+     "created": "2026-01-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 966
+    },
+    {
+     "id": "ByteDance-Seed/VINCIE-7B",
+     "created": "2026-01-06",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ByteDance-Seed/cryofm-v2",
+     "created": "2025-12-24",
+     "pipeline": "other",
+     "gated": null,
+     "downloads": 38
+    },
+    {
+     "id": "ByteDance-Seed/cryofm-v1",
+     "created": "2025-12-23",
+     "pipeline": "other",
+     "gated": null,
+     "downloads": 32
+    },
+    {
+     "id": "ByteDance-Seed/Adversarial-Flow-Models",
+     "created": "2025-12-02",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "ByteDance-Seed/ConfRover-interp-20M-v1.0",
+     "created": "2025-12-01",
+     "pipeline": "other",
+     "gated": null,
+     "downloads": 0
+    }
+   ]
+  },
+  "OpenAI": {
+   "origin": "US",
+   "orgs": [
+    "openai"
+   ],
+   "repos": [
+    {
+     "id": "openai/privacy-filter",
+     "created": "2026-04-17",
+     "pipeline": "token-classification",
+     "gated": null,
+     "downloads": 150255
+    },
+    {
+     "id": "openai/circuit-sparsity",
+     "created": "2025-12-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1852,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openai/gpt-oss-safeguard-20b",
+     "created": "2025-09-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 52991
+    },
+    {
+     "id": "openai/gpt-oss-safeguard-120b",
+     "created": "2025-09-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 24202
+    },
+    {
+     "id": "openai/gpt-oss-20b",
+     "created": "2025-08-04",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 5554525,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openai/gpt-oss-120b",
+     "created": "2025-08-04",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1969116,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openai/whisper-large-v3-turbo",
+     "created": "2024-10-01",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 4346741
+    },
+    {
+     "id": "openai/consistency-decoder",
+     "created": "2023-11-09",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 511
+    },
+    {
+     "id": "openai/whisper-large-v3",
+     "created": "2023-11-07",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 2942962
+    },
+    {
+     "id": "openai/diffusers-cd_imagenet64_l2",
+     "created": "2023-07-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 95,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openai/diffusers-ct_imagenet64",
+     "created": "2023-07-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 60,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openai/diffusers-cd_bedroom256_l2",
+     "created": "2023-07-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 36,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "openai/diffusers-cd_imagenet64_lpips",
+     "created": "2023-07-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 74
+    },
+    {
+     "id": "openai/diffusers-ct_bedroom256",
+     "created": "2023-07-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 35
+    },
+    {
+     "id": "openai/diffusers-cd_cat256_l2",
+     "created": "2023-07-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 29
+    }
+   ]
+  },
+  "Microsoft": {
+   "origin": "US",
+   "orgs": [
+    "microsoft"
+   ],
+   "repos": [
+    {
+     "id": "microsoft/Sico-GUI-9B",
+     "created": "2026-12-04",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 442,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "microsoft/Sico-GUI-4B",
+     "created": "2026-12-04",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 590,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "microsoft/Sico-GUI-2B",
+     "created": "2026-12-04",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 432,
+     "sha": "6eb7330c22c38265627c6021bb6ce4d84358edee",
+     "license": "mit",
+     "params": 2213241664,
+     "safetensors_bytes": 4426558864,
+     "n_files": 13
+    },
+    {
+     "id": "microsoft/Sico-GUI-0.8B",
+     "created": "2026-12-04",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 421,
+     "sha": "47fd0a531fb595765c3aac35f39eda6fa68201db",
+     "license": "mit",
+     "params": 852985920,
+     "safetensors_bytes": 1706030528,
+     "n_files": 13
+    },
+    {
+     "id": "microsoft/vermeer-L-esm6B-multiscale",
+     "created": "2026-11-30",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "9f3afce03496c0564c19e5c54028d5ec7a98c4cb",
+     "license": null,
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 3
+    },
+    {
+     "id": "microsoft/vermeer-L-CA",
+     "created": "2026-11-30",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "e24515c3cad5045ada794c81d1ff0cefd4519e26",
+     "license": null,
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 3
+    },
+    {
+     "id": "microsoft/CogACT2-RoboDojo",
+     "created": "2026-11-26",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 95
+    },
+    {
+     "id": "microsoft/CogACT2-RoboTwin-CleanRandom",
+     "created": "2026-11-26",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 58
+    },
+    {
+     "id": "microsoft/CogACT2-RoboTwin-Clean",
+     "created": "2026-11-26",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 59
+    },
+    {
+     "id": "microsoft/CogACT2-LIBERO",
+     "created": "2026-11-26",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 97
+    },
+    {
+     "id": "microsoft/Aion-1.0-Instruct-2.3B-ONNX-WebGPU",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 310
+    },
+    {
+     "id": "microsoft/Aion-1.0-Instruct-2.3B",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 11706
+    },
+    {
+     "id": "microsoft/Mage-VL-Cowork",
+     "created": "2026-10-30",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 4746
+    },
+    {
+     "id": "microsoft/Sentiment-Analysis-7B",
+     "created": "2026-10-17",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2433
+    },
+    {
+     "id": "microsoft/scFM-dataselection",
+     "created": "2026-10-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    }
+   ]
+  },
+  "Google": {
+   "origin": "US",
+   "orgs": [
+    "google"
+   ],
+   "repos": [
+    {
+     "id": "google/medgemma-2-26B-A4B-it",
+     "created": "2026-12-01",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 6562,
+     "sha": "7b3cfd24a9016d61812993108993b225c840f38e",
+     "license": "other",
+     "params": 25805936206,
+     "safetensors_bytes": 51612009348,
+     "n_files": 11
+    },
+    {
+     "id": "google/medgemma-2-E4B-it",
+     "created": "2026-12-01",
+     "pipeline": "any-to-any",
+     "gated": null,
+     "downloads": 5849,
+     "sha": "394ee9f08c07a240872abc64a7b63e0bb8cbc13b",
+     "license": "other",
+     "params": 7996156490,
+     "safetensors_bytes": 15992595884,
+     "n_files": 9
+    },
+    {
+     "id": "google/cellgemma-e4b",
+     "created": "2026-09-27",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 16530,
+     "sha": "6212145e0131d3744171739ea5232afc6aaa7c76",
+     "license": "apache-2.0",
+     "params": 7730531370,
+     "safetensors_bytes": 15461297328,
+     "n_files": 51
+    },
+    {
+     "id": "google/embeddinggemma-2",
+     "created": "2026-09-14",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 377981
+    },
+    {
+     "id": "google/gnm-v3",
+     "created": "2026-09-01",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "c01e90d298d82301f9fd18f54806be751775cb7c",
+     "license": "apache-2.0",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 5
+    },
+    {
+     "id": "google/timesfm-3.0-pytorch",
+     "created": "2026-08-24",
+     "pipeline": "time-series-forecasting",
+     "gated": null,
+     "downloads": 302771
+    },
+    {
+     "id": "google/tipsv1-g14-lowres",
+     "created": "2026-08-19",
+     "pipeline": "zero-shot-image-classification",
+     "gated": null,
+     "downloads": 1148
+    },
+    {
+     "id": "google/tipsv1-g14",
+     "created": "2026-08-19",
+     "pipeline": "zero-shot-image-classification",
+     "gated": null,
+     "downloads": 531
+    },
+    {
+     "id": "google/tipsv1-so400m14",
+     "created": "2026-08-19",
+     "pipeline": "zero-shot-image-classification",
+     "gated": null,
+     "downloads": 538
+    },
+    {
+     "id": "google/tipsv1-l14",
+     "created": "2026-08-19",
+     "pipeline": "zero-shot-image-classification",
+     "gated": null,
+     "downloads": 492
+    },
+    {
+     "id": "google/tipsv1-b14",
+     "created": "2026-08-19",
+     "pipeline": "zero-shot-image-classification",
+     "gated": null,
+     "downloads": 490
+    },
+    {
+     "id": "google/tipsv1-s14",
+     "created": "2026-08-19",
+     "pipeline": "zero-shot-image-classification",
+     "gated": null,
+     "downloads": 603
+    },
+    {
+     "id": "google/tabfm-1.1.0-pytorch",
+     "created": "2026-07-31",
+     "pipeline": "tabular-classification",
+     "gated": null,
+     "downloads": 1790
+    },
+    {
+     "id": "google/tabfm-1.0.0-jax",
+     "created": "2026-06-29",
+     "pipeline": "tabular-classification",
+     "gated": null,
+     "downloads": 471
+    },
+    {
+     "id": "google/tabfm-1.0.0-pytorch",
+     "created": "2026-06-29",
+     "pipeline": "tabular-classification",
+     "gated": null,
+     "downloads": 22622
+    }
+   ]
+  },
+  "Meta": {
+   "origin": "US",
+   "orgs": [
+    "meta-llama"
+   ],
+   "repos": [
+    {
+     "id": "meta-llama/Llama-Prompt-Guard-2-86M",
+     "created": "2025-04-28",
+     "pipeline": "text-classification",
+     "gated": null,
+     "downloads": 107556
+    },
+    {
+     "id": "meta-llama/Llama-Prompt-Guard-2-22M",
+     "created": "2025-04-28",
+     "pipeline": "text-classification",
+     "gated": null,
+     "downloads": 8957
+    },
+    {
+     "id": "meta-llama/Llama-Guard-4-12B",
+     "created": "2025-04-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 175739
+    },
+    {
+     "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8-Original",
+     "created": "2025-04-04",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 4,
+     "sha": "a9fb9bc25a0f8eabc6b1d523c8605bbc2dd5135b",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 23
+    },
+    {
+     "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-Original",
+     "created": "2025-04-04",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 7,
+     "sha": "67c56dfc0e87cd4ade6ec403b59fa7922b762b13",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 14
+    },
+    {
+     "id": "meta-llama/Llama-4-Maverick-17B-128E-Original",
+     "created": "2025-04-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 4,
+     "sha": "75aef8815de2a5f56187cded0c90eb99584449d0",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 15
+    },
+    {
+     "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct-Original",
+     "created": "2025-04-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 7,
+     "sha": "7f5043965c80ac0318b2e36c37a559a6a4d6b105",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 15
+    },
+    {
+     "id": "meta-llama/Llama-4-Scout-17B-16E-Original",
+     "created": "2025-04-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 4,
+     "sha": "80eeefb1d87c2cef9341b7e63f53318404e7cb3f",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 15
+    },
+    {
+     "id": "meta-llama/Llama-4-Maverick-17B-128E",
+     "created": "2025-04-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2448,
+     "sha": "10751cb97a4d7c90f7ed89196b98eb8220cfa1c2",
+     "license": "other",
+     "params": 401583781376,
+     "safetensors_bytes": 803167703320,
+     "n_files": 68
+    },
+    {
+     "id": "meta-llama/Llama-4-Scout-17B-16E",
+     "created": "2025-04-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1530
+    },
+    {
+     "id": "meta-llama/Llama-4-Scout-17B-16E-Instruct",
+     "created": "2025-04-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 107604
+    },
+    {
+     "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+     "created": "2025-04-01",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 20833
+    },
+    {
+     "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
+     "created": "2025-04-01",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 5121
+    },
+    {
+     "id": "meta-llama/Llama-3.3-70B-Instruct",
+     "created": "2024-11-26",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 279661
+    },
+    {
+     "id": "meta-llama/Llama-3.2-3B-Instruct-SpinQuant_INT4_EO8",
+     "created": "2024-10-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 90
+    }
+   ]
+  },
+  "IBM": {
+   "origin": "US",
+   "orgs": [
+    "ibm-granite"
+   ],
+   "repos": [
+    {
+     "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
+     "created": "2026-12-01",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 7923
+    },
+    {
+     "id": "ibm-granite/granite-docling-v2-500m-mlx",
+     "created": "2026-11-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1332
+    },
+    {
+     "id": "ibm-granite/granite-docling-v2-2b-mlx",
+     "created": "2026-11-26",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1743
+    },
+    {
+     "id": "ibm-granite/granite-docling-v2-2b",
+     "created": "2026-11-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 15436,
+     "sha": "1188de9c73d1944d15bbd03ea8691fffe9d1ac09",
+     "license": "apache-2.0",
+     "params": 2683522544,
+     "safetensors_bytes": 5367138000,
+     "n_files": 15
+    },
+    {
+     "id": "ibm-granite/granite-embedding-748m-vision-r2",
+     "created": "2026-10-30",
+     "pipeline": "visual-document-retrieval",
+     "gated": null,
+     "downloads": 830
+    },
+    {
+     "id": "ibm-granite/granite-speech-5.0-2b-ONNX",
+     "created": "2026-10-28",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 2713
+    },
+    {
+     "id": "ibm-granite/granite-switch-4.1-8b-GGUF",
+     "created": "2026-10-22",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 11001
+    },
+    {
+     "id": "ibm-granite/granite-switch-4.1-30b-GGUF",
+     "created": "2026-10-22",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 6380
+    },
+    {
+     "id": "ibm-granite/granite-switch-4.1-8b",
+     "created": "2026-10-14",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4983,
+     "sha": "fb4aa7877e13e5fe09ca328713dc1db72a3f93ce",
+     "license": "apache-2.0",
+     "params": 8776400896,
+     "safetensors_bytes": 17554232752,
+     "n_files": 20
+    },
+    {
+     "id": "ibm-granite/granite-switch-4.1-30b",
+     "created": "2026-10-14",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3132,
+     "sha": "eb206725d03c0f1c409ce3aa512afe325fdf8731",
+     "license": "apache-2.0",
+     "params": 29989814272,
+     "safetensors_bytes": 59981121744,
+     "n_files": 29
+    },
+    {
+     "id": "ibm-granite/granite-speech-5.0-2b-GGUF",
+     "created": "2026-10-14",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 7947
+    },
+    {
+     "id": "ibm-granite/granite-vision-5.0-4b",
+     "created": "2026-10-14",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2346,
+     "sha": "3f336654d2c97e104c69039dbaa86aad50754069",
+     "license": "apache-2.0",
+     "params": 3997203904,
+     "safetensors_bytes": 7994560328,
+     "n_files": 30
+    },
+    {
+     "id": "ibm-granite/granite-speech-5.0-2b",
+     "created": "2026-10-07",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 19024
+    },
+    {
+     "id": "ibm-granite/ensemble-forecasting-with-ibm-granite-time-series",
+     "created": "2026-10-01",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "9e40215ce1dc680969604cd977e7a06fe17e82f1",
+     "license": null,
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 3
+    },
+    {
+     "id": "ibm-granite/granite-4.1-8b-llmon-preview",
+     "created": "2026-10-01",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2338,
+     "sha": "e1787b0329a1abf7e58337a9988a68884a5ec629",
+     "license": "apache-2.0",
+     "params": 8791592960,
+     "safetensors_bytes": 17583228544,
+     "n_files": 8
+    }
+   ]
+  },
+  "NVIDIA": {
+   "origin": "US",
+   "orgs": [
+    "nvidia"
+   ],
+   "repos": [
+    {
+     "id": "nvidia/failure-gen-yam-bimanual-inference",
+     "created": "2026-12-03",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "nvidia/asenavln-4b",
+     "created": "2026-12-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 915,
+     "sha": "99061da317e612db070ce3eeef3e3fade5bc2bc4",
+     "license": "other",
+     "params": 4441253888,
+     "safetensors_bytes": 9667384160,
+     "n_files": 21
+    },
+    {
+     "id": "nvidia/Alpamayo2-Edge-Robotics",
+     "created": "2026-11-30",
+     "pipeline": "robotics",
+     "gated": null,
+     "downloads": 738
+    },
+    {
+     "id": "nvidia/MiniMax-H3-FP8",
+     "created": "2026-11-25",
+     "pipeline": "text-to-video",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "nvidia/MiniMax-H3-NVFP4",
+     "created": "2026-11-25",
+     "pipeline": "text-to-video",
+     "gated": null,
+     "downloads": 1
+    },
+    {
+     "id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
+     "created": "2026-11-25",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1170,
+     "sha": "b67d4a70dafac4a1417fb32e7d02ef9ddf08370a",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 19405913148,
+     "n_files": 10
+    },
+    {
+     "id": "nvidia/CodonFM-Encodon-5B-v1",
+     "created": "2026-11-24",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1351,
+     "sha": "e46dab6361bc8d909f85f113c0a894ce1455fac2",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 19405913148,
+     "n_files": 20
+    },
+    {
+     "id": "nvidia/Halos-Safety-Reasoner",
+     "created": "2026-11-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 30,
+     "sha": "5f2669f10539f2b15cf39f10f3ce8d37b59db2ce",
+     "license": "openmdw-1.1",
+     "params": 9409813744,
+     "safetensors_bytes": 37639347552,
+     "n_files": 96
+    },
+    {
+     "id": "nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+     "created": "2026-11-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 4
+    },
+    {
+     "id": "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+     "created": "2026-11-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 2
+    },
+    {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 963,
+     "sha": "a72c56a64fbff24246ca8ffb44e7e445c1d08631",
+     "license": "other",
+     "params": 5123178051,
+     "safetensors_bytes": 10246637612,
+     "n_files": 18
+    },
+    {
+     "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 5031,
+     "sha": "2d9e14bfc11f514814d65fd3c1f7126ded6cc524",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 9
+    },
+    {
+     "id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+     "created": "2026-11-18",
+     "pipeline": "text-ranking",
+     "gated": null,
+     "downloads": 2180
+    },
+    {
+     "id": "nvidia/MiMo-V2.6-Flash-RL-NVFP4",
+     "created": "2026-11-17",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 742
+    },
+    {
+     "id": "nvidia/Nemotron-3.5-Rerank-1B-BF16",
+     "created": "2026-11-13",
+     "pipeline": "text-ranking",
+     "gated": null,
+     "downloads": 22788
+    }
+   ]
+  },
+  "Mistral": {
+   "origin": "FR",
+   "orgs": [
+    "mistralai"
+   ],
+   "repos": [
+    {
+     "id": "mistralai/Mistral-Multimodal-Embed-1B",
+     "created": "2026-11-18",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 8338
+    },
+    {
+     "id": "mistralai/Mistral-Large-4-1T-A52B-NVFP4",
+     "created": "2026-10-15",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 2007,
+     "sha": "b8897f6fc5e86fadd6ebd0bddf08fe99591790db",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 610042251312,
+     "n_files": 44
+    },
+    {
+     "id": "mistralai/Timestral-123M",
+     "created": "2026-10-14",
+     "pipeline": "time-series-forecasting",
+     "gated": null,
+     "downloads": 6362
+    },
+    {
+     "id": "mistralai/Timestral-28M",
+     "created": "2026-10-14",
+     "pipeline": "time-series-forecasting",
+     "gated": null,
+     "downloads": 18667
+    },
+    {
+     "id": "mistralai/Timestral-5M",
+     "created": "2026-10-14",
+     "pipeline": "time-series-forecasting",
+     "gated": null,
+     "downloads": 9944
+    },
+    {
+     "id": "mistralai/Timestral-209M",
+     "created": "2026-10-14",
+     "pipeline": "time-series-forecasting",
+     "gated": null,
+     "downloads": 26789
+    },
+    {
+     "id": "mistralai/LIDstral-Arabic",
+     "created": "2026-10-08",
+     "pipeline": "text-classification",
+     "gated": null,
+     "downloads": 118
+    },
+    {
+     "id": "mistralai/Voxtral-Mini-4B-Realtime-Arabic",
+     "created": "2026-10-08",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 3148
+    },
+    {
+     "id": "mistralai/Mistral-Large-4-1T-A52B",
+     "created": "2026-09-30",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 21491,
+     "sha": "6c0166e17ab8a3d504ff1553804abec9fb0993dc",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 1060554587912,
+     "n_files": 69
+    },
+    {
+     "id": "mistralai/Shieldstral-1.0-3B",
+     "created": "2026-07-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 69436,
+     "sha": "2bee23abfda3100a092272f402910449148a4a64",
+     "license": "apache-2.0",
+     "params": 3849090048,
+     "safetensors_bytes": 15396476056,
+     "n_files": 12
+    },
+    {
+     "id": "mistralai/Leanstral-1.5-119B-A6B",
+     "created": "2026-07-01",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 917,
+     "sha": "bd2ed6eadc8dcf9dc9a1f206c17388bcf558c8b9",
+     "license": "apache-2.0",
+     "params": null,
+     "safetensors_bytes": 120927211040,
+     "n_files": 16
+    },
+    {
+     "id": "mistralai/Mistral-Medium-3.5-128B-EAGLE",
+     "created": "2026-04-27",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 688,
+     "sha": "d31694b0f55b51d4d962b5c3dbf0e03d1f019275",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 3070358348,
+     "n_files": 6
+    },
+    {
+     "id": "mistralai/Mistral-Medium-3.5-128B",
+     "created": "2026-03-31",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 15878,
+     "sha": "ff62230e1c990bdf05bbf6efa1c73fefe094ebf4",
+     "license": "other",
+     "params": 127704210176,
+     "safetensors_bytes": 267212267176,
+     "n_files": 25
+    },
+    {
+     "id": "mistralai/Leanstral-2603",
+     "created": "2026-03-11",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 196
+    },
+    {
+     "id": "mistralai/Mistral-Small-4-119B-2603-eagle",
+     "created": "2026-03-04",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 510
+    }
+   ]
+  },
+  "Cohere": {
+   "origin": "CA",
+   "orgs": [
+    "CohereLabs"
+   ],
+   "repos": [
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0-nano-vllm",
+     "created": "2026-12-04",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 8
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0-vllm",
+     "created": "2026-12-04",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 9
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0-nano",
+     "created": "2026-12-04",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 10
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-2.0",
+     "created": "2026-12-04",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 10
+    },
+    {
+     "id": "CohereLabs/tiny-aya-base-32K",
+     "created": "2026-09-08",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 92
+    },
+    {
+     "id": "CohereLabs/tiny-aya-en-thinker",
+     "created": "2026-09-02",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 264,
+     "sha": "61cef0915cd72ba134aa9aee04c276c641b2d699",
+     "license": "cc-by-nc-4.0",
+     "params": 3350243328,
+     "safetensors_bytes": 6700539432,
+     "n_files": 13
+    },
+    {
+     "id": "CohereLabs/tiny-aya-l2-thinker",
+     "created": "2026-09-02",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 66,
+     "sha": "a692a7bff493f7a0f2e0c821b4a795234c31d10e",
+     "license": "cc-by-nc-4.0",
+     "params": 3350243328,
+     "safetensors_bytes": 6700539432,
+     "n_files": 13
+    },
+    {
+     "id": "CohereLabs/North-Small-Translate-1.0-w4a16",
+     "created": "2026-08-14",
+     "pipeline": "translation",
+     "gated": null,
+     "downloads": 28
+    },
+    {
+     "id": "CohereLabs/North-Small-Translate-1.0",
+     "created": "2026-08-14",
+     "pipeline": "translation",
+     "gated": null,
+     "downloads": 58
+    },
+    {
+     "id": "CohereLabs/North-Small-Translate-1.0-fp8",
+     "created": "2026-08-14",
+     "pipeline": "translation",
+     "gated": null,
+     "downloads": 35
+    },
+    {
+     "id": "CohereLabs/North-Micro-Vision-Instruct",
+     "created": "2026-08-10",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 18159,
+     "sha": "fa548d9aa62c1220bfd21fc6cfc465f1bd2a1a40",
+     "license": "apache-2.0",
+     "params": 2484847856,
+     "safetensors_bytes": 4969765248,
+     "n_files": 11
+    },
+    {
+     "id": "CohereLabs/North-Mini-Code-1.0-eagle",
+     "created": "2026-07-24",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1418
+    },
+    {
+     "id": "CohereLabs/cohere-transcribe-arabic-07-2026",
+     "created": "2026-06-18",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 114675
+    },
+    {
+     "id": "CohereLabs/North-Mini-Code-1.0-w4a16",
+     "created": "2026-06-16",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 790
+    },
+    {
+     "id": "CohereLabs/North-Mini-Code-1.0-fp8",
+     "created": "2026-06-08",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1109
+    }
+   ]
+  },
+  "TII": {
+   "origin": "AE",
+   "orgs": [
+    "tiiuae"
+   ],
+   "repos": [
+    {
+     "id": "tiiuae/Falcon3-10B-Base-1.58bit-prequantized",
+     "created": "2026-04-30",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2595
+    },
+    {
+     "id": "tiiuae/Falcon-E-3B-Base-prequantized",
+     "created": "2026-04-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2874
+    },
+    {
+     "id": "tiiuae/Falcon-Perception-300M",
+     "created": "2026-04-03",
+     "pipeline": "object-detection",
+     "gated": null,
+     "downloads": 262
+    },
+    {
+     "id": "tiiuae/siglino-30M",
+     "created": "2026-03-18",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 185
+    },
+    {
+     "id": "tiiuae/siglino-70M",
+     "created": "2026-03-11",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 214
+    },
+    {
+     "id": "tiiuae/siglino-0.6B",
+     "created": "2026-03-11",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 292
+    },
+    {
+     "id": "tiiuae/siglino-moe-0.15-0.6B",
+     "created": "2026-03-11",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 131
+    },
+    {
+     "id": "tiiuae/Falcon-OCR",
+     "created": "2026-02-22",
+     "pipeline": "image-to-text",
+     "gated": null,
+     "downloads": 5066
+    },
+    {
+     "id": "tiiuae/Falcon-Perception",
+     "created": "2026-02-22",
+     "pipeline": "mask-generation",
+     "gated": null,
+     "downloads": 3017
+    },
+    {
+     "id": "tiiuae/Falcon-H1R-7B-FP8",
+     "created": "2026-01-28",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 222,
+     "sha": "9bde8a92a047447ca4b2625b7e505908f06fdd8b",
+     "license": "other",
+     "params": 7585648736,
+     "safetensors_bytes": 8386041144,
+     "n_files": 12
+    },
+    {
+     "id": "tiiuae/Falcon-H1-Tiny-Coder-90M",
+     "created": "2026-01-13",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 389
+    },
+    {
+     "id": "tiiuae/Falcon-H1-Tiny-R-90M-GGUF",
+     "created": "2026-01-13",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1187
+    },
+    {
+     "id": "tiiuae/Falcon-H1-Tiny-R-0.6B-GGUF",
+     "created": "2026-01-13",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1303
+    },
+    {
+     "id": "tiiuae/Falcon-H1-Tiny-Tool-Calling-90M-GGUF",
+     "created": "2026-01-13",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1323
+    },
+    {
+     "id": "tiiuae/Falcon-H1-Tiny-Coder-90M-GGUF",
+     "created": "2026-01-13",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 884
+    }
+   ]
+  },
+  "G42 Inception": {
+   "origin": "AE",
+   "orgs": [
+    "inceptionai"
+   ],
+   "repos": []
+  },
+  "LG": {
+   "origin": "KR",
+   "orgs": [
+    "LGAI-EXAONE"
+   ],
+   "repos": [
+    {
+     "id": "LGAI-EXAONE/K-EXAONE-2.0-750B-A37B-DSpark",
+     "created": "2026-07-30",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 301,
+     "sha": "e42409dbd652ade0bc043fd85ef0c86044f97b46",
+     "license": "apache-2.0",
+     "params": 751361363969,
+     "safetensors_bytes": 1502730340226,
+     "n_files": 31
+    },
+    {
+     "id": "LGAI-EXAONE/K-EXAONE-2.0-750B-A37B-NVFP4",
+     "created": "2026-07-30",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 402,
+     "sha": "360716a7e9cb1161906061d23fb9c68fe3767d6c",
+     "license": "apache-2.0",
+     "params": 410600277504,
+     "safetensors_bytes": 526334317048,
+     "n_files": 69
+    },
+    {
+     "id": "LGAI-EXAONE/K-EXAONE-2.0-750B-A37B-FP8",
+     "created": "2026-07-30",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 692,
+     "sha": "b219707595c1330a95964abf9a06e38dae2f062c",
+     "license": "apache-2.0",
+     "params": 749357484800,
+     "safetensors_bytes": 752091359872,
+     "n_files": 53
+    },
+    {
+     "id": "LGAI-EXAONE/K-EXAONE-2.0-750B-A37B",
+     "created": "2026-07-29",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 5565,
+     "sha": "fec0c8dd25fdd20ffd09869d5af5277966d5523d",
+     "license": "apache-2.0",
+     "params": 749357484800,
+     "safetensors_bytes": 1498722576624,
+     "n_files": 32
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-4.5-33B-AWQ",
+     "created": "2026-04-22",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2263
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-4.5-33B-GGUF",
+     "created": "2026-04-08",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 15028
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-4.5-33B-FP8",
+     "created": "2026-04-08",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2009,
+     "sha": "69570ad5d9a5159816ef267f2f4d37e36447f1be",
+     "license": "other",
+     "params": 34350097664,
+     "safetensors_bytes": 41307550432,
+     "n_files": 22
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-4.5-33B",
+     "created": "2026-04-04",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 29488,
+     "sha": "570aa4b15a4f45ba1133072b45f50198f6e3b4fd",
+     "license": "other",
+     "params": 34350097664,
+     "safetensors_bytes": 68700331096,
+     "n_files": 16
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-Path-2.0-rev-EGFR",
+     "created": "2026-03-04",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "LGAI-EXAONE/K-EXAONE-236B-A23B-FP8",
+     "created": "2026-01-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 505
+    },
+    {
+     "id": "LGAI-EXAONE/K-EXAONE-236B-A23B-GGUF",
+     "created": "2026-01-02",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2190
+    },
+    {
+     "id": "LGAI-EXAONE/K-EXAONE-236B-A23B",
+     "created": "2025-12-26",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 5819
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-Path-2.5",
+     "created": "2025-12-15",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 32
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-4.0.1-32B",
+     "created": "2025-07-29",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 8498
+    },
+    {
+     "id": "LGAI-EXAONE/EXAONE-4.0-1.2B-GGUF",
+     "created": "2025-07-11",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 8799
+    }
+   ]
+  },
+  "Naver": {
+   "origin": "KR",
+   "orgs": [
+    "naver-hyperclovax"
+   ],
+   "repos": [
+    {
+     "id": "naver-hyperclovax/HyperCLOVAX-SEED-Omni-8B",
+     "created": "2025-12-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2921,
+     "sha": "f1240321d60576b3917ad5a64e363f3555d1a4b8",
+     "license": "other",
+     "params": 10741664520,
+     "safetensors_bytes": 48028106646,
+     "n_files": 46
+    },
+    {
+     "id": "naver-hyperclovax/HyperCLOVAX-SEED-Think-32B",
+     "created": "2025-12-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 11342,
+     "sha": "3c2b6338613c4e5ede30788d868363125a262934",
+     "license": "other",
+     "params": 33313410304,
+     "safetensors_bytes": 66626957488,
+     "n_files": 29
+    },
+    {
+     "id": "naver-hyperclovax/HyperCLOVAX-SEED-Think-14B",
+     "created": "2025-07-21",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 5707,
+     "sha": "9b74e35d4c7e4ffec489f4171273caca8948a2b9",
+     "license": "other",
+     "params": 14748112896,
+     "safetensors_bytes": 58992499680,
+     "n_files": 24
+    },
+    {
+     "id": "naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-1.5B",
+     "created": "2025-04-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 858,
+     "sha": "0728a47d632019a8da5f53b663db1c175dc04115",
+     "license": "other",
+     "params": 1585547264,
+     "safetensors_bytes": 3171119736,
+     "n_files": 8
+    },
+    {
+     "id": "naver-hyperclovax/HyperCLOVAX-SEED-Vision-Instruct-3B",
+     "created": "2025-04-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2821,
+     "sha": "a78900bdac94cabc4648fe42c9ed31c3f4d522bd",
+     "license": "other",
+     "params": 3721243520,
+     "safetensors_bytes": 14885082392,
+     "n_files": 21
+    },
+    {
+     "id": "naver-hyperclovax/HyperCLOVAX-SEED-Text-Instruct-0.5B",
+     "created": "2025-04-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3800,
+     "sha": "3da5046fb0195d14f2497de198136987d35fd644",
+     "license": "other",
+     "params": 566281216,
+     "safetensors_bytes": 1132587360,
+     "n_files": 8
+    }
+   ]
+  },
+  "Upstage": {
+   "origin": "KR",
+   "orgs": [
+    "upstage"
+   ],
+   "repos": [
+    {
+     "id": "upstage/solar-mini-4-5-tokenizer",
+     "created": "2026-11-20",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "cf22fe839160eb37f2108a38483331bffc85fcab",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 6
+    },
+    {
+     "id": "upstage/solar-pro4-tokenizer",
+     "created": "2026-09-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "78b2fd7a08215aa7f0b3b1d536c5cdc1ca3346ac",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 6
+    },
+    {
+     "id": "upstage/Solar-Open2-250B",
+     "created": "2026-07-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 36717,
+     "sha": "9190fbe63a2ad8e17fc766ccceb36de7c66f004b",
+     "license": "other",
+     "params": 250287810304,
+     "safetensors_bytes": 500581539176,
+     "n_files": 108
+    },
+    {
+     "id": "upstage/TinySolar-187m-4k",
+     "created": "2026-05-27",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 124,
+     "sha": "9bc2a14e21139d6be3e275af927eb66111baa812",
+     "license": "apache-2.0",
+     "params": 187188224,
+     "safetensors_bytes": 374384920,
+     "n_files": 9
+    },
+    {
+     "id": "upstage/TinySolar-111m-4k",
+     "created": "2026-05-27",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 119,
+     "sha": "841e746774f6b2554e6634a9fdf36e48f5fb6b50",
+     "license": "apache-2.0",
+     "params": 111156224,
+     "safetensors_bytes": 222315824,
+     "n_files": 9
+    },
+    {
+     "id": "upstage/solar-pro3-tokenizer",
+     "created": "2026-01-23",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "c41b71f0519c580610cb0fd2af4ed2b23cad544f",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 6
+    },
+    {
+     "id": "upstage/Solar-Open-100B",
+     "created": "2025-12-10",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 31603
+    },
+    {
+     "id": "upstage/TFLOP",
+     "created": "2025-11-06",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 83
+    },
+    {
+     "id": "upstage/solar-pro2-tokenizer",
+     "created": "2025-07-08",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "upstage/solar-pro-tokenizer",
+     "created": "2024-11-15",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "upstage/solar-pro-preview-instruct",
+     "created": "2024-09-09",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4857
+    },
+    {
+     "id": "upstage/solar-docvision-preview-tokenizer",
+     "created": "2024-09-04",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "upstage/solar-pro-preview-tokenizer",
+     "created": "2024-09-04",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "upstage/solar-pro-preview-pretrained",
+     "created": "2024-08-29",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "upstage/solar-1-mini-tokenizer",
+     "created": "2024-05-02",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    }
+   ]
+  },
+  "Kakao": {
+   "origin": "KR",
+   "orgs": [
+    "kakaocorp"
+   ],
+   "repos": [
+    {
+     "id": "kakaocorp/kanana-2-audio-encoder-tiny",
+     "created": "2026-11-18",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 116
+    },
+    {
+     "id": "kakaocorp/kanana-2-audio-encoder-mediumplus",
+     "created": "2026-11-18",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 173
+    },
+    {
+     "id": "kakaocorp/kanana-2-v-decide-3b-2611",
+     "created": "2026-10-26",
+     "pipeline": "zero-shot-classification",
+     "gated": null,
+     "downloads": 2001
+    },
+    {
+     "id": "kakaocorp/kanana-2-vision-encoder-tiny",
+     "created": "2026-10-12",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 113
+    },
+    {
+     "id": "kakaocorp/kanana-2-vision-encoder-medium",
+     "created": "2026-10-12",
+     "pipeline": "image-feature-extraction",
+     "gated": null,
+     "downloads": 280
+    },
+    {
+     "id": "kakaocorp/lmspt",
+     "created": "2026-09-02",
+     "pipeline": "audio-to-audio",
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "kakaocorp/kanana-2-1.3b-instruct",
+     "created": "2026-07-24",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1756,
+     "sha": "bf4786aa2a1908adce942d53976270132732f720",
+     "license": "other",
+     "params": 1291478272,
+     "safetensors_bytes": 2582997160,
+     "n_files": 14
+    },
+    {
+     "id": "kakaocorp/kanana-2-3b-instruct",
+     "created": "2026-07-24",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 5638,
+     "sha": "6a5d7889964c4c590299d16e309eabab1f73f8a9",
+     "license": "other",
+     "params": 3508972032,
+     "safetensors_bytes": 7017984872,
+     "n_files": 12
+    },
+    {
+     "id": "kakaocorp/kanana-2-3b-base",
+     "created": "2026-07-24",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1090
+    },
+    {
+     "id": "kakaocorp/kanana-2-1.3b-base",
+     "created": "2026-07-24",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 761
+    },
+    {
+     "id": "kakaocorp/kanana-2-1.3b-embedding",
+     "created": "2026-05-27",
+     "pipeline": "sentence-similarity",
+     "gated": null,
+     "downloads": 747
+    },
+    {
+     "id": "kakaocorp/kanana-2-3b-embedding",
+     "created": "2026-05-27",
+     "pipeline": "sentence-similarity",
+     "gated": null,
+     "downloads": 372
+    },
+    {
+     "id": "kakaocorp/Kanana-1.5-o-9.8B-instruct-2602-API_Doc",
+     "created": "2026-03-04",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 0,
+     "sha": "a5290c528e4e547d24d9c53da6ff7ddf171119f6",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 34
+    },
+    {
+     "id": "kakaocorp/kanana-2-30b-a3b-thinking-2601",
+     "created": "2026-01-14",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3069,
+     "sha": "cdcbf8b811c21366f20f8a10a1f83183433c0844",
+     "license": "other",
+     "params": 30670809088,
+     "safetensors_bytes": 61343935056,
+     "n_files": 23
+    },
+    {
+     "id": "kakaocorp/kanana-2-30b-a3b-instruct-2601",
+     "created": "2026-01-14",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3784,
+     "sha": "4a781fe5027da4af8d8208cb21bc5108b913bb62",
+     "license": "other",
+     "params": 30670809088,
+     "safetensors_bytes": 61343935088,
+     "n_files": 23
+    }
+   ]
+  },
+  "Sarvam": {
+   "origin": "IN",
+   "orgs": [
+    "sarvamai"
+   ],
+   "repos": [
+    {
+     "id": "sarvamai/sarvam-105b-1711",
+     "created": "2026-11-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2008,
+     "sha": "e8a53d10330aa07c4ac007a9c3cb21524f0639e2",
+     "license": "apache-2.0",
+     "params": 56102772608,
+     "safetensors_bytes": 70146590250,
+     "n_files": 18
+    },
+    {
+     "id": "sarvamai/sarvam-105b-1711-bf16",
+     "created": "2026-11-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1657,
+     "sha": "a57c9d7a039433d097809c065ab6e71890950fd5",
+     "license": "apache-2.0",
+     "params": 106031767424,
+     "safetensors_bytes": 218222427042,
+     "n_files": 57
+    },
+    {
+     "id": "sarvamai/prism",
+     "created": "2026-11-02",
+     "pipeline": "text-classification",
+     "gated": null,
+     "downloads": 366
+    },
+    {
+     "id": "sarvamai/sarvam-30b-fp8",
+     "created": "2026-03-26",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2258,
+     "sha": "9de453e40f2fe9793172390de926dc7820003709",
+     "license": "apache-2.0",
+     "params": 32152650368,
+     "safetensors_bytes": 38626457968,
+     "n_files": 20
+    },
+    {
+     "id": "sarvamai/sarvam-105b-fp8",
+     "created": "2026-03-25",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 279,
+     "sha": "da36c0893e3cd11dd86087986ad7d46c9c1c8459",
+     "license": "apache-2.0",
+     "params": 106031767424,
+     "safetensors_bytes": 112528239472,
+     "n_files": 35
+    },
+    {
+     "id": "sarvamai/sarvam-30b-gguf",
+     "created": "2026-03-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 829
+    },
+    {
+     "id": "sarvamai/sarvam-105b-gguf",
+     "created": "2026-03-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 187
+    },
+    {
+     "id": "sarvamai/sarvam-105b",
+     "created": "2026-03-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 3765,
+     "sha": "abe264bdb8fb2244daadaa59ebc2020b3c139e89",
+     "license": "apache-2.0",
+     "params": 106031767424,
+     "safetensors_bytes": 424128591600,
+     "n_files": 98
+    },
+    {
+     "id": "sarvamai/sarvam-30b",
+     "created": "2026-03-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4494,
+     "sha": "2784c524a2f2a08f597adc5530d13ec66079e347",
+     "license": "apache-2.0",
+     "params": 32152650368,
+     "safetensors_bytes": 128611480816,
+     "n_files": 40
+    },
+    {
+     "id": "sarvamai/sarvam-translate",
+     "created": "2025-06-07",
+     "pipeline": "translation",
+     "gated": null,
+     "downloads": 53476
+    },
+    {
+     "id": "sarvamai/sarvam-m-gguf",
+     "created": "2025-05-24",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 105
+    },
+    {
+     "id": "sarvamai/sarvam-m-q8-gguf",
+     "created": "2025-05-24",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 121
+    },
+    {
+     "id": "sarvamai/sarvam-m",
+     "created": "2025-05-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4602
+    },
+    {
+     "id": "sarvamai/sarvam-1",
+     "created": "2024-10-23",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4785
+    },
+    {
+     "id": "sarvamai/sarvam-1-v0.5",
+     "created": "2024-08-13",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 801
+    }
+   ]
+  },
+  "Krutrim": {
+   "origin": "IN",
+   "orgs": [
+    "krutrim-ai-labs"
+   ],
+   "repos": [
+    {
+     "id": "krutrim-ai-labs/Chitranuvad",
+     "created": "2026-03-11",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 26,
+     "sha": "a5c57f60835eda850df22e580bd46b76dcb263f3",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 24
+    },
+    {
+     "id": "krutrim-ai-labs/Chitrapathak-1",
+     "created": "2026-03-11",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 50,
+     "sha": "2689cde0f004fca7feffb398c1e38db739aba529",
+     "license": "other",
+     "params": 7689600512,
+     "safetensors_bytes": 15379287320,
+     "n_files": 24
+    },
+    {
+     "id": "krutrim-ai-labs/Chitrapathak-2",
+     "created": "2026-03-11",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 131,
+     "sha": "e21a8b2983fdf6fbf335c9e5ae6a3e52ba9e5e3b",
+     "license": "other",
+     "params": 3754622976,
+     "safetensors_bytes": 8131668008,
+     "n_files": 19
+    },
+    {
+     "id": "krutrim-ai-labs/Krutrim-Translate",
+     "created": "2025-02-03",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 0,
+     "sha": "54a85d8f47b4b1268229d610b7b446389a84aca3",
+     "license": "other",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 19
+    },
+    {
+     "id": "krutrim-ai-labs/Krutrim-1-instruct",
+     "created": "2025-02-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 90,
+     "sha": "ef1e55353589e1b53f3c79b9526666ac8901df11",
+     "license": "other",
+     "params": 7345967616,
+     "safetensors_bytes": 14691957720,
+     "n_files": 31
+    },
+    {
+     "id": "krutrim-ai-labs/Dhwani",
+     "created": "2025-02-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 1,
+     "sha": "5432ef378aaea868be1882dfe68efff04ba3bb8a",
+     "license": null,
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 5
+    },
+    {
+     "id": "krutrim-ai-labs/Vyakyarth",
+     "created": "2025-02-02",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 82936
+    },
+    {
+     "id": "krutrim-ai-labs/Krutrim-2-instruct",
+     "created": "2025-02-02",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 329
+    },
+    {
+     "id": "krutrim-ai-labs/Chitrarth",
+     "created": "2025-02-02",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 133
+    }
+   ]
+  },
+  "AI Singapore": {
+   "origin": "SG",
+   "orgs": [
+    "aisingapore"
+   ],
+   "repos": [
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-9B-SpecDecoder",
+     "created": "2026-11-22",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 76
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-SpecDecoder",
+     "created": "2026-11-19",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 93
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-27B-SpecDecoder",
+     "created": "2026-11-19",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 91
+    },
+    {
+     "id": "aisingapore/Gemma-SEA-LION-v5-E2B-SpecDecoder",
+     "created": "2026-11-19",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 80
+    },
+    {
+     "id": "aisingapore/Nemotron-SEA-LION-v5-E4B-SpecDecoder",
+     "created": "2026-11-19",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 81
+    },
+    {
+     "id": "aisingapore/Gemma-SEA-LION-v5-E2B-GGUF",
+     "created": "2026-11-18",
+     "pipeline": "any-to-any",
+     "gated": null,
+     "downloads": 1840
+    },
+    {
+     "id": "aisingapore/Nemotron-SEA-LION-v5-E4B-GGUF",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1453
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-9B-GGUF",
+     "created": "2026-11-18",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2556
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-27B-GGUF",
+     "created": "2026-11-18",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1833
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-397B-A17B-Plus-GGUF",
+     "created": "2026-11-17",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 1541
+    },
+    {
+     "id": "aisingapore/Nemotron-SEA-LION-v5-E4B-INT4",
+     "created": "2026-11-17",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 85,
+     "sha": "425450d34e61a54126c1256e0b50bbd9a9266d0d",
+     "license": "mit",
+     "params": 7996156490,
+     "safetensors_bytes": 10400479628,
+     "n_files": 12
+    },
+    {
+     "id": "aisingapore/Nemotron-SEA-LION-v5-E4B-FP8",
+     "created": "2026-11-17",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 122,
+     "sha": "c416ec2ade5fe106ada86f0ab4989dc07d06e2ea",
+     "license": "mit",
+     "params": 7996156490,
+     "safetensors_bytes": 12020333508,
+     "n_files": 12
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-9B-INT4",
+     "created": "2026-11-16",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 85,
+     "sha": "c9297f075a5a7dc5929b05ca8abbbaf3faef878f",
+     "license": "mit",
+     "params": 9409813744,
+     "safetensors_bytes": 10045334272,
+     "n_files": 17
+    },
+    {
+     "id": "aisingapore/Qwen-SEA-LION-v5-9B-FP8",
+     "created": "2026-11-16",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 79,
+     "sha": "6ec8c3bbe28a987455ab28241c0fb8038eddb81f",
+     "license": "mit",
+     "params": 9409813744,
+     "safetensors_bytes": 12394969624,
+     "n_files": 17
+    },
+    {
+     "id": "aisingapore/Nemotron-SEA-LION-v5-E4B",
+     "created": "2026-11-14",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 521,
+     "sha": "2a0c16a598926b3ba0da0b65c5c6517f4e722a95",
+     "license": "mit",
+     "params": 7996156490,
+     "safetensors_bytes": 15992612746,
+     "n_files": 14
+    }
+   ]
+  },
+  "SB Intuitions": {
+   "origin": "JP",
+   "orgs": [
+    "sbintuitions"
+   ],
+   "repos": [
+    {
+     "id": "sbintuitions/ja-typo-detector-modernbert-ja-base-130m",
+     "created": "2026-11-12",
+     "pipeline": "token-classification",
+     "gated": null,
+     "downloads": 53
+    },
+    {
+     "id": "sbintuitions/ja-typo-detector-modernbert-ja-base-70m",
+     "created": "2026-11-12",
+     "pipeline": "token-classification",
+     "gated": null,
+     "downloads": 37
+    },
+    {
+     "id": "sbintuitions/ja-typo-detector-modernbert-ja-base-30m",
+     "created": "2026-11-12",
+     "pipeline": "token-classification",
+     "gated": null,
+     "downloads": 55
+    },
+    {
+     "id": "sbintuitions/ja-typo-detector-modernbert-ja-base-310m",
+     "created": "2026-11-12",
+     "pipeline": "token-classification",
+     "gated": null,
+     "downloads": 81
+    },
+    {
+     "id": "sbintuitions/kana-whisper",
+     "created": "2026-05-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 34816,
+     "sha": "88ecb3d79c5846cb4fcf76f4107b84c8fa2acd82",
+     "license": "mit",
+     "params": 808878080,
+     "safetensors_bytes": 3235581408,
+     "n_files": 14
+    },
+    {
+     "id": "sbintuitions/hikari-medium",
+     "created": "2026-05-08",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 184
+    },
+    {
+     "id": "sbintuitions/sarashina2.2-tts",
+     "created": "2026-04-16",
+     "pipeline": "text-to-speech",
+     "gated": null,
+     "downloads": 1012
+    },
+    {
+     "id": "sbintuitions/sarashina2.2-ocr",
+     "created": "2026-03-22",
+     "pipeline": "image-to-text",
+     "gated": null,
+     "downloads": 1635
+    },
+    {
+     "id": "sbintuitions/DuplexCascade",
+     "created": "2026-03-13",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 0,
+     "sha": "31c038ece2f006a28722dd60d1df3868fbb2cc42",
+     "license": "mit",
+     "params": null,
+     "safetensors_bytes": 17419657672,
+     "n_files": 10
+    },
+    {
+     "id": "sbintuitions/nest-ja-0.6b",
+     "created": "2026-02-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 333,
+     "sha": "730aea796a57d05609b7bc6b42619b8e803a9581",
+     "license": "mit",
+     "params": 607306752,
+     "safetensors_bytes": 2429294440,
+     "n_files": 10
+    },
+    {
+     "id": "sbintuitions/nest-ja-0.1b",
+     "created": "2026-02-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 167,
+     "sha": "42569ce4fc22b8247416aa8876a5bd195824a658",
+     "license": "mit",
+     "params": 108762112,
+     "safetensors_bytes": 435114480,
+     "n_files": 10
+    },
+    {
+     "id": "sbintuitions/diafill-sarashina2.2-3b-instruct",
+     "created": "2025-12-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 97,
+     "sha": "3cca6476ee64cdce3503548c5aa1f1b89085a268",
+     "license": "mit",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 15
+    },
+    {
+     "id": "sbintuitions/diafill-llm-jp-3.1-13b-instruct4",
+     "created": "2025-12-16",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 102,
+     "sha": "f34180ea556b61f96b535826dca6e5a7d8eb14ab",
+     "license": "apache-2.0",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 22
+    },
+    {
+     "id": "sbintuitions/sarashina2.2-vision-3b",
+     "created": "2025-11-19",
+     "pipeline": "image-to-text",
+     "gated": null,
+     "downloads": 1452
+    },
+    {
+     "id": "sbintuitions/sarashina-embedding-v2-1b",
+     "created": "2025-07-30",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 1827
+    }
+   ]
+  },
+  "Rakuten": {
+   "origin": "JP",
+   "orgs": [
+    "Rakuten"
+   ],
+   "repos": [
+    {
+     "id": "Rakuten/RakutenAI-3.0.1",
+     "created": "2026-11-04",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 283,
+     "sha": "d26b98504ce529851711938ae4fdb06beb07ca02",
+     "license": "apache-2.0",
+     "params": 684489845504,
+     "safetensors_bytes": 688586374464,
+     "n_files": 172
+    },
+    {
+     "id": "Rakuten/RakutenAI-7B-chat-onnx",
+     "created": "2026-07-27",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "Rakuten/RakutenAI-3.0",
+     "created": "2026-03-16",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 502,
+     "sha": "528c1d0b1066e4c1dc3ad75127db3824ae18ca62",
+     "license": "apache-2.0",
+     "params": 671026419200,
+     "safetensors_bytes": 673161950624,
+     "n_files": 172
+    },
+    {
+     "id": "Rakuten/rakuten-ai-7b-onnx",
+     "created": "2025-12-13",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 153
+    },
+    {
+     "id": "Rakuten/RakutenAI-2.0-mini",
+     "created": "2025-02-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 113,
+     "sha": "3740b0473010eb05d59143858408358bead777ba",
+     "license": "apache-2.0",
+     "params": 1534683136,
+     "safetensors_bytes": 3069389424,
+     "n_files": 8
+    },
+    {
+     "id": "Rakuten/RakutenAI-2.0-mini-instruct",
+     "created": "2025-02-04",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 851,
+     "sha": "6d902489587d324b7d5e201299e4e1a169f3a40b",
+     "license": "apache-2.0",
+     "params": 1534683136,
+     "safetensors_bytes": 3069389424,
+     "n_files": 15
+    },
+    {
+     "id": "Rakuten/RakutenAI-2.0-8x7B-instruct",
+     "created": "2025-01-31",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 80,
+     "sha": "66c35f6ad0e4446b2f06de22a63702688f928565",
+     "license": "apache-2.0",
+     "params": 46833864704,
+     "safetensors_bytes": 93667857680,
+     "n_files": 23
+    },
+    {
+     "id": "Rakuten/RakutenAI-2.0-8x7B",
+     "created": "2025-01-31",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 44,
+     "sha": "ce04b715c5cc3178782e7ef25134d912abcb0c3c",
+     "license": "apache-2.0",
+     "params": 46833864704,
+     "safetensors_bytes": 93667857680,
+     "n_files": 16
+    },
+    {
+     "id": "Rakuten/RakutenAI-7B-instruct",
+     "created": "2024-03-19",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 287
+    },
+    {
+     "id": "Rakuten/RakutenAI-7B-chat",
+     "created": "2024-03-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 277
+    },
+    {
+     "id": "Rakuten/RakutenAI-7B",
+     "created": "2024-03-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 185
+    }
+   ]
+  },
+  "Aleph Alpha": {
+   "origin": "DE",
+   "orgs": [
+    "Aleph-Alpha"
+   ],
+   "repos": [
+    {
+     "id": "Aleph-Alpha/Bienenelfe-1.1-GGUF",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 92474
+    },
+    {
+     "id": "Aleph-Alpha/Bienenelfe-1.1",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 5139,
+     "sha": "bedf8f6910453e42025b63ce207366ecd13b8609",
+     "license": "apache-2.0",
+     "params": 75112665344,
+     "safetensors_bytes": 77535570176,
+     "n_files": 42
+    },
+    {
+     "id": "Aleph-Alpha/Bienenelfe-1-BF16",
+     "created": "2026-10-02",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2511,
+     "sha": "a8c0b681612e3f2e60ead229d33dd529731b9053",
+     "license": "apache-2.0",
+     "params": 78103074560,
+     "safetensors_bytes": 156213402552,
+     "n_files": 40
+    },
+    {
+     "id": "Aleph-Alpha/Bienenelfe-1",
+     "created": "2026-10-02",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 9752,
+     "sha": "89dc958db810bb8d6371403b129b246d88095ddb",
+     "license": "apache-2.0",
+     "params": 78103074560,
+     "safetensors_bytes": 78841467208,
+     "n_files": 40
+    },
+    {
+     "id": "Aleph-Alpha/llama-3_1-70b-tfree-hat-sft",
+     "created": "2025-07-31",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 47,
+     "sha": "9e5ac787f88b93fe85d6b3f33840483fcc62976a",
+     "license": "other",
+     "params": 69302847488,
+     "safetensors_bytes": 138605797096,
+     "n_files": 44
+    },
+    {
+     "id": "Aleph-Alpha/llama-tfree-hat-pretrained-7b-dpo",
+     "created": "2025-07-30",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 57,
+     "sha": "483c84d1152120d03c174c46c5257bff2de418a4",
+     "license": "other",
+     "params": 7192507136,
+     "safetensors_bytes": 14385075376,
+     "n_files": 23
+    },
+    {
+     "id": "Aleph-Alpha/llama-3_1-8b-tfree-hat-dpo",
+     "created": "2025-04-25",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 132,
+     "sha": "bb1fbda1f2d38c7d6651efe63d1a94dfb84f55ab",
+     "license": "other",
+     "params": 7192495104,
+     "safetensors_bytes": 14385039992,
+     "n_files": 19
+    },
+    {
+     "id": "Aleph-Alpha/llama-3_1-8b-tfree-hat-sft",
+     "created": "2025-04-25",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 151
+    },
+    {
+     "id": "Aleph-Alpha/llama-3_1-8b-tfree-hat-base",
+     "created": "2025-04-25",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 53
+    },
+    {
+     "id": "Aleph-Alpha/Aleph-Alpha-GermanWeb-Quality-Classifier-fastText",
+     "created": "2025-04-17",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 24
+    },
+    {
+     "id": "Aleph-Alpha/Aleph-Alpha-GermanWeb-Grammar-Classifier-fastText",
+     "created": "2025-04-17",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 4
+    },
+    {
+     "id": "Aleph-Alpha/Aleph-Alpha-GermanWeb-Quality-Classifier-BERT",
+     "created": "2025-04-17",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 44
+    },
+    {
+     "id": "Aleph-Alpha/Aleph-Alpha-GermanWeb-Grammar-Classifier-BERT",
+     "created": "2025-04-17",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 40
+    },
+    {
+     "id": "Aleph-Alpha/magma-research",
+     "created": "2025-04-10",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "Aleph-Alpha/Pharia-1-Embedding-4608-control-hf",
+     "created": "2024-12-17",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 29
+    }
+   ]
+  },
+  "Swiss AI": {
+   "origin": "CH",
+   "orgs": [
+    "swiss-ai"
+   ],
+   "repos": [
+    {
+     "id": "swiss-ai/tiny-processor-apertus1p5",
+     "created": "2026-11-17",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 376,
+     "sha": "d47e9654542de60bee98915d7be2bece43c76c1e",
+     "license": "apache-2.0",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 8
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-70B-base",
+     "created": "2026-09-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 134
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-8B-base",
+     "created": "2026-09-23",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 2853
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-70B-RL",
+     "created": "2026-08-22",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 296,
+     "sha": "e7dc4fa2965c3317eea716ec144a6fa1456b83a4",
+     "license": "apache-2.0",
+     "params": 72005819139,
+     "safetensors_bytes": 144600770444,
+     "n_files": 49
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-70B-SFT",
+     "created": "2026-08-22",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 111,
+     "sha": "a97457b345e188fc756f1378f1a37310cab9237d",
+     "license": "apache-2.0",
+     "params": 72005819139,
+     "safetensors_bytes": 144600769612,
+     "n_files": 48
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-8B-DPO",
+     "created": "2026-08-22",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 105,
+     "sha": "b35d098959826a4c0709593a1b78c219f5b4b864",
+     "license": "apache-2.0",
+     "params": 8903547555,
+     "safetensors_bytes": 18396141508,
+     "n_files": 21
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-8B-RL",
+     "created": "2026-08-22",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 394,
+     "sha": "59ae9fc39c9111d185bcd208e7ad7dbcfd61f46d",
+     "license": "apache-2.0",
+     "params": 8903547555,
+     "safetensors_bytes": 18396141428,
+     "n_files": 22
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-8B-SFT",
+     "created": "2026-08-22",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 782,
+     "sha": "7249aa827c177f6a23d839cad3e14d5b42ec0223",
+     "license": "apache-2.0",
+     "params": 8903547555,
+     "safetensors_bytes": 18396141444,
+     "n_files": 21
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-70B",
+     "created": "2026-07-24",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 3549
+    },
+    {
+     "id": "swiss-ai/Apertus-v1.5-8B",
+     "created": "2026-07-24",
+     "pipeline": "image-text-to-text",
+     "gated": null,
+     "downloads": 8941
+    },
+    {
+     "id": "swiss-ai/wavtokenizer-large-speech-75token-v2",
+     "created": "2026-07-19",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 93
+    },
+    {
+     "id": "swiss-ai/wavtokenizer-large-unify-40token",
+     "created": "2026-07-19",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 465
+    },
+    {
+     "id": "swiss-ai/wavtokenizer-medium-music-audio-75token-v2",
+     "created": "2026-07-19",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 61
+    },
+    {
+     "id": "swiss-ai/wavtokenizer-medium-music-audio-75token",
+     "created": "2026-07-19",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 58
+    },
+    {
+     "id": "swiss-ai/wavtokenizer-medium-speech-75token-v2",
+     "created": "2026-07-19",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 58
+    }
+   ]
+  },
+  "EuroLLM": {
+   "origin": "EU",
+   "orgs": [
+    "utter-project"
+   ],
+   "repos": [
+    {
+     "id": "utter-project/EuroLLM1.5-9B-SFT",
+     "created": "2026-08-29",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1001,
+     "sha": "4ac5c807822fbb8b4a4fbed7563b4728f5ea3789",
+     "license": null,
+     "params": 9152319488,
+     "safetensors_bytes": 18304683744,
+     "n_files": 8
+    },
+    {
+     "id": "utter-project/EuroLLM1.5-9B-Base",
+     "created": "2026-07-06",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1165
+    },
+    {
+     "id": "utter-project/EuroLLM-9B-Instruct-2512",
+     "created": "2026-01-26",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 9785,
+     "sha": "3dcf0d2fdca79437374e961445db788db296e14c",
+     "license": "apache-2.0",
+     "params": 9152319488,
+     "safetensors_bytes": 18304683360,
+     "n_files": 15
+    },
+    {
+     "id": "utter-project/EuroMoE-2.6B-A0.6B-Instruct-2512",
+     "created": "2025-12-15",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 962,
+     "sha": "96e19829c2fe57c4d5d484ecbd6b0ad6b950cac6",
+     "license": "apache-2.0",
+     "params": 2611528704,
+     "safetensors_bytes": 10446728984,
+     "n_files": 13
+    },
+    {
+     "id": "utter-project/EuroLLM-22B-Instruct-2512",
+     "created": "2025-12-05",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 6370,
+     "sha": "e689d865bb4ef02485e6f61a2035cbcd79592abe",
+     "license": "apache-2.0",
+     "params": 22637328384,
+     "safetensors_bytes": 45274713864,
+     "n_files": 20
+    },
+    {
+     "id": "utter-project/EuroLLM-22B-2512",
+     "created": "2025-11-24",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 7669,
+     "sha": "ec71dcbaa436cd5dac586c1bfc3b347f26bfbd0f",
+     "license": "apache-2.0",
+     "params": 22637328384,
+     "safetensors_bytes": 45274713864,
+     "n_files": 20
+    },
+    {
+     "id": "utter-project/eurollm-22b-mcore-phase1",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "35f18eb3c51d5d1452fa9021f0b05c5b399d8690",
+     "license": null,
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 32
+    },
+    {
+     "id": "utter-project/eurollm-22b-mcore-phase3-long-context",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "utter-project/eurollm-22b-mcore-phase2",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "utter-project/eurollm-9b-mcore-phase3",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "utter-project/eurollm-9b-mcore-phase2",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "utter-project/eurollm-9b-mcore-phase3-long-context",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "utter-project/eurollm-9b-mcore-phase1",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "utter-project/eurollm-1.7b-mcore-phase1",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "utter-project/eurollm-1.7b-mcore-phase2",
+     "created": "2025-10-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    }
+   ]
+  },
+  "SpeakLeash": {
+   "origin": "PL",
+   "orgs": [
+    "speakleash"
+   ],
+   "repos": [
+    {
+     "id": "speakleash/Bielik-1.5B-v3.0-Instruct-LiteRT-LM",
+     "created": "2026-12-06",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 7,
+     "sha": "04120789ca16f111f71d230fd461957b33a5e93c",
+     "license": "apache-2.0",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 10
+    },
+    {
+     "id": "speakleash/Bielik-SPLADE-82M-v1.0-ONNX-INT8",
+     "created": "2026-11-25",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 36
+    },
+    {
+     "id": "speakleash/Bielik-SPLADE-50M-v1.0-ONNX-INT8",
+     "created": "2026-11-24",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 25
+    },
+    {
+     "id": "speakleash/Bielik-SPLADE-static-v1.0",
+     "created": "2026-11-24",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 71
+    },
+    {
+     "id": "speakleash/Bielik-SPLADE-50M-v1.0",
+     "created": "2026-11-24",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 120
+    },
+    {
+     "id": "speakleash/Bielik-SPLADE-82M-v1.0",
+     "created": "2026-11-24",
+     "pipeline": "feature-extraction",
+     "gated": null,
+     "downloads": 226
+    },
+    {
+     "id": "speakleash/Bielik-PL-11B-v3.0-Instruct-GGUF",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1322
+    },
+    {
+     "id": "speakleash/Bielik-PL-Minitron-7B-v3.0-Instruct-GGUF",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 931
+    },
+    {
+     "id": "speakleash/Bielik-11B-v3.0-Instruct-NVFP4A16",
+     "created": "2026-11-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 47,
+     "sha": "4c4c9b89813c9eca0d2117ac56edd2a0e57aa0a5",
+     "license": "apache-2.0",
+     "params": 11168796672,
+     "safetensors_bytes": 6661518256,
+     "n_files": 12
+    },
+    {
+     "id": "speakleash/Bielik-11B-v2.6-Instruct-NVFP4A16",
+     "created": "2026-11-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 36,
+     "sha": "fd24031dd34086013e127b1ff829696ddbe53ec7",
+     "license": "apache-2.0",
+     "params": 11168796672,
+     "safetensors_bytes": 6661518256,
+     "n_files": 12
+    },
+    {
+     "id": "speakleash/Bielik-4.5B-v3.0-Instruct-MLX-4bit",
+     "created": "2026-11-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 282
+    },
+    {
+     "id": "speakleash/Bielik-4.5B-v3.0-Instruct-AWQ",
+     "created": "2026-11-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 85
+    },
+    {
+     "id": "speakleash/Bielik-11B-v2.6-Instruct-NVFP4",
+     "created": "2026-11-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 34,
+     "sha": "4c3b918d15f3bc39429c6fb55f7599e6302715ee",
+     "license": "apache-2.0",
+     "params": 11168796672,
+     "safetensors_bytes": 6661557184,
+     "n_files": 12
+    },
+    {
+     "id": "speakleash/Bielik-11B-v3.0-Instruct-NVFP4",
+     "created": "2026-11-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 39,
+     "sha": "679ef5aa18467017d3f957c6feceaef94e4b420a",
+     "license": "apache-2.0",
+     "params": 11168796672,
+     "safetensors_bytes": 6661557184,
+     "n_files": 12
+    },
+    {
+     "id": "speakleash/Bielik-1.5B-v3.0-Instruct-MLX-4bit",
+     "created": "2026-11-15",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 120
+    }
+   ]
+  },
+  "Yandex": {
+   "origin": "RU",
+   "orgs": [
+    "yandex"
+   ],
+   "repos": [
+    {
+     "id": "yandex/Yandex-8B-WMT26",
+     "created": "2026-10-27",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 261,
+     "sha": "ea92fe00929e1b8f46edb60eb89eeeb7b8983b33",
+     "license": "other",
+     "params": 8036552704,
+     "safetensors_bytes": 16073139008,
+     "n_files": 12
+    },
+    {
+     "id": "yandex/AliceAI-Foundation-80B-A3B-Base",
+     "created": "2026-09-12",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2098
+    },
+    {
+     "id": "yandex/AliceAI-T5-35B-A0.6B",
+     "created": "2026-09-10",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 6237,
+     "sha": "a0d71f58c40d6affe461797b30b35ff47f52a5f2",
+     "license": null,
+     "params": 34561885184,
+     "safetensors_bytes": 69123905384,
+     "n_files": 34
+    },
+    {
+     "id": "yandex/BAGEL-7B-MoT-alchemist",
+     "created": "2025-10-16",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 79,
+     "sha": "f015dfe3ccc8cebed1a1fea5a2dd084cf45cfb35",
+     "license": "apache-2.0",
+     "params": 14704154243,
+     "safetensors_bytes": 29576138588,
+     "n_files": 13
+    },
+    {
+     "id": "yandex/stable-diffusion-v1-5-alchemist",
+     "created": "2025-05-15",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 14
+    },
+    {
+     "id": "yandex/stable-diffusion-2-1-alchemist",
+     "created": "2025-05-15",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 8
+    },
+    {
+     "id": "yandex/stable-diffusion-xl-base-1.0-alchemist",
+     "created": "2025-05-15",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 10
+    },
+    {
+     "id": "yandex/stable-diffusion-3.5-large-alchemist",
+     "created": "2025-05-15",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 16
+    },
+    {
+     "id": "yandex/stable-diffusion-3.5-medium-alchemist",
+     "created": "2025-05-15",
+     "pipeline": "text-to-image",
+     "gated": null,
+     "downloads": 26
+    },
+    {
+     "id": "yandex/YandexGPT-5-Lite-8B-instruct-GGUF",
+     "created": "2025-03-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 14973
+    },
+    {
+     "id": "yandex/YandexGPT-5-Lite-8B-instruct",
+     "created": "2025-03-28",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 11334,
+     "sha": "b556811768376b46c69caab60c4d1b69df9faaa1",
+     "license": "other",
+     "params": 8036552704,
+     "safetensors_bytes": 16073139008,
+     "n_files": 13
+    },
+    {
+     "id": "yandex/YandexGPT-5-Lite-8B-pretrain",
+     "created": "2025-02-21",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 990,
+     "sha": "f4aec3abf522c57354f0000e3e30719b3e65bda3",
+     "license": "other",
+     "params": 8036552704,
+     "safetensors_bytes": 16073139288,
+     "n_files": 11
+    },
+    {
+     "id": "yandex/RuLeanALBERT",
+     "created": "2022-09-15",
+     "pipeline": "fill-mask",
+     "gated": null,
+     "downloads": 73
+    },
+    {
+     "id": "yandex/yalm-100b",
+     "created": "2022-06-23",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "sha": "73fbaafb23b47e6bba1547976d455497c3917658",
+     "license": "apache-2.0",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 130
+    }
+   ]
+  },
+  "Sber": {
+   "origin": "RU",
+   "orgs": [
+    "ai-sage"
+   ],
+   "repos": [
+    {
+     "id": "ai-sage/GigaAM-Multilingual-v2",
+     "created": "2026-11-26",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 39863
+    },
+    {
+     "id": "ai-sage/GigaAM-v4",
+     "created": "2026-11-26",
+     "pipeline": "automatic-speech-recognition",
+     "gated": null,
+     "downloads": 16192
+    },
+    {
+     "id": "ai-sage/GigaEdge-Models",
+     "created": "2026-11-25",
+     "pipeline": "text-to-speech",
+     "gated": null,
+     "downloads": 69
+    },
+    {
+     "id": "ai-sage/GigaEdge-LLM",
+     "created": "2026-11-25",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1272,
+     "sha": "90f4c04fa7611ecec7f8c9294d2055cf5070befc",
+     "license": "mit",
+     "params": 129298048,
+     "safetensors_bytes": 258618344,
+     "n_files": 13
+    },
+    {
+     "id": "ai-sage/GigaEdge-Enhance",
+     "created": "2026-11-25",
+     "pipeline": "audio-to-audio",
+     "gated": null,
+     "downloads": 92
+    },
+    {
+     "id": "ai-sage/GigaChat4-708B-A41B-checkpoints",
+     "created": "2026-11-25",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 49,
+     "sha": "723df193682ac1cd34f05a135f30a0800208f416",
+     "license": "mit",
+     "params": null,
+     "safetensors_bytes": 0,
+     "n_files": 4
+    },
+    {
+     "id": "ai-sage/GigaChat4-37B-A4B-GGUF",
+     "created": "2026-11-22",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 97178
+    },
+    {
+     "id": "ai-sage/GigaChat4-708B-A41B-GGUF",
+     "created": "2026-11-21",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 28010
+    },
+    {
+     "id": "ai-sage/GigaChat4-37B-A4B",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4226,
+     "sha": "1b4ca599016ae8171b67e288811146219c93eea7",
+     "license": "other",
+     "params": 38257903040,
+     "safetensors_bytes": 41302213432,
+     "n_files": 16
+    },
+    {
+     "id": "ai-sage/GigaChat4-37B-A4B-bf16",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2138,
+     "sha": "1d0e8225215d3f23b889c3140a1cd0b1ddb52003",
+     "license": "other",
+     "params": 38257903040,
+     "safetensors_bytes": 77782957272,
+     "n_files": 18
+    },
+    {
+     "id": "ai-sage/GigaChat3.5-Omni-432B-A28B",
+     "created": "2026-11-20",
+     "pipeline": "any-to-any",
+     "gated": null,
+     "downloads": 1078,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai-sage/GigaChat4-708B-A41B-bf16",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1106,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai-sage/GigaChat4-708B-A41B",
+     "created": "2026-11-20",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 2974
+    },
+    {
+     "id": "ai-sage/GigaChat4-37B-A4B-base",
+     "created": "2026-11-19",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1256
+    },
+    {
+     "id": "ai-sage/GigaChat4-708B-A41B-base",
+     "created": "2026-11-18",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 761
+    }
+   ]
+  },
+  "AI21": {
+   "origin": "IL",
+   "orgs": [
+    "ai21labs"
+   ],
+   "repos": [
+    {
+     "id": "ai21labs/AI21-Jamba2-Mini-FP8",
+     "created": "2026-01-06",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 659,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai21labs/AI21-Jamba2-3B",
+     "created": "2026-01-06",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 4308,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai21labs/AI21-Jamba2-Mini",
+     "created": "2026-01-06",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 1331,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Reasoning-3B-GGUF",
+     "created": "2025-10-05",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 645
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Reasoning-3B",
+     "created": "2025-10-05",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 21476,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Large-1.7-FP8",
+     "created": "2025-07-02",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Large-1.7",
+     "created": "2025-07-02",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 21,
+     "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Mini-1.7-FP8",
+     "created": "2025-07-01",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 0
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Mini-1.7",
+     "created": "2025-07-01",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 46
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Mini-1.6",
+     "created": "2025-02-27",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 20
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Large-1.6",
+     "created": "2025-02-27",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 12
+    },
+    {
+     "id": "ai21labs/Jamba-tiny-reward-dev",
+     "created": "2024-12-05",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 760
+    },
+    {
+     "id": "ai21labs/Jamba-tiny-dev",
+     "created": "2024-09-03",
+     "pipeline": null,
+     "gated": null,
+     "downloads": 97853
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Large-1.5",
+     "created": "2024-08-19",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 16
+    },
+    {
+     "id": "ai21labs/AI21-Jamba-Mini-1.5",
+     "created": "2024-08-19",
+     "pipeline": "text-generation",
+     "gated": null,
+     "downloads": 260
+    }
+   ]
+  }
+ }
+}

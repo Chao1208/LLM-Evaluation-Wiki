@@ -115,3 +115,7 @@
 
 ## [2026-04-05] init | Wiki 初始化
 - LLM-Evaluation-Wiki：大模型评测知识库，中文为主，资料分类为新闻/论文/聊天记录/评测集合与记录。
+
+## [2026-12-08] ingest | ModelBorders 开源判官候选资料
+
+按原始字节保存厂商扫描快照与五份 Hugging Face 官方模型卡，记录版本、许可与对话格式。[资料页](wiki/sources/modelborders-open-roster-20261208.md)
