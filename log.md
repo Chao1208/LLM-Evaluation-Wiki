@@ -119,3 +119,8 @@
 ## [2026-12-08] ingest | ModelBorders 开源判官候选资料
 
 按原始字节保存厂商扫描快照与五份 Hugging Face 官方模型卡，记录版本、许可与对话格式。[资料页](wiki/sources/modelborders-open-roster-20261208.md)
+
+
+## [2026-12-15] ingest | ModelBorders 厂商与代际候选复查
+
+归档 17 个候选的元数据和 41 份固定修订资料。[来源页](wiki/sources/modelborders-open-roster-20261215.md) · Codex · 2026-12-15 17:42

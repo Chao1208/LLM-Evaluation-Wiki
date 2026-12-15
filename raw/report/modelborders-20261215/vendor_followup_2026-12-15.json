@@ -1,0 +1,1748 @@
+{
+  "checked_at": "2026-12-15T17:36+08:00",
+  "org": {
+    "ibm-granite": {
+      "url": "https://hf-mirror.com/api/models?author=ibm-granite&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "ibm-granite/granite-vision-5.0-4b-GGUF",
+          "createdAt": "2026-12-01T22:49:13.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-docling-v2-500m-mlx",
+          "createdAt": "2026-11-26T13:23:52.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-docling-v2-2b-mlx",
+          "createdAt": "2026-11-26T13:22:59.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-docling-v2-2b",
+          "createdAt": "2026-11-23T14:03:57.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-embedding-748m-vision-r2",
+          "createdAt": "2026-10-30T21:37:33.000Z",
+          "pipeline_tag": "visual-document-retrieval",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-speech-5.0-2b-ONNX",
+          "createdAt": "2026-10-28T21:55:20.000Z",
+          "pipeline_tag": "automatic-speech-recognition",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-switch-4.1-8b-GGUF",
+          "createdAt": "2026-10-22T22:00:51.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-switch-4.1-30b-GGUF",
+          "createdAt": "2026-10-22T22:00:51.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-switch-4.1-8b",
+          "createdAt": "2026-10-14T21:38:09.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-switch-4.1-30b",
+          "createdAt": "2026-10-14T21:23:12.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-speech-5.0-2b-GGUF",
+          "createdAt": "2026-10-14T21:06:49.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-vision-5.0-4b",
+          "createdAt": "2026-10-14T15:47:02.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-speech-5.0-2b",
+          "createdAt": "2026-10-07T16:10:49.000Z",
+          "pipeline_tag": "automatic-speech-recognition",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/ensemble-forecasting-with-ibm-granite-time-series",
+          "createdAt": "2026-10-01T16:28:23.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-4.1-8b-llmon-preview",
+          "createdAt": "2026-10-01T14:00:06.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-4.1-3b-llmon-preview",
+          "createdAt": "2026-10-01T13:59:05.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-timeseries-ensemble-r1",
+          "createdAt": "2026-09-23T17:01:59.000Z",
+          "pipeline_tag": "time-series-forecasting",
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-4.2-30b-bf16-mlx",
+          "createdAt": "2026-09-01T20:59:34.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-4.2-30b-q8-mlx",
+          "createdAt": "2026-09-01T20:47:48.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ibm-granite/granite-4.2-8b-bf16-mlx",
+          "createdAt": "2026-09-01T20:42:50.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        }
+      ]
+    },
+    "nvidia": {
+      "url": "https://hf-mirror.com/api/models?author=nvidia&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "nvidia/scenefields",
+          "createdAt": "2026-12-12T20:37:17.000Z",
+          "pipeline_tag": "image-segmentation",
+          "gated": null
+        },
+        {
+          "id": "nvidia/EgoHand-v2-EA",
+          "createdAt": "2026-12-11T20:41:39.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "nvidia/NV-KERMT-70M-v2-1",
+          "createdAt": "2026-12-11T19:13:44.000Z",
+          "pipeline_tag": "graph-ml",
+          "gated": null
+        },
+        {
+          "id": "nvidia/failure-gen-yam-bimanual-inference",
+          "createdAt": "2026-12-03T22:44:49.000Z",
+          "pipeline_tag": "robotics",
+          "gated": null
+        },
+        {
+          "id": "nvidia/asenavln-4b",
+          "createdAt": "2026-12-02T18:48:45.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "nvidia/Alpamayo2-Edge-Robotics",
+          "createdAt": "2026-11-30T17:35:42.000Z",
+          "pipeline_tag": "robotics",
+          "gated": null
+        },
+        {
+          "id": "nvidia/MiniMax-H3-FP8",
+          "createdAt": "2026-11-25T17:37:00.000Z",
+          "pipeline_tag": "text-to-video",
+          "gated": null
+        },
+        {
+          "id": "nvidia/MiniMax-H3-NVFP4",
+          "createdAt": "2026-11-25T17:36:23.000Z",
+          "pipeline_tag": "text-to-video",
+          "gated": null
+        },
+        {
+          "id": "nvidia/CodonFM-Encodon-5B-CDWT-v1",
+          "createdAt": "2026-11-25T02:17:40.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "nvidia/CodonFM-Encodon-5B-v1",
+          "createdAt": "2026-11-24T21:21:14.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "nvidia/Halos-Safety-Reasoner",
+          "createdAt": "2026-11-23T23:57:11.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+          "createdAt": "2026-11-21T01:16:57.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+          "createdAt": "2026-11-21T01:16:56.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "nvidia/Alpamayo2-Edge-DFlash2",
+          "createdAt": "2026-11-20T00:09:38.000Z",
+          "pipeline_tag": "robotics",
+          "gated": null
+        },
+        {
+          "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+          "createdAt": "2026-11-18T20:44:33.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+          "createdAt": "2026-11-18T20:44:14.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "nvidia/Nemotron-3.5-Rerank-1B-NVFP4",
+          "createdAt": "2026-11-18T20:07:45.000Z",
+          "pipeline_tag": "text-ranking",
+          "gated": null
+        },
+        {
+          "id": "nvidia/MiMo-V2.6-Flash-RL-NVFP4",
+          "createdAt": "2026-11-17T02:05:18.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "nvidia/Nemotron-3.5-Rerank-1B-BF16",
+          "createdAt": "2026-11-13T12:05:59.000Z",
+          "pipeline_tag": "text-ranking",
+          "gated": null
+        },
+        {
+          "id": "nvidia/Llama-3.2-1B-Qwen3.8-27B-Draft",
+          "createdAt": "2026-11-11T20:26:31.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        }
+      ]
+    },
+    "deepseek-ai": {
+      "url": "https://hf-mirror.com/api/models?author=deepseek-ai&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "createdAt": "2026-12-12T15:40:56.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "createdAt": "2026-10-17T02:40:38.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+          "createdAt": "2026-09-10T02:17:58.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+          "createdAt": "2026-08-31T06:16:18.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
+          "createdAt": "2026-08-13T03:05:06.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+          "createdAt": "2026-07-31T07:30:24.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/eagle3_gemma4_12b_ttt7",
+          "createdAt": "2026-06-28T12:37:17.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/eagle3_qwen3_14b_ttt7",
+          "createdAt": "2026-06-28T12:36:20.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/eagle3_qwen3_8b_ttt7",
+          "createdAt": "2026-06-28T12:35:29.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/eagle3_qwen3_4b_ttt7",
+          "createdAt": "2026-06-28T12:34:59.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dflash_gemma4_12b_block7",
+          "createdAt": "2026-06-28T12:33:24.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dflash_qwen3_14b_block7",
+          "createdAt": "2026-06-28T12:31:30.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dflash_qwen3_8b_block7",
+          "createdAt": "2026-06-28T12:30:07.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dflash_qwen3_4b_block7",
+          "createdAt": "2026-06-28T12:29:12.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dspark_gemma4_12b_block7",
+          "createdAt": "2026-06-28T12:27:36.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dspark_qwen3_14b_block7",
+          "createdAt": "2026-06-28T12:25:33.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dspark_qwen3_8b_block7",
+          "createdAt": "2026-06-28T12:24:08.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/dspark_qwen3_4b_block7",
+          "createdAt": "2026-06-28T11:29:16.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Pro-DSpark",
+          "createdAt": "2026-06-27T03:02:56.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "deepseek-ai/DeepSeek-V4-Flash-DSpark",
+          "createdAt": "2026-06-27T02:27:36.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        }
+      ]
+    },
+    "stepfun-ai": {
+      "url": "https://hf-mirror.com/api/models?author=stepfun-ai&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "stepfun-ai/Step-5-Preview-NVFP4",
+          "createdAt": "2026-10-14T02:59:00.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-5-Preview-BF16",
+          "createdAt": "2026-09-20T03:52:06.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-5-Preview",
+          "createdAt": "2026-09-20T03:15:06.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.7-Flash-GGUF",
+          "createdAt": "2026-05-28T11:34:17.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.7-Flash-NVFP4",
+          "createdAt": "2026-05-27T12:35:59.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.7-Flash-FP8",
+          "createdAt": "2026-05-23T12:49:10.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.7-Flash",
+          "createdAt": "2026-05-23T02:13:46.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.5-Flash-Base",
+          "createdAt": "2026-03-02T16:17:50.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.5-Flash-Base-Midtrain",
+          "createdAt": "2026-03-02T09:49:21.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/NextStep-1.1-Pretrain-256px",
+          "createdAt": "2026-02-16T06:26:39.000Z",
+          "pipeline_tag": "text-to-image",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.5-Flash-GGUF-Q8_0",
+          "createdAt": "2026-02-07T09:03:46.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step3-VL-10B-FP8",
+          "createdAt": "2026-02-02T06:58:16.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.5-Flash-GGUF-Q4_K_S",
+          "createdAt": "2026-02-01T08:13:41.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.5-Flash-FP8",
+          "createdAt": "2026-02-01T08:03:52.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-3.5-Flash",
+          "createdAt": "2026-02-01T08:03:45.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step-Audio-R1.1",
+          "createdAt": "2026-01-14T06:37:24.000Z",
+          "pipeline_tag": "audio-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step3-VL-10B-Base",
+          "createdAt": "2026-01-13T12:04:54.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/Step3-VL-10B",
+          "createdAt": "2026-01-13T07:55:22.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/NextStep-1.1-Pretrain",
+          "createdAt": "2025-12-24T03:11:30.000Z",
+          "pipeline_tag": "text-to-image",
+          "gated": null
+        },
+        {
+          "id": "stepfun-ai/NextStep-1.1",
+          "createdAt": "2025-12-23T15:26:53.000Z",
+          "pipeline_tag": "text-to-image",
+          "gated": null
+        }
+      ]
+    },
+    "internlm": {
+      "url": "https://hf-mirror.com/api/models?author=internlm&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "internlm/Sage-Evolve-35B",
+          "createdAt": "2026-12-03T10:10:04.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "internlm/Sage-Med-Preview",
+          "createdAt": "2026-11-27T04:41:40.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "internlm/Sage-Interaction",
+          "createdAt": "2026-11-23T05:49:27.000Z",
+          "pipeline_tag": "any-to-any",
+          "gated": null
+        },
+        {
+          "id": "internlm/Sage-S2.1-Flash",
+          "createdAt": "2026-11-15T02:34:59.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/Sage-S2.1-Flash-FP8",
+          "createdAt": "2026-11-13T15:04:23.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/Sage-SciPerception",
+          "createdAt": "2026-11-06T07:34:30.000Z",
+          "pipeline_tag": "other",
+          "gated": null
+        },
+        {
+          "id": "internlm/Sage-S2.1",
+          "createdAt": "2026-10-23T03:21:40.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/Sage-S2.1-FP8",
+          "createdAt": "2026-10-23T01:23:32.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/AdvancedMathBench-AutoVerifier",
+          "createdAt": "2026-09-29T06:53:37.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "internlm/Intern-Decision-4B",
+          "createdAt": "2026-09-26T05:36:37.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "internlm/Intern-Decision-2B",
+          "createdAt": "2026-09-26T05:36:19.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "internlm/Intern-Decision-0.8B",
+          "createdAt": "2026-09-26T05:35:57.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "internlm/Atria-Dawn-Preview-Ascend-w8a8",
+          "createdAt": "2026-09-15T12:47:24.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/Intern-S2-397B",
+          "createdAt": "2026-09-13T03:20:35.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "internlm/Atria-Dawn-Preview-FP8",
+          "createdAt": "2026-09-12T04:01:45.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/Intern-S2-397B-FP8",
+          "createdAt": "2026-09-11T14:32:42.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "internlm/Atria-Dawn-Preview",
+          "createdAt": "2026-09-11T08:27:05.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/InternLumina-U2",
+          "createdAt": "2026-09-01T04:16:45.000Z",
+          "pipeline_tag": "any-to-any",
+          "gated": null
+        },
+        {
+          "id": "internlm/Intern-MemDec-4B",
+          "createdAt": "2026-08-06T08:26:30.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "internlm/Intern-S2-Mobius-FP8",
+          "createdAt": "2026-08-04T09:24:18.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        }
+      ]
+    },
+    "MiniMaxAI": {
+      "url": "https://hf-mirror.com/api/models?author=MiniMaxAI&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "MiniMaxAI/MiniMax-H3-Image-PE",
+          "createdAt": "2026-11-08T15:35:23.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-H3-Image",
+          "createdAt": "2026-11-03T06:34:36.000Z",
+          "pipeline_tag": "text-to-image",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+          "createdAt": "2026-10-17T06:37:50.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-Music3",
+          "createdAt": "2026-08-07T12:23:29.000Z",
+          "pipeline_tag": "text-to-audio",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-H3",
+          "createdAt": "2026-07-28T10:45:18.000Z",
+          "pipeline_tag": "image-text-to-video",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M3-MXFP8",
+          "createdAt": "2026-06-02T07:50:45.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M3",
+          "createdAt": "2026-06-02T07:49:31.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M2.7",
+          "createdAt": "2026-04-09T03:37:12.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M2.5",
+          "createdAt": "2026-02-12T06:05:24.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M2.1",
+          "createdAt": "2025-12-20T05:45:05.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/VTP-Large-f16d64",
+          "createdAt": "2025-12-16T05:27:29.000Z",
+          "pipeline_tag": "image-feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/VTP-Base-f16d64",
+          "createdAt": "2025-12-16T05:25:29.000Z",
+          "pipeline_tag": "image-feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/VTP-Small-f16d64",
+          "createdAt": "2025-12-16T05:06:02.000Z",
+          "pipeline_tag": "image-feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M2",
+          "createdAt": "2025-10-22T13:45:10.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M1-40k-hf",
+          "createdAt": "2025-07-01T16:56:51.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M1-80k-hf",
+          "createdAt": "2025-07-01T16:52:58.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M1-80k",
+          "createdAt": "2025-06-13T08:21:14.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-M1-40k",
+          "createdAt": "2025-06-05T08:42:49.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/MiniMax-Text-01-hf",
+          "createdAt": "2025-06-03T09:38:42.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "MiniMaxAI/SynLogic-7B",
+          "createdAt": "2025-06-03T03:00:03.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        }
+      ]
+    },
+    "tencent": {
+      "url": "https://hf-mirror.com/api/models?author=tencent&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "tencent/WePocketModel1.0-2B-MLX-4bit",
+          "createdAt": "2026-12-09T09:34:34.000Z",
+          "pipeline_tag": "image-text-to-text",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-9B-GGUF",
+          "createdAt": "2026-12-07T10:44:36.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-4B-GGUF",
+          "createdAt": "2026-12-07T10:44:25.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-2B-GGUF",
+          "createdAt": "2026-12-07T10:44:13.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-35B-A3B-GGUF",
+          "createdAt": "2026-12-07T10:43:59.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-9B-GGUF",
+          "createdAt": "2026-12-07T10:43:46.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-5B-GGUF",
+          "createdAt": "2026-12-07T10:43:26.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-3B-GGUF",
+          "createdAt": "2026-12-07T10:43:16.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-0.9B-GGUF",
+          "createdAt": "2026-12-07T10:43:05.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-35B-A3B-FP8",
+          "createdAt": "2026-12-07T10:42:52.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-9B-FP8",
+          "createdAt": "2026-12-07T10:42:40.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-5B-FP8",
+          "createdAt": "2026-12-07T10:42:29.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-3B-FP8",
+          "createdAt": "2026-12-07T10:42:17.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-0.9B-FP8",
+          "createdAt": "2026-12-07T10:42:04.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-35B-A3B",
+          "createdAt": "2026-12-07T10:41:50.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-9B",
+          "createdAt": "2026-12-07T10:41:38.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-5B",
+          "createdAt": "2026-12-07T10:41:24.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-3B",
+          "createdAt": "2026-12-07T10:41:11.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/WeMM-Embedding-Omni-0.9B",
+          "createdAt": "2026-12-07T10:40:55.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B",
+          "createdAt": "2026-11-30T06:18:18.000Z",
+          "pipeline_tag": "text-ranking",
+          "gated": null
+        }
+      ]
+    },
+    "ByteDance-Seed": {
+      "url": "https://hf-mirror.com/api/models?author=ByteDance-Seed&sort=createdAt&direction=-1&limit=20",
+      "result": [
+        {
+          "id": "ByteDance-Seed/Cola2",
+          "createdAt": "2026-11-06T06:59:36.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/Qwen3-30B-A3B-MoE-SAE",
+          "createdAt": "2026-11-05T13:38:56.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/Cross-Layer-TopK-CLT",
+          "createdAt": "2026-11-05T06:56:16.000Z",
+          "pipeline_tag": "feature-extraction",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/GenFirst",
+          "createdAt": "2026-10-29T03:26:09.000Z",
+          "pipeline_tag": "text-to-image",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/PAR",
+          "createdAt": "2026-07-03T00:07:55.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/TaskMem",
+          "createdAt": "2026-06-02T03:10:24.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/SimArt",
+          "createdAt": "2026-05-19T08:55:39.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/Cola-DLM",
+          "createdAt": "2026-05-15T07:55:26.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/Stable-DiffCoder-8B-Instruct",
+          "createdAt": "2026-01-15T07:49:01.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/Stable-DiffCoder-8B-Base",
+          "createdAt": "2026-01-15T07:48:10.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/VINCIE-7B",
+          "createdAt": "2026-01-06T05:59:42.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/cryofm-v2",
+          "createdAt": "2025-12-24T03:19:32.000Z",
+          "pipeline_tag": "other",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/cryofm-v1",
+          "createdAt": "2025-12-23T15:41:52.000Z",
+          "pipeline_tag": "other",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/Adversarial-Flow-Models",
+          "createdAt": "2025-12-02T06:03:23.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/ConfRover-interp-20M-v1.0",
+          "createdAt": "2025-12-01T12:23:15.000Z",
+          "pipeline_tag": "other",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/ConfRover-base-20M-v1.0",
+          "createdAt": "2025-12-01T11:41:17.000Z",
+          "pipeline_tag": null,
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-14B",
+          "createdAt": "2025-10-08T07:23:59.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-7B",
+          "createdAt": "2025-10-08T07:23:28.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/AHN-Mamba2-for-Qwen-2.5-Instruct-3B",
+          "createdAt": "2025-10-08T07:22:45.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        },
+        {
+          "id": "ByteDance-Seed/AHN-GDN-for-Qwen-2.5-Instruct-14B",
+          "createdAt": "2025-10-08T07:21:07.000Z",
+          "pipeline_tag": "text-generation",
+          "gated": null
+        }
+      ]
+    }
+  },
+  "repo": {
+    "ibm-granite/granite-switch-4.1-30b": {
+      "url": "https://hf-mirror.com/api/models/ibm-granite/granite-switch-4.1-30b?blobs=true",
+      "result": {
+        "id": "ibm-granite/granite-switch-4.1-30b",
+        "sha": "eb206725d03c0f1c409ce3aa512afe325fdf8731",
+        "createdAt": "2026-10-14T21:23:12.000Z",
+        "lastModified": "2026-10-28T20:45:20.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 29989814272,
+        "safetensors_bytes": 59981121744,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/ibm-granite/granite-switch-4.1-30b/resolve/eb206725d03c0f1c409ce3aa512afe325fdf8731/README.md",
+          "sha256": "c82180973946365494b72be5448640f23fe32b5797405fbfd7342d3161f6fbe9",
+          "file": "review_2026-12-15/ibm-granite--granite-switch-4.1-30b--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/ibm-granite/granite-switch-4.1-30b/resolve/eb206725d03c0f1c409ce3aa512afe325fdf8731/config.json",
+          "sha256": "aff59d46125eba294a6c825c0aa77f2361c0fabc1457a1ea4f062a7a4edf1627",
+          "file": "review_2026-12-15/ibm-granite--granite-switch-4.1-30b--config.json"
+        }
+      }
+    },
+    "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16": {
+      "url": "https://hf-mirror.com/api/models/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16?blobs=true",
+      "result": {
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+        "sha": "a72c56a64fbff24246ca8ffb44e7e445c1d08631",
+        "createdAt": "2026-11-18T20:44:33.000Z",
+        "lastModified": "2026-12-04T21:37:56.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "other",
+          "license_name": "openmdw-1.1",
+          "license_link": "https://openmdw.ai/license/1-1/",
+          "base_model": "google/gemma-4-E2B-it",
+          "base_model_relation": null,
+          "language": [
+            "en",
+            "ar",
+            "bg",
+            "cs",
+            "da",
+            "de",
+            "el",
+            "es",
+            "et",
+            "fi",
+            "fr",
+            "hi",
+            "hr",
+            "hu",
+            "id",
+            "it",
+            "ja",
+            "ko",
+            "lt",
+            "lv",
+            "nl",
+            "no",
+            "pl",
+            "pt",
+            "ro",
+            "ru",
+            "sk",
+            "sl",
+            "sv",
+            "th",
+            "tr",
+            "uk",
+            "vi",
+            "zh"
+          ]
+        },
+        "parameters": 5123178051,
+        "safetensors_bytes": 10246637612,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16/resolve/a72c56a64fbff24246ca8ffb44e7e445c1d08631/README.md",
+          "sha256": "89b47147434101d4257032b259c22f334d36afc6ee51aa08dcfde606b9e7773a",
+          "file": "review_2026-12-15/nvidia--nvidia-nemotron-3.5-bolt-e2b-bf16--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16/resolve/a72c56a64fbff24246ca8ffb44e7e445c1d08631/config.json",
+          "sha256": "1b28f3d2c3100f6c594754b81107428bd7b822a7f48272ca681dae9d2ec38330",
+          "file": "review_2026-12-15/nvidia--nvidia-nemotron-3.5-bolt-e2b-bf16--config.json"
+        }
+      }
+    },
+    "deepseek-ai/DeepSeek-V4-Flash-0731": {
+      "url": "https://hf-mirror.com/api/models/deepseek-ai/DeepSeek-V4-Flash-0731?blobs=true",
+      "result": {
+        "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "sha": "7872f01b1d1fe23eabc4c98b48bffcef5a386062",
+        "createdAt": "2026-07-31T07:30:24.000Z",
+        "lastModified": "2026-08-01T03:07:41.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 304180418494,
+        "safetensors_bytes": 166886535336,
+        "sources": [
+          "LICENSE",
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4-Flash-0731/resolve/7872f01b1d1fe23eabc4c98b48bffcef5a386062/README.md",
+          "sha256": "252acafdc9204d0dba3fde1b0a93d71cd1664a4ceadfe222b60117ed0ccc56ff",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4-flash-0731--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4-Flash-0731/resolve/7872f01b1d1fe23eabc4c98b48bffcef5a386062/config.json",
+          "sha256": "6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4-flash-0731--config.json"
+        },
+        "LICENSE": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4-Flash-0731/resolve/7872f01b1d1fe23eabc4c98b48bffcef5a386062/LICENSE",
+          "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4-flash-0731--license"
+        }
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+      "url": "https://hf-mirror.com/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1017?blobs=true",
+      "result": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "sha": "08c8657f02291e11b6f6b63e0e16014f8e748518",
+        "createdAt": "2026-10-17T02:40:38.000Z",
+        "lastModified": "2026-11-10T02:22:56.000Z",
+        "pipeline_tag": "image-text-to-text",
+        "gated": false,
+        "card": {
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 763205315794,
+        "safetensors_bytes": 510296708312,
+        "sources": [
+          "LICENSE",
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1017/resolve/08c8657f02291e11b6f6b63e0e16014f8e748518/README.md",
+          "sha256": "b72b796e4f4c739eca5d0ad360a7679b39118ca7eb64891f7151a527b292c42a",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4.1-flash-1017--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1017/resolve/08c8657f02291e11b6f6b63e0e16014f8e748518/config.json",
+          "sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4.1-flash-1017--config.json"
+        },
+        "LICENSE": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1017/resolve/08c8657f02291e11b6f6b63e0e16014f8e748518/LICENSE",
+          "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4.1-flash-1017--license"
+        }
+      }
+    },
+    "stepfun-ai/Step-5-Preview-BF16": {
+      "url": "https://hf-mirror.com/api/models/stepfun-ai/Step-5-Preview-BF16?blobs=true",
+      "result": {
+        "id": "stepfun-ai/Step-5-Preview-BF16",
+        "sha": "7734b7ffac118d70d8398bfa3eb0fab007eb45b1",
+        "createdAt": "2026-09-20T03:52:06.000Z",
+        "lastModified": "2026-10-15T01:31:42.000Z",
+        "pipeline_tag": null,
+        "gated": false,
+        "card": {
+          "license": "other",
+          "license_name": null,
+          "license_link": "https://huggingface.co/stepfun-ai/Step-5-Preview/blob/main/LICENSE.txt",
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 604339504832,
+        "safetensors_bytes": 1214892431912,
+        "sources": [
+          "LICENSE.txt",
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/stepfun-ai/Step-5-Preview-BF16/resolve/7734b7ffac118d70d8398bfa3eb0fab007eb45b1/README.md",
+          "sha256": "58e6b5768025c646002c5dddce5fb09ef4ccf795de2ec3424a0ca9219b163747",
+          "file": "review_2026-12-15/stepfun-ai--step-5-preview-bf16--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/stepfun-ai/Step-5-Preview-BF16/resolve/7734b7ffac118d70d8398bfa3eb0fab007eb45b1/config.json",
+          "sha256": "a6f69688e73cad508d9e5ac19c3eefc8ddee07bc30c3facfab214b20238845cc",
+          "file": "review_2026-12-15/stepfun-ai--step-5-preview-bf16--config.json"
+        },
+        "LICENSE.txt": {
+          "url": "https://hf-mirror.com/stepfun-ai/Step-5-Preview-BF16/resolve/7734b7ffac118d70d8398bfa3eb0fab007eb45b1/LICENSE.txt",
+          "sha256": "01aa781a1a68a9007cb01dadf93ead44a31ee0dcd49e13c854c4129b4a894b83",
+          "file": "review_2026-12-15/stepfun-ai--step-5-preview-bf16--license.txt"
+        }
+      }
+    },
+    "stepfun-ai/Step-3.7-Flash-FP8": {
+      "url": "https://hf-mirror.com/api/models/stepfun-ai/Step-3.7-Flash-FP8?blobs=true",
+      "result": {
+        "id": "stepfun-ai/Step-3.7-Flash-FP8",
+        "sha": "b3d7916fccac844cca050d7520f2aaa513f9a84f",
+        "createdAt": "2026-05-23T12:49:10.000Z",
+        "lastModified": "2026-06-01T06:00:31.000Z",
+        "pipeline_tag": "image-text-to-text",
+        "gated": false,
+        "card": {
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": [
+            "en"
+          ]
+        },
+        "parameters": 201365316160,
+        "safetensors_bytes": 212523666872,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/stepfun-ai/Step-3.7-Flash-FP8/resolve/b3d7916fccac844cca050d7520f2aaa513f9a84f/README.md",
+          "sha256": "b720774885053937f2c424572fb43991d1fcc87b4666e8acec36abbd9fd706d7",
+          "file": "review_2026-12-15/stepfun-ai--step-3.7-flash-fp8--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/stepfun-ai/Step-3.7-Flash-FP8/resolve/b3d7916fccac844cca050d7520f2aaa513f9a84f/config.json",
+          "sha256": "4cff5ed015bff319274d0967aeca5a4753ad718c3ca4cdcf8216fcd93ba44037",
+          "file": "review_2026-12-15/stepfun-ai--step-3.7-flash-fp8--config.json"
+        }
+      }
+    },
+    "internlm/Sage-S2.1-Flash": {
+      "url": "https://hf-mirror.com/api/models/internlm/Sage-S2.1-Flash?blobs=true",
+      "result": {
+        "id": "internlm/Sage-S2.1-Flash",
+        "sha": "eacc61b34a1af2ecb0c764e099152c46e076169b",
+        "createdAt": "2026-11-15T02:34:59.000Z",
+        "lastModified": "2026-11-23T03:15:22.000Z",
+        "pipeline_tag": null,
+        "gated": false,
+        "card": {
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 321323031390,
+        "safetensors_bytes": 642827178508,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/internlm/Sage-S2.1-Flash/resolve/eacc61b34a1af2ecb0c764e099152c46e076169b/README.md",
+          "sha256": "b16ef7c73aed87737ded01d4518add8e91fb0868dc7759143bc55de54286f6c9",
+          "file": "review_2026-12-15/internlm--sage-s2.1-flash--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/internlm/Sage-S2.1-Flash/resolve/eacc61b34a1af2ecb0c764e099152c46e076169b/config.json",
+          "sha256": "33e63ec7fe607658be712bd6dd3c16c6549960d8e7f0483d34b939881b55f943",
+          "file": "review_2026-12-15/internlm--sage-s2.1-flash--config.json"
+        }
+      }
+    },
+    "MiniMaxAI/MiniMax-M3.1-Flash": {
+      "url": "https://hf-mirror.com/api/models/MiniMaxAI/MiniMax-M3.1-Flash?blobs=true",
+      "result": {
+        "id": "MiniMaxAI/MiniMax-M3.1-Flash",
+        "sha": "ce7f4df87d2e05262f5775f373dac4772f134041",
+        "createdAt": "2026-10-17T06:37:50.000Z",
+        "lastModified": "2026-11-05T00:55:30.000Z",
+        "pipeline_tag": "image-text-to-text",
+        "gated": false,
+        "card": {
+          "license": "other",
+          "license_name": "minimax-community",
+          "license_link": "LICENSE",
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 220490854016,
+        "safetensors_bytes": 252418287306,
+        "sources": [
+          "LICENSE",
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/MiniMaxAI/MiniMax-M3.1-Flash/resolve/ce7f4df87d2e05262f5775f373dac4772f134041/README.md",
+          "sha256": "c49a7cca92321066bc20e25ce720260242dcb112baf1d09c7c213899e39d2151",
+          "file": "review_2026-12-15/minimaxai--minimax-m3.1-flash--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/MiniMaxAI/MiniMax-M3.1-Flash/resolve/ce7f4df87d2e05262f5775f373dac4772f134041/config.json",
+          "sha256": "df6a3668e2de5b8dc0e883e3767495ad17af7e4d69fabe9683088be015fda9ab",
+          "file": "review_2026-12-15/minimaxai--minimax-m3.1-flash--config.json"
+        },
+        "LICENSE": {
+          "url": "https://hf-mirror.com/MiniMaxAI/MiniMax-M3.1-Flash/resolve/ce7f4df87d2e05262f5775f373dac4772f134041/LICENSE",
+          "sha256": "8c4978e3e0fe0349ff929cc8450463cba3039c4c9fc144d8bd5382ab00df247a",
+          "file": "review_2026-12-15/minimaxai--minimax-m3.1-flash--license"
+        }
+      }
+    },
+    "ByteDance-Seed/Cola2": {
+      "url": "https://hf-mirror.com/api/models/ByteDance-Seed/Cola2?blobs=true",
+      "result": {
+        "id": "ByteDance-Seed/Cola2",
+        "sha": "db876b905cf719b60da33c12a75021ac111f7a67",
+        "createdAt": "2026-11-06T06:59:36.000Z",
+        "lastModified": "2026-11-06T09:54:18.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 8768019912,
+        "safetensors_bytes": 35072206700,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/ByteDance-Seed/Cola2/resolve/db876b905cf719b60da33c12a75021ac111f7a67/README.md",
+          "sha256": "4c43218f798a85740b148f09f978ae807d2bac0d9c9e5e06bb37389e69ba7840",
+          "file": "review_2026-12-15/bytedance-seed--cola2--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/ByteDance-Seed/Cola2/resolve/db876b905cf719b60da33c12a75021ac111f7a67/config.json",
+          "sha256": "5a05246f1c71e311cdf0ea836ce86e9a765950037b99d7996ac21b2198a59878",
+          "file": "review_2026-12-15/bytedance-seed--cola2--config.json"
+        }
+      }
+    },
+    "google/gemma-3-27b-it": {
+      "url": "https://hf-mirror.com/api/models/google/gemma-3-27b-it?blobs=true",
+      "result": {
+        "id": "google/gemma-3-27b-it",
+        "sha": "005ad3404e59d6023443cb575daa05336842228a",
+        "createdAt": "2025-03-01T19:10:19.000Z",
+        "lastModified": "2025-03-21T20:29:02.000Z",
+        "pipeline_tag": "image-text-to-text",
+        "gated": "manual",
+        "card": {
+          "license": "gemma",
+          "license_name": null,
+          "license_link": null,
+          "base_model": "google/gemma-3-27b-pt",
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 27432406640,
+        "safetensors_bytes": 54864980440,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/google/gemma-3-27b-it/resolve/005ad3404e59d6023443cb575daa05336842228a/README.md",
+          "sha256": "c41e39b345afbed23425d72d2f0675363531f0dfac5eb3515db939fc2340bac6",
+          "file": "review_2026-12-15/google--gemma-3-27b-it--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/google/gemma-3-27b-it/resolve/005ad3404e59d6023443cb575daa05336842228a/config.json",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      }
+    },
+    "openbmb/MiniCPM4.1-8B": {
+      "url": "https://hf-mirror.com/api/models/openbmb/MiniCPM4.1-8B?blobs=true",
+      "result": {
+        "id": "openbmb/MiniCPM4.1-8B",
+        "sha": "3a8dfed9c79a45e07dbff95bcd49d792343fa1a3",
+        "createdAt": "2025-09-02T07:14:25.000Z",
+        "lastModified": "2025-10-24T08:33:54.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": [
+            "zh",
+            "en"
+          ]
+        },
+        "parameters": 8185253888,
+        "safetensors_bytes": 16370541568,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/openbmb/MiniCPM4.1-8B/resolve/3a8dfed9c79a45e07dbff95bcd49d792343fa1a3/README.md",
+          "sha256": "9be2cdf7cdc40cddd0503972829c51c61c1532960d963e93dbc58aa3467539e5",
+          "file": "review_2026-12-15/openbmb--minicpm4.1-8b--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/openbmb/MiniCPM4.1-8B/resolve/3a8dfed9c79a45e07dbff95bcd49d792343fa1a3/config.json",
+          "sha256": "2e6184e20da805d284b0ebba0bf5cf55bb561c6f333b66119fd2cc3f45a7ba15",
+          "file": "review_2026-12-15/openbmb--minicpm4.1-8b--config.json"
+        }
+      }
+    },
+    "meta-llama/Llama-3.3-70B-Instruct": {
+      "url": "https://hf-mirror.com/api/models/meta-llama/Llama-3.3-70B-Instruct?blobs=true",
+      "result": {
+        "id": "meta-llama/Llama-3.3-70B-Instruct",
+        "sha": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+        "createdAt": "2024-11-26T16:08:47.000Z",
+        "lastModified": "2024-12-21T18:28:01.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": "manual",
+        "card": {
+          "license": "llama3.3",
+          "license_name": null,
+          "license_link": null,
+          "base_model": [
+            "meta-llama/Llama-3.1-70B"
+          ],
+          "base_model_relation": null,
+          "language": [
+            "en",
+            "fr",
+            "it",
+            "pt",
+            "hi",
+            "es",
+            "th",
+            "de"
+          ]
+        },
+        "parameters": 70553706496,
+        "safetensors_bytes": 141107497872,
+        "sources": [
+          "LICENSE",
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/meta-llama/Llama-3.3-70B-Instruct/resolve/6f6073b423013f6a7d4d9f39144961bfbfbc386b/README.md",
+          "sha256": "83bfcf4ac40ab3f4d30577e669599e94955b26d6926861410e75e43a07772dad",
+          "file": "review_2026-12-15/meta-llama--llama-3.3-70b-instruct--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/meta-llama/Llama-3.3-70B-Instruct/resolve/6f6073b423013f6a7d4d9f39144961bfbfbc386b/config.json",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        "LICENSE": {
+          "url": "https://hf-mirror.com/meta-llama/Llama-3.3-70B-Instruct/resolve/6f6073b423013f6a7d4d9f39144961bfbfbc386b/LICENSE",
+          "sha256": "fb58d9a630ccc1dc0d08f8c00232de56bc73309020f59c8181d0c12ef28d9f8c",
+          "file": "review_2026-12-15/meta-llama--llama-3.3-70b-instruct--license"
+        }
+      }
+    },
+    "zai-org/GLM-4.5-Air": {
+      "url": "https://hf-mirror.com/api/models/zai-org/GLM-4.5-Air?blobs=true",
+      "result": {
+        "id": "zai-org/GLM-4.5-Air",
+        "sha": "a24ceef6ce4f3536971efe9b778bdaa1bab18daa",
+        "createdAt": "2025-07-20T03:25:55.000Z",
+        "lastModified": "2025-08-11T13:25:37.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": [
+            "en",
+            "zh"
+          ]
+        },
+        "parameters": 110468824832,
+        "safetensors_bytes": 220939943456,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/zai-org/GLM-4.5-Air/resolve/a24ceef6ce4f3536971efe9b778bdaa1bab18daa/README.md",
+          "sha256": "fdcdf454bbb54db5cf1a1dd83152feb6555c4962678cae5c7658bf9cd0261e8b",
+          "file": "review_2026-12-15/zai-org--glm-4.5-air--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/zai-org/GLM-4.5-Air/resolve/a24ceef6ce4f3536971efe9b778bdaa1bab18daa/config.json",
+          "sha256": "e59f21d7be4b4b917d80bb3a2d1211356d29cf3aeff93372523daf7d0ffb839d",
+          "file": "review_2026-12-15/zai-org--glm-4.5-air--config.json"
+        }
+      }
+    },
+    "deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+      "url": "https://hf-mirror.com/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214?blobs=true",
+      "result": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+        "createdAt": "2026-12-12T15:40:56.000Z",
+        "lastModified": "2026-12-14T15:00:11.000Z",
+        "pipeline_tag": "image-text-to-text",
+        "gated": false,
+        "card": {
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 763205315794,
+        "safetensors_bytes": 510296712944,
+        "sources": [
+          "LICENSE",
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "LICENSE": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/resolve/1589ebaad349c28fa53ee02584ff0b48c1728522/LICENSE",
+          "sha256": "f2c6c602815669d292889e5be8c802f2ed950653b77999b1584e8e6aed25d040",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4.1-flash-1214--license"
+        },
+        "README.md": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/resolve/1589ebaad349c28fa53ee02584ff0b48c1728522/README.md",
+          "sha256": "7bbd2351cfab0b658fa449b00d7a8c6b776484cf4dcd7cafc08924a972945263",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4.1-flash-1214--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/resolve/1589ebaad349c28fa53ee02584ff0b48c1728522/config.json",
+          "sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+          "file": "review_2026-12-15/deepseek-ai--deepseek-v4.1-flash-1214--config.json"
+        }
+      }
+    },
+    "internlm/Sage-Evolve-35B": {
+      "url": "https://hf-mirror.com/api/models/internlm/Sage-Evolve-35B?blobs=true",
+      "result": {
+        "id": "internlm/Sage-Evolve-35B",
+        "sha": "c411848dbe0badadb89ba2107dbf560996252d28",
+        "createdAt": "2026-12-03T10:10:04.000Z",
+        "lastModified": "2026-12-08T14:03:51.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": [
+            "en",
+            "zh"
+          ]
+        },
+        "parameters": 35951822704,
+        "safetensors_bytes": 71903879176,
+        "sources": [
+          "LICENSE",
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "LICENSE": {
+          "url": "https://hf-mirror.com/internlm/Sage-Evolve-35B/resolve/c411848dbe0badadb89ba2107dbf560996252d28/LICENSE",
+          "sha256": "493d4b4b6e1abaed9294db9e92f0b22e7f336db108123bf3c434790541e73ed5",
+          "file": "review_2026-12-15/internlm--sage-evolve-35b--license"
+        },
+        "README.md": {
+          "url": "https://hf-mirror.com/internlm/Sage-Evolve-35B/resolve/c411848dbe0badadb89ba2107dbf560996252d28/README.md",
+          "sha256": "8de23ed345f3ee873f3bac04bad0ef10a402c62e951a736f44ba10ca777d8297",
+          "file": "review_2026-12-15/internlm--sage-evolve-35b--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/internlm/Sage-Evolve-35B/resolve/c411848dbe0badadb89ba2107dbf560996252d28/config.json",
+          "sha256": "5e4d7f74fec2f360eb9cfbfcd6ec0c4c76e684d3a11caaed259d9fd9bfbc7944",
+          "file": "review_2026-12-15/internlm--sage-evolve-35b--config.json"
+        }
+      }
+    },
+    "ibm-granite/granite-switch-4.1-8b": {
+      "url": "https://hf-mirror.com/api/models/ibm-granite/granite-switch-4.1-8b?blobs=true",
+      "result": {
+        "id": "ibm-granite/granite-switch-4.1-8b",
+        "sha": "fb4aa7877e13e5fe09ca328713dc1db72a3f93ce",
+        "createdAt": "2026-10-14T21:38:09.000Z",
+        "lastModified": "2026-10-28T20:44:15.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "base_model": null,
+          "base_model_relation": null,
+          "language": null
+        },
+        "parameters": 8776400896,
+        "safetensors_bytes": 17554232752,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/ibm-granite/granite-switch-4.1-8b/resolve/fb4aa7877e13e5fe09ca328713dc1db72a3f93ce/README.md",
+          "sha256": "359a44a3a003c5ab0257b8b939fcdd04bc026517be29e2a231f657740efa580a",
+          "file": "review_2026-12-15/ibm-granite--granite-switch-4.1-8b--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/ibm-granite/granite-switch-4.1-8b/resolve/fb4aa7877e13e5fe09ca328713dc1db72a3f93ce/config.json",
+          "sha256": "2009c0ae9800681e540498677734d65364ffcd53d92caaf6521f339994b869b0",
+          "file": "review_2026-12-15/ibm-granite--granite-switch-4.1-8b--config.json"
+        }
+      }
+    },
+    "ibm-granite/granite-4.1-30b": {
+      "url": "https://hf-mirror.com/api/models/ibm-granite/granite-4.1-30b?blobs=true",
+      "result": {
+        "id": "ibm-granite/granite-4.1-30b",
+        "sha": "4fae6278f7132abf5e971f9de49ebbad09c54cce",
+        "createdAt": "2026-04-06T13:19:18.000Z",
+        "lastModified": "2026-05-04T17:31:52.000Z",
+        "pipeline_tag": "text-generation",
+        "gated": false,
+        "card": {
+          "license": "apache-2.0",
+          "base_model": null,
+          "language": null
+        },
+        "parameters": 28865728512,
+        "safetensors_bytes": 57731524544,
+        "sources": [
+          "README.md",
+          "config.json"
+        ]
+      },
+      "review_files": {
+        "README.md": {
+          "url": "https://hf-mirror.com/ibm-granite/granite-4.1-30b/resolve/4fae6278f7132abf5e971f9de49ebbad09c54cce/README.md",
+          "sha256": "49d5fa960f45492d7eb1d63e31dfc1d7b2579e71e83c8cefc79389e93388e310",
+          "file": "review_2026-12-15/ibm-granite--granite-4.1-30b--readme.md"
+        },
+        "config.json": {
+          "url": "https://hf-mirror.com/ibm-granite/granite-4.1-30b/resolve/4fae6278f7132abf5e971f9de49ebbad09c54cce/config.json",
+          "sha256": "384f1935366f0b0f9c3b4296ef7cd64a08288e15cfe16c40d13101a98ab713f4",
+          "file": "review_2026-12-15/ibm-granite--granite-4.1-30b--config.json"
+        }
+      }
+    }
+  },
+  "license": {
+    "review_files": {
+      "LICENSE.html": {
+        "url": "https://openmdw.ai/license/1-1/",
+        "error": "<urlopen error _ssl.c:993: The handshake operation timed out>"
+      },
+      "Apache-2.0": {
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "file": "review_2026-12-15/apache-2.0--license.txt"
+      },
+      "OpenMDW-1.1": {
+        "url": "https://raw.githubusercontent.com/OpenMDW/OpenMDW/main/1.1/LICENSE.OpenMDW-1.1",
+        "sha256": "2ab44b68365473c112f5092211a38f231cb23e50de68b75a13369adbd76a74df",
+        "file": "review_2026-12-15/openmdw-1.1--license.txt"
+      }
+    }
+  }
+}

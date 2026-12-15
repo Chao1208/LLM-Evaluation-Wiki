@@ -227,4 +227,6 @@
 
 ## ModelBorders 项目资料
 
+- 2026-12-15 新增厂商与跨代候选的固定修订、许可和底座线索。[来源归档](wiki/sources/modelborders-open-roster-20261215.md)
+
 - 2026-12-08 厂商扫描的覆盖范围、缺口及五份固定版本模型卡。[开源判官候选来源](wiki/sources/modelborders-open-roster-20261208.md)
