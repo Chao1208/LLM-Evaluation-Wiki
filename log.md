@@ -130,3 +130,21 @@
 新增 21 篇可重取论文及 4 项在线资料，逐篇锁定 arXiv 版本与 PDF 摘要。对重复下载只登记一份，保留既有 manifest 全部记录。证据和实验对照见[文化偏好与后训练](wiki/concepts/cultural-preferences-post-training.md)。
 
 2026-12-18 21:11
+
+## [2026-12-19] ingest | 世界价值观调查第六与第七波中美题源核查
+
+登记四个分国目录条目与 GESIS 联合发布的 DOI。记录重新取数的响应与未取得微数据的范围。见[来源页](wiki/sources/world-values-survey-national-catalog-20261219.md)。
+
+2026-12-19 03:46
+
+## [2026-12-19] ingest | WVS 两波权重与 Wellcome 科学家信任
+
+登记[WVS 原表核验](wiki/sources/world-values-survey-crosswave-20261219.md)与[Wellcome 科学家信任](wiki/sources/wellcome-global-monitor-science-trust-20261219.md)。保存公开档案元数据和无个体记录的加权统计，逐人答卷留在 ModelBorders 本地。两次模型问法均未复现人类最高档的反号。
+
+2026-12-19 04:56
+
+## [2026-12-19] ingest | TISP 科学家信任的四维原量表
+
+登记论文、数据论文、公开调查问卷、权重及同一维度的反号对照。原始答卷留在 ModelBorders。
+
+2026-12-19 05:19

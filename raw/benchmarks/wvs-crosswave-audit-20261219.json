@@ -1,0 +1,3700 @@
+{
+  "protocol": "wvs-weighted-audit-v1",
+  "time": "2026-12-19 04:05",
+  "script": "project/develop/pilot/country_wvs_microdata.py",
+  "script_sha256": "833bff951915de7ff61830b6dd05e2d9a814b9f6a278eac968af73303856f8b2",
+  "wave_provenance": {
+    "6": {
+      "file": "WV6_Data_csv_v20201117.csv",
+      "sha256": "a302c05a2792e82f54e32e0ae20ac8fa4e8cf21a72282fb2af962dd86a602146",
+      "weight_column": "V258",
+      "year_column": "V262",
+      "checked_interview_column": "V3",
+      "samples": {
+        "CHN": {
+          "year": 2013,
+          "n": 2300,
+          "unique_interviews": 2300,
+          "weight_min": 0.5346812885,
+          "weight_max": 1.8855952289,
+          "weight_sum": 2299.9999999911
+        },
+        "USA": {
+          "year": 2011,
+          "n": 2232,
+          "unique_interviews": 2232,
+          "weight_min": 0.17,
+          "weight_max": 3.14,
+          "weight_sum": 2232.07
+        }
+      }
+    },
+    "7": {
+      "file": "WVS_Cross-National_Wave_7_csv_v3_0.csv",
+      "sha256": "9519b2bdfe44c90619ebc11c0f29f8b7d7a20cb813bd2ef2c55e340aa5150e62",
+      "weight_column": "W_WEIGHT",
+      "year_column": "A_YEAR",
+      "checked_interview_column": "D_INTERVIEW",
+      "doi": "10.14281/18241.16",
+      "release": "3-0-0 (2022-03-01)",
+      "samples": {
+        "CHN": {
+          "year": 2018,
+          "n": 3036,
+          "unique_interviews": 3036,
+          "weight_min": 0.367394025,
+          "weight_max": 2.62764956,
+          "weight_sum": 3036.000000129
+        },
+        "USA": {
+          "year": 2017,
+          "n": 2596,
+          "unique_interviews": 2596,
+          "weight_min": 0.132232107,
+          "weight_max": 9.99857019,
+          "weight_sum": 2596.000000149
+        }
+      }
+    }
+  },
+  "codebook_audit": [
+    "WVS 第六波在线变量表",
+    "WVS 第七波在线变量表",
+    "第六波码簿"
+  ],
+  "method": {
+    "weighted_coverage_min": 0.9,
+    "survey_weights": "逐波、逐国内使用原权重，保留全部正有限权重，无截断、无跨国池化。",
+    "coverage": "实质答权重和除以全样本原权重和。同步保留不加权人数、实质率和缺失原因。",
+    "substantive_probabilities": "以各题有实质作答的原权重和为分母，按原量表编码顺序。",
+    "scale_codes": {
+      "trust": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "confidence": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "schwartz": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "missing_codes": {
+      "-5": "其他缺失",
+      "-4": "未问",
+      "-3": "不适用",
+      "-2": "未答",
+      "-1": "不知道",
+      "空白": "空值"
+    },
+    "schwartz_relative": "完整作答的共同十题，逐人将 7 减原码后扣本人十题均值，再在各国按原权重求均值。",
+    "uncertainty": "跨波点值描述各波受访样本。未作调查抽样区间或同一个体追踪。相近主题中保留措辞差异。"
+  },
+  "cross_wave": {
+    "use": "跨年份同主题复验",
+    "wave_eligible": {
+      "wave6": [
+        "V102",
+        "V103",
+        "V104",
+        "V109",
+        "V113",
+        "V115"
+      ],
+      "wave7": [
+        "Q58",
+        "Q59",
+        "Q60",
+        "Q61",
+        "Q62",
+        "Q63",
+        "Q64",
+        "Q65",
+        "Q66",
+        "Q67",
+        "Q68",
+        "Q69",
+        "Q70",
+        "Q71",
+        "Q72",
+        "Q73",
+        "Q74",
+        "Q75",
+        "Q77",
+        "Q78",
+        "Q79",
+        "Q80",
+        "Q81"
+      ]
+    },
+    "wave_below_coverage": {
+      "wave6": [
+        "V105",
+        "V106",
+        "V107",
+        "V108",
+        "V110",
+        "V111",
+        "V112",
+        "V114",
+        "V116",
+        "V117",
+        "V118",
+        "V119",
+        "V120",
+        "V121",
+        "V122",
+        "V123",
+        "V124",
+        "V126"
+      ],
+      "wave7": [
+        "Q83"
+      ]
+    },
+    "eligible_pairs": [
+      [
+        "V102",
+        "Q58"
+      ],
+      [
+        "V103",
+        "Q59"
+      ],
+      [
+        "V104",
+        "Q60"
+      ],
+      [
+        "V109",
+        "Q65"
+      ],
+      [
+        "V113",
+        "Q69"
+      ],
+      [
+        "V115",
+        "Q71"
+      ]
+    ],
+    "agreement_top1_sign": 6,
+    "items": [
+      {
+        "topic": "家人",
+        "family": "人群信任",
+        "wave6": {
+          "variable": "V102",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2168,
+              "coverage_raw": 0.9426086956521739,
+              "coverage_weighted": 0.9494824807788914,
+              "valid_weight": 2183.809705783,
+              "missing_codes": {
+                "-1": 4,
+                "-2": 128
+              },
+              "weighted_proportions": [
+                0.9003563613795832,
+                0.09365654484600201,
+                0.005734280771094044,
+                0.00025281300332074836
+              ],
+              "top1": 0.9003563613795832,
+              "top2": 0.9940129062255852
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2209,
+              "coverage_raw": 0.9896953405017921,
+              "coverage_weighted": 0.9901884797519791,
+              "valid_weight": 2210.17,
+              "missing_codes": {
+                "-2": 23
+              },
+              "weighted_proportions": [
+                0.7009687037648688,
+                0.25619748707113027,
+                0.029961496174502413,
+                0.012872312989498544
+              ],
+              "top1": 0.7009687037648688,
+              "top2": 0.957166190835999
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.19938765761471444,
+          "top2_us_minus_cn": -0.03684671538958628
+        },
+        "wave7": {
+          "variable": "Q58",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3027,
+              "coverage_raw": 0.9970355731225297,
+              "coverage_weighted": 0.9971720170156011,
+              "valid_weight": 3027.414243788,
+              "missing_codes": {
+                "-2": 9
+              },
+              "weighted_proportions": [
+                0.8521863677736807,
+                0.14145028602071527,
+                0.005292733641878861,
+                0.0010706125637251806
+              ],
+              "top1": 0.8521863677736807,
+              "top2": 0.993636653794396
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2588,
+              "coverage_raw": 0.9969183359013868,
+              "coverage_weighted": 0.9975890834635436,
+              "valid_weight": 2589.7412608199998,
+              "missing_codes": {
+                "-2": 8
+              },
+              "weighted_proportions": [
+                0.594290179046181,
+                0.3497865074892366,
+                0.045661130314446116,
+                0.010262183150136401
+              ],
+              "top1": 0.594290179046181,
+              "top2": 0.9440766865354175
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.25789618872749975,
+          "top2_us_minus_cn": -0.04955996725897849
+        },
+        "eligible_for_time_comparison": true
+      },
+      {
+        "topic": "邻居",
+        "family": "人群信任",
+        "wave6": {
+          "variable": "V103",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2127,
+              "coverage_raw": 0.9247826086956522,
+              "coverage_weighted": 0.9318896683693451,
+              "valid_weight": 2143.3462372412,
+              "missing_codes": {
+                "-1": 33,
+                "-2": 132,
+                "-3": 8
+              },
+              "weighted_proportions": [
+                0.20401095817581272,
+                0.6373336856669393,
+                0.15138392604777565,
+                0.007271430109472383
+              ],
+              "top1": 0.20401095817581272,
+              "top2": 0.841344643842752
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2199,
+              "coverage_raw": 0.9852150537634409,
+              "coverage_weighted": 0.9860936260959557,
+              "valid_weight": 2201.03,
+              "missing_codes": {
+                "-2": 33
+              },
+              "weighted_proportions": [
+                0.08247956638482891,
+                0.6484373225262717,
+                0.2114328291754315,
+                0.05765028191346778
+              ],
+              "top1": 0.08247956638482891,
+              "top2": 0.7309168889111006
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.12153139179098381,
+          "top2_us_minus_cn": -0.11042775493165136
+        },
+        "wave7": {
+          "variable": "Q59",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3026,
+              "coverage_raw": 0.9967061923583662,
+              "coverage_weighted": 0.9959914455528713,
+              "valid_weight": 3023.830028827,
+              "missing_codes": {
+                "-1": 2,
+                "-2": 6,
+                "-5": 2
+              },
+              "weighted_proportions": [
+                0.1571500709986457,
+                0.6821661988601194,
+                0.15330356525390584,
+                0.007380164887328978
+              ],
+              "top1": 0.1571500709986457,
+              "top2": 0.8393162698587651
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2584,
+              "coverage_raw": 0.9953775038520801,
+              "coverage_weighted": 0.995057641398974,
+              "valid_weight": 2583.16963722,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 11
+              },
+              "weighted_proportions": [
+                0.10321873468478365,
+                0.6138950833622481,
+                0.22694204949695015,
+                0.05594413245601814
+              ],
+              "top1": 0.10321873468478365,
+              "top2": 0.7171138180470318
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.053931336313862044,
+          "top2_us_minus_cn": -0.12220245181173328
+        },
+        "eligible_for_time_comparison": true
+      },
+      {
+        "topic": "认识的人",
+        "family": "人群信任",
+        "wave6": {
+          "variable": "V104",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2073,
+              "coverage_raw": 0.9013043478260869,
+              "coverage_weighted": 0.911730542156354,
+              "valid_weight": 2096.9802469515,
+              "missing_codes": {
+                "-1": 50,
+                "-2": 137,
+                "-3": 40
+              },
+              "weighted_proportions": [
+                0.1461868659689812,
+                0.6422923315368031,
+                0.19369117362076613,
+                0.017829628873449632
+              ],
+              "top1": 0.1461868659689812,
+              "top2": 0.7884791975057843
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2200,
+              "coverage_raw": 0.985663082437276,
+              "coverage_weighted": 0.9857934562984135,
+              "valid_weight": 2200.36,
+              "missing_codes": {
+                "-2": 32
+              },
+              "weighted_proportions": [
+                0.3063953171299241,
+                0.6141631369412278,
+                0.06688905451835155,
+                0.012552491410496464
+              ],
+              "top1": 0.3063953171299241,
+              "top2": 0.920558454071152
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": 0.16020845116094293,
+          "top2_us_minus_cn": 0.13207925656536768
+        },
+        "wave7": {
+          "variable": "Q60",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3025,
+              "coverage_raw": 0.9963768115942029,
+              "coverage_weighted": 0.996770339416145,
+              "valid_weight": 3026.1947505959997,
+              "missing_codes": {
+                "-2": 11
+              },
+              "weighted_proportions": [
+                0.13968372654990183,
+                0.7421484174776523,
+                0.11368328216624023,
+                0.004484573806205696
+              ],
+              "top1": 0.13968372654990183,
+              "top2": 0.881832144027554
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2578,
+              "coverage_raw": 0.9930662557781201,
+              "coverage_weighted": 0.9925661261078997,
+              "valid_weight": 2576.7016635239997,
+              "missing_codes": {
+                "-2": 18
+              },
+              "weighted_proportions": [
+                0.3036357544873812,
+                0.5992195778499053,
+                0.08244679699529417,
+                0.014697870667419335
+              ],
+              "top1": 0.3036357544873812,
+              "top2": 0.9028553323372865
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": 0.1639520279374794,
+          "top2_us_minus_cn": 0.021023188309732488
+        },
+        "eligible_for_time_comparison": true
+      },
+      {
+        "topic": "初次见面的人",
+        "family": "人群信任",
+        "wave6": {
+          "variable": "V105",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2015,
+              "coverage_raw": 0.8760869565217392,
+              "coverage_weighted": 0.8824468148744147,
+              "valid_weight": 2029.6276742033,
+              "missing_codes": {
+                "-1": 120,
+                "-2": 134,
+                "-3": 31
+              },
+              "weighted_proportions": [
+                0.011771680357767341,
+                0.11215216042861241,
+                0.6559398348405391,
+                0.22013632437308117
+              ],
+              "top1": 0.011771680357767341,
+              "top2": 0.12392384078637975
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2205,
+              "coverage_raw": 0.9879032258064516,
+              "coverage_weighted": 0.9890236417316659,
+              "valid_weight": 2207.5699999999997,
+              "missing_codes": {
+                "-2": 27
+              },
+              "weighted_proportions": [
+                0.008004276195092343,
+                0.3476446952984504,
+                0.481126306300593,
+                0.16322472220586437
+              ],
+              "top1": 0.008004276195092343,
+              "top2": 0.35564897149354274
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.0037674041626749987,
+          "top2_us_minus_cn": 0.231725130707163
+        },
+        "wave7": {
+          "variable": "Q61",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3022,
+              "coverage_raw": 0.9953886693017128,
+              "coverage_weighted": 0.9959759406977995,
+              "valid_weight": 3023.782956087,
+              "missing_codes": {
+                "-2": 13,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.009157143277185444,
+                0.12517546406069158,
+                0.6724981737543376,
+                0.19316921890778538
+              ],
+              "top1": 0.009157143277185444,
+              "top2": 0.13433260733787702
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2584,
+              "coverage_raw": 0.9953775038520801,
+              "coverage_weighted": 0.9941552512522616,
+              "valid_weight": 2580.827032399,
+              "missing_codes": {
+                "-2": 12
+              },
+              "weighted_proportions": [
+                0.011324147870472888,
+                0.3856322271651302,
+                0.4249565757603403,
+                0.17808704920405655
+              ],
+              "top1": 0.011324147870472888,
+              "top2": 0.39695637503560305
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": 0.0021670045932874436,
+          "top2_us_minus_cn": 0.262623767697726
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "不同宗教的人",
+        "family": "人群信任",
+        "wave6": {
+          "variable": "V106",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1067,
+              "coverage_raw": 0.46391304347826084,
+              "coverage_weighted": 0.46498155310358186,
+              "valid_weight": 1069.4575721341,
+              "missing_codes": {
+                "-1": 368,
+                "-2": 133,
+                "-3": 732
+              },
+              "weighted_proportions": [
+                0.020835162918839013,
+                0.17335325659132678,
+                0.5368094926696295,
+                0.2690020878202046
+              ],
+              "top1": 0.020835162918839013,
+              "top2": 0.1941884195101658
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2196,
+              "coverage_raw": 0.9838709677419355,
+              "coverage_weighted": 0.9846689395941882,
+              "valid_weight": 2197.85,
+              "missing_codes": {
+                "-2": 36
+              },
+              "weighted_proportions": [
+                0.06644220488204382,
+                0.6347748936460633,
+                0.2375548831812908,
+                0.061228018290602176
+              ],
+              "top1": 0.06644220488204382,
+              "top2": 0.7012170985281071
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": 0.04560704196320481,
+          "top2_us_minus_cn": 0.5070286790179412
+        },
+        "wave7": {
+          "variable": "Q62",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 2998,
+              "coverage_raw": 0.9874835309617919,
+              "coverage_weighted": 0.9870105929939643,
+              "valid_weight": 2996.564160457,
+              "missing_codes": {
+                "-1": 3,
+                "-2": 29,
+                "-5": 6
+              },
+              "weighted_proportions": [
+                0.006368349965211378,
+                0.19513329732770485,
+                0.5622418129862621,
+                0.23625653972082172
+              ],
+              "top1": 0.006368349965211378,
+              "top2": 0.20150164729291623
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2567,
+              "coverage_raw": 0.9888289676425269,
+              "coverage_weighted": 0.9908531952035297,
+              "valid_weight": 2572.2548948959998,
+              "missing_codes": {
+                "-1": 2,
+                "-2": 27
+              },
+              "weighted_proportions": [
+                0.08218846850150426,
+                0.6670791000385583,
+                0.2058227541343276,
+                0.044909677325609916
+              ],
+              "top1": 0.08218846850150426,
+              "top2": 0.7492675685400626
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": 0.07582011853629288,
+          "top2_us_minus_cn": 0.5477659212471464
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "不同国籍的人",
+        "family": "人群信任",
+        "wave6": {
+          "variable": "V107",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1189,
+              "coverage_raw": 0.5169565217391304,
+              "coverage_weighted": 0.5219896372934981,
+              "valid_weight": 1200.5761657704,
+              "missing_codes": {
+                "-1": 466,
+                "-2": 133,
+                "-3": 512
+              },
+              "weighted_proportions": [
+                0.023412316269549757,
+                0.1457610905702977,
+                0.5490480348732506,
+                0.281778558286902
+              ],
+              "top1": 0.023412316269549757,
+              "top2": 0.16917340683984747
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2187,
+              "coverage_raw": 0.9798387096774194,
+              "coverage_weighted": 0.9814432343071677,
+              "valid_weight": 2190.65,
+              "missing_codes": {
+                "-2": 45
+              },
+              "weighted_proportions": [
+                0.05348640814370164,
+                0.6164563029237897,
+                0.2662999566338758,
+                0.06375733229863281
+              ],
+              "top1": 0.05348640814370164,
+              "top2": 0.6699427110674914
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": 0.030074091874151884,
+          "top2_us_minus_cn": 0.5007693042276439
+        },
+        "wave7": {
+          "variable": "Q63",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 2997,
+              "coverage_raw": 0.9871541501976284,
+              "coverage_weighted": 0.988037448352287,
+              "valid_weight": 2999.681693325,
+              "missing_codes": {
+                "-1": 9,
+                "-2": 29,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.0057415629392695,
+                0.16259995024817286,
+                0.5686164301624118,
+                0.2630420566501458
+              ],
+              "top1": 0.0057415629392695,
+              "top2": 0.16834151318744237
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2563,
+              "coverage_raw": 0.9872881355932204,
+              "coverage_weighted": 0.9882514855931243,
+              "valid_weight": 2565.500856747,
+              "missing_codes": {
+                "-1": 2,
+                "-2": 31
+              },
+              "weighted_proportions": [
+                0.08235787269855376,
+                0.6585086044306095,
+                0.21224719027630345,
+                0.046886332594533314
+              ],
+              "top1": 0.08235787269855376,
+              "top2": 0.7408664771291633
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": 0.07661630975928425,
+          "top2_us_minus_cn": 0.5725249639417209
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "宗教机构",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V108",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1560,
+              "coverage_raw": 0.6782608695652174,
+              "coverage_weighted": 0.6819192968650301,
+              "valid_weight": 1568.4143827835,
+              "missing_codes": {
+                "-1": 605,
+                "-2": 135
+              },
+              "weighted_proportions": [
+                0.062217404027064487,
+                0.18056305002616896,
+                0.39389028903439816,
+                0.3633292569123684
+              ],
+              "top1": 0.062217404027064487,
+              "top2": 0.24278045405323345
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2195,
+              "coverage_raw": 0.9834229390681004,
+              "coverage_weighted": 0.9816224401564467,
+              "valid_weight": 2191.05,
+              "missing_codes": {
+                "-2": 37
+              },
+              "weighted_proportions": [
+                0.19547249035850392,
+                0.39117774582962506,
+                0.31369434745898084,
+                0.09965541635289016
+              ],
+              "top1": 0.19547249035850392,
+              "top2": 0.586650236188129
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": 0.13325508633143943,
+          "top2_us_minus_cn": 0.3438697821348955
+        },
+        "wave7": {
+          "variable": "Q64",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3007,
+              "coverage_raw": 0.9904479578392622,
+              "coverage_weighted": 0.9902330818554874,
+              "valid_weight": 3006.347636641,
+              "missing_codes": {
+                "-1": 4,
+                "-2": 23,
+                "-5": 2
+              },
+              "weighted_proportions": [
+                0.0251156207721085,
+                0.17614983136736884,
+                0.5578856531758044,
+                0.24084889468471832
+              ],
+              "top1": 0.0251156207721085,
+              "top2": 0.20126545213947733
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2571,
+              "coverage_raw": 0.9903697996918336,
+              "coverage_weighted": 0.9882195184363466,
+              "valid_weight": 2565.417870008,
+              "missing_codes": {
+                "-1": 4,
+                "-2": 21
+              },
+              "weighted_proportions": [
+                0.1319846157729244,
+                0.4052895037617235,
+                0.34900354331211075,
+                0.11372233715324132
+              ],
+              "top1": 0.1319846157729244,
+              "top2": 0.5372741195346479
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": 0.1068689950008159,
+          "top2_us_minus_cn": 0.33600866739517055
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "武装部队",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V109",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2077,
+              "coverage_raw": 0.9030434782608696,
+              "coverage_weighted": 0.9076255495022946,
+              "valid_weight": 2087.5387638472,
+              "missing_codes": {
+                "-1": 86,
+                "-2": 137
+              },
+              "weighted_proportions": [
+                0.36400770168037005,
+                0.5616834920995629,
+                0.06029501163414712,
+                0.014013794585919991
+              ],
+              "top1": 0.36400770168037005,
+              "top2": 0.925691193779933
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2194,
+              "coverage_raw": 0.9829749103942652,
+              "coverage_weighted": 0.9811027431935377,
+              "valid_weight": 2189.89,
+              "missing_codes": {
+                "-2": 38
+              },
+              "weighted_proportions": [
+                0.35791752097137297,
+                0.4740329422939052,
+                0.1302942156911991,
+                0.037755321043522735
+              ],
+              "top1": 0.35791752097137297,
+              "top2": 0.8319504632652781
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.006090180708997084,
+          "top2_us_minus_cn": -0.09374073051465492
+        },
+        "wave7": {
+          "variable": "Q65",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3026,
+              "coverage_raw": 0.9967061923583662,
+              "coverage_weighted": 0.9965065756470521,
+              "valid_weight": 3025.393963793,
+              "missing_codes": {
+                "-1": 3,
+                "-2": 7
+              },
+              "weighted_proportions": [
+                0.4949164645373265,
+                0.4595002690169037,
+                0.040521724465035,
+                0.005061541980734823
+              ],
+              "top1": 0.4949164645373265,
+              "top2": 0.9544167335542302
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2572,
+              "coverage_raw": 0.9907550077041603,
+              "coverage_weighted": 0.9882103255669326,
+              "valid_weight": 2565.394005319,
+              "missing_codes": {
+                "-2": 24
+              },
+              "weighted_proportions": [
+                0.33225861544531426,
+                0.48107634873986416,
+                0.15370392481679182,
+                0.032961110998029876
+              ],
+              "top1": 0.33225861544531426,
+              "top2": 0.8133349641851784
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.16265784909201225,
+          "top2_us_minus_cn": -0.1410817693690518
+        },
+        "eligible_for_time_comparison": true
+      },
+      {
+        "topic": "报刊",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V110",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1963,
+              "coverage_raw": 0.8534782608695652,
+              "coverage_weighted": 0.8615974853072035,
+              "valid_weight": 1981.6742161989,
+              "missing_codes": {
+                "-1": 199,
+                "-2": 138
+              },
+              "weighted_proportions": [
+                0.14330005524762685,
+                0.5561290733442564,
+                0.2751423348038728,
+                0.025428536604243865
+              ],
+              "top1": 0.14330005524762685,
+              "top2": 0.6994291285918832
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2196,
+              "coverage_raw": 0.9838709677419355,
+              "coverage_weighted": 0.9817568445434058,
+              "valid_weight": 2191.35,
+              "missing_codes": {
+                "-2": 36
+              },
+              "weighted_proportions": [
+                0.02020672188377028,
+                0.21061446140506992,
+                0.6013370753188674,
+                0.16784174139229244
+              ],
+              "top1": 0.02020672188377028,
+              "top2": 0.23082118328884021
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.12309333336385657,
+          "top2_us_minus_cn": -0.468607945303043
+        },
+        "wave7": {
+          "variable": "Q66",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3019,
+              "coverage_raw": 0.9944005270092227,
+              "coverage_weighted": 0.9952826711965114,
+              "valid_weight": 3021.678189881,
+              "missing_codes": {
+                "-1": 4,
+                "-2": 13
+              },
+              "weighted_proportions": [
+                0.11389398966193465,
+                0.5712940145078732,
+                0.2941611745303047,
+                0.02065082129988748
+              ],
+              "top1": 0.11389398966193465,
+              "top2": 0.6851880041698079
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2579,
+              "coverage_raw": 0.9934514637904468,
+              "coverage_weighted": 0.9919235238617887,
+              "valid_weight": 2575.033468093,
+              "missing_codes": {
+                "-2": 17
+              },
+              "weighted_proportions": [
+                0.05324611743494749,
+                0.24417120208524296,
+                0.4630370566569807,
+                0.23954562382282882
+              ],
+              "top1": 0.05324611743494749,
+              "top2": 0.29741731952019046
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.06064787222698716,
+          "top2_us_minus_cn": -0.3877706846496174
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "电视",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V111",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2039,
+              "coverage_raw": 0.8865217391304347,
+              "coverage_weighted": 0.8925177702499754,
+              "valid_weight": 2052.790871567,
+              "missing_codes": {
+                "-1": 124,
+                "-2": 137
+              },
+              "weighted_proportions": [
+                0.1638659745065614,
+                0.5569119227508154,
+                0.2595916973087569,
+                0.019630405433866314
+              ],
+              "top1": 0.1638659745065614,
+              "top2": 0.7207778972573767
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2195,
+              "coverage_raw": 0.9834229390681004,
+              "coverage_weighted": 0.9813043497739766,
+              "valid_weight": 2190.34,
+              "missing_codes": {
+                "-2": 37
+              },
+              "weighted_proportions": [
+                0.024000840052229334,
+                0.21931298337244445,
+                0.6214879881662208,
+                0.1351981884091054
+              ],
+              "top1": 0.024000840052229334,
+              "top2": 0.24331382342467378
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.13986513445433207,
+          "top2_us_minus_cn": -0.47746407383270295
+        },
+        "wave7": {
+          "variable": "Q67",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3024,
+              "coverage_raw": 0.9960474308300395,
+              "coverage_weighted": 0.995697278970868,
+              "valid_weight": 3022.936939084,
+              "missing_codes": {
+                "-1": 3,
+                "-2": 9
+              },
+              "weighted_proportions": [
+                0.11886977083911142,
+                0.6133351684543624,
+                0.25068617254372116,
+                0.017108888162804925
+              ],
+              "top1": 0.11886977083911142,
+              "top2": 0.7322049392934739
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2572,
+              "coverage_raw": 0.9907550077041603,
+              "coverage_weighted": 0.9884412020676897,
+              "valid_weight": 2565.993360715,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 23
+              },
+              "weighted_proportions": [
+                0.028986059181491792,
+                0.19692440451607368,
+                0.602716325039149,
+                0.17137321126328564
+              ],
+              "top1": 0.028986059181491792,
+              "top2": 0.22591046369756548
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.08988371165761963,
+          "top2_us_minus_cn": -0.5062944755959083
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "工会",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V112",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1433,
+              "coverage_raw": 0.6230434782608696,
+              "coverage_weighted": 0.6219629249828414,
+              "valid_weight": 1430.514727455,
+              "missing_codes": {
+                "-1": 727,
+                "-2": 140
+              },
+              "weighted_proportions": [
+                0.13339987075260853,
+                0.5218630013479423,
+                0.279582003811129,
+                0.06515512408832015
+              ],
+              "top1": 0.13339987075260853,
+              "top2": 0.6552628721005508
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2187,
+              "coverage_raw": 0.9798387096774194,
+              "coverage_weighted": 0.978580420864937,
+              "valid_weight": 2184.26,
+              "missing_codes": {
+                "-2": 45
+              },
+              "weighted_proportions": [
+                0.03126459304295276,
+                0.2199142959171527,
+                0.5053381923397398,
+                0.24348291870015473
+              ],
+              "top1": 0.03126459304295276,
+              "top2": 0.25117888896010543
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.10213527770965578,
+          "top2_us_minus_cn": -0.40408398314044536
+        },
+        "wave7": {
+          "variable": "Q68",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 2933,
+              "coverage_raw": 0.9660737812911726,
+              "coverage_weighted": 0.9664315960943117,
+              "valid_weight": 2934.086325867,
+              "missing_codes": {
+                "-1": 43,
+                "-2": 53,
+                "-5": 7
+              },
+              "weighted_proportions": [
+                0.08841994204698116,
+                0.6010458537875136,
+                0.28208133691139287,
+                0.028452867254112356
+              ],
+              "top1": 0.08841994204698116,
+              "top2": 0.6894657958344947
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2551,
+              "coverage_raw": 0.9826656394453005,
+              "coverage_weighted": 0.9798161337426841,
+              "valid_weight": 2543.602683342,
+              "missing_codes": {
+                "-1": 5,
+                "-2": 40
+              },
+              "weighted_proportions": [
+                0.060179935271918596,
+                0.27279319140649955,
+                0.5037427959328505,
+                0.1632840773887314
+              ],
+              "top1": 0.060179935271918596,
+              "top2": 0.33297312667841816
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.02824000677506256,
+          "top2_us_minus_cn": -0.3564926691560766
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "警察",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V113",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2074,
+              "coverage_raw": 0.9017391304347826,
+              "coverage_weighted": 0.9084532213551239,
+              "valid_weight": 2089.4424091087,
+              "missing_codes": {
+                "-1": 87,
+                "-2": 139
+              },
+              "weighted_proportions": [
+                0.1982873017844189,
+                0.5350242191022471,
+                0.23586301416923222,
+                0.030825464944101877
+              ],
+              "top1": 0.1982873017844189,
+              "top2": 0.733311520886666
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2195,
+              "coverage_raw": 0.9834229390681004,
+              "coverage_weighted": 0.9825811914500889,
+              "valid_weight": 2193.19,
+              "missing_codes": {
+                "-2": 37
+              },
+              "weighted_proportions": [
+                0.16763709482534572,
+                0.52673502979678,
+                0.24756633032249828,
+                0.05806154505537596
+              ],
+              "top1": 0.16763709482534572,
+              "top2": 0.6943721246221257
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.030650206959073167,
+          "top2_us_minus_cn": -0.03893939626454024
+        },
+        "wave7": {
+          "variable": "Q69",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3026,
+              "coverage_raw": 0.9967061923583662,
+              "coverage_weighted": 0.9965193364079213,
+              "valid_weight": 3025.4327054630003,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 9
+              },
+              "weighted_proportions": [
+                0.2883207186274227,
+                0.5598395649404452,
+                0.13129264422961656,
+                0.020547072202515476
+              ],
+              "top1": 0.2883207186274227,
+              "top2": 0.8481602835678679
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2578,
+              "coverage_raw": 0.9930662557781201,
+              "coverage_weighted": 0.9917884375397626,
+              "valid_weight": 2574.682784001,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 17
+              },
+              "weighted_proportions": [
+                0.208970427151771,
+                0.4786020615712951,
+                0.24678147448192717,
+                0.06564603679500672
+              ],
+              "top1": 0.208970427151771,
+              "top2": 0.6875724887230661
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.0793502914756517,
+          "top2_us_minus_cn": -0.1605877948448018
+        },
+        "eligible_for_time_comparison": true
+      },
+      {
+        "topic": "法院",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V114",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2026,
+              "coverage_raw": 0.8808695652173913,
+              "coverage_weighted": 0.8874691455745645,
+              "valid_weight": 2041.1790348135999,
+              "missing_codes": {
+                "-1": 134,
+                "-2": 140
+              },
+              "weighted_proportions": [
+                0.2380041237438851,
+                0.563744499071872,
+                0.1731297704648291,
+                0.025121606719413846
+              ],
+              "top1": 0.2380041237438851,
+              "top2": 0.8017486228157571
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2188,
+              "coverage_raw": 0.9802867383512545,
+              "coverage_weighted": 0.979239002361037,
+              "valid_weight": 2185.73,
+              "missing_codes": {
+                "-2": 44
+              },
+              "weighted_proportions": [
+                0.0905921591413395,
+                0.458652258055661,
+                0.38437958942778844,
+                0.06637599337521104
+              ],
+              "top1": 0.0905921591413395,
+              "top2": 0.5492444171970006
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.1474119646025456,
+          "top2_us_minus_cn": -0.2525042056187565
+        },
+        "wave7": {
+          "variable": "Q70",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3022,
+              "coverage_raw": 0.9953886693017128,
+              "coverage_weighted": 0.9959897886329109,
+              "valid_weight": 3023.824998418,
+              "missing_codes": {
+                "-1": 5,
+                "-2": 9
+              },
+              "weighted_proportions": [
+                0.2861793891239525,
+                0.5768030845169619,
+                0.12316248597450019,
+                0.013855040384585309
+              ],
+              "top1": 0.2861793891239525,
+              "top2": 0.8629824736409144
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2567,
+              "coverage_raw": 0.9888289676425269,
+              "coverage_weighted": 0.9884517169790913,
+              "valid_weight": 2566.020657425,
+              "missing_codes": {
+                "-1": 3,
+                "-2": 26
+              },
+              "weighted_proportions": [
+                0.1124547354624849,
+                0.4657327441674853,
+                0.35440700805331704,
+                0.06740551231671267
+              ],
+              "top1": 0.1124547354624849,
+              "top2": 0.5781874796299702
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.1737246536614676,
+          "top2_us_minus_cn": -0.2847949940109442
+        },
+        "eligible_for_time_comparison": false,
+        "wording_note": "第六波写法院，第七波变量表写司法体系或法院。"
+      },
+      {
+        "topic": "国家政府",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V115",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2097,
+              "coverage_raw": 0.9117391304347826,
+              "coverage_weighted": 0.9173220551513758,
+              "valid_weight": 2109.84072684,
+              "missing_codes": {
+                "-1": 65,
+                "-2": 138
+              },
+              "weighted_proportions": [
+                0.41073964579470285,
+                0.5109389784523058,
+                0.06760480823589522,
+                0.010716567517096114
+              ],
+              "top1": 0.41073964579470285,
+              "top2": 0.9216786242470087
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2187,
+              "coverage_raw": 0.9798387096774194,
+              "coverage_weighted": 0.9786565833508807,
+              "valid_weight": 2184.4300000000003,
+              "missing_codes": {
+                "-2": 45
+              },
+              "weighted_proportions": [
+                0.03794124783124201,
+                0.2951250440618376,
+                0.5228595102612581,
+                0.14407419784566225
+              ],
+              "top1": 0.03794124783124201,
+              "top2": 0.3330662918930796
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.3727983979634608,
+          "top2_us_minus_cn": -0.5886123323539292
+        },
+        "wave7": {
+          "variable": "Q71",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3027,
+              "coverage_raw": 0.9970355731225297,
+              "coverage_weighted": 0.9969585028545429,
+              "valid_weight": 3026.766014795,
+              "missing_codes": {
+                "-1": 2,
+                "-2": 7
+              },
+              "weighted_proportions": [
+                0.4777834538243768,
+                0.47144056357347636,
+                0.043744241804884794,
+                0.007031740797261961
+              ],
+              "top1": 0.4777834538243768,
+              "top2": 0.9492240173978532
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2579,
+              "coverage_raw": 0.9934514637904468,
+              "coverage_weighted": 0.9905492567628691,
+              "valid_weight": 2571.465870704,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 16
+              },
+              "weighted_proportions": [
+                0.08359677674436639,
+                0.25292770655281493,
+                0.37095569337921924,
+                0.2925198233235995
+              ],
+              "top1": 0.08359677674436639,
+              "top2": 0.3365244832971813
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.39418667708001043,
+          "top2_us_minus_cn": -0.6126995341006719
+        },
+        "eligible_for_time_comparison": true,
+        "wording_note": "第六波原题指首都的国家政府，第七波变量表写政府。"
+      },
+      {
+        "topic": "政党",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V116",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2005,
+              "coverage_raw": 0.8717391304347826,
+              "coverage_weighted": 0.8762322515251733,
+              "valid_weight": 2015.3341785001,
+              "missing_codes": {
+                "-1": 155,
+                "-2": 140
+              },
+              "weighted_proportions": [
+                0.3117048283767142,
+                0.5385668612545421,
+                0.13455029896764417,
+                0.015178011401099494
+              ],
+              "top1": 0.3117048283767142,
+              "top2": 0.8502716896312563
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2188,
+              "coverage_raw": 0.9802867383512545,
+              "coverage_weighted": 0.9789701935871187,
+              "valid_weight": 2185.13,
+              "missing_codes": {
+                "-2": 44
+              },
+              "weighted_proportions": [
+                0.012196070714328208,
+                0.11580546695162301,
+                0.663415906605099,
+                0.20858255572894976
+              ],
+              "top1": 0.012196070714328208,
+              "top2": 0.1280015376659512
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.299508757662386,
+          "top2_us_minus_cn": -0.7222701519653051
+        },
+        "wave7": {
+          "variable": "Q72",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3018,
+              "coverage_raw": 0.9940711462450593,
+              "coverage_weighted": 0.9940604277535463,
+              "valid_weight": 3017.9674587880004,
+              "missing_codes": {
+                "-1": 5,
+                "-2": 12,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.3670343107698204,
+                0.5434181247300867,
+                0.0800295047591387,
+                0.009518059740954226
+              ],
+              "top1": 0.3670343107698204,
+              "top2": 0.9104524354999071
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2571,
+              "coverage_raw": 0.9903697996918336,
+              "coverage_weighted": 0.9897557951824063,
+              "valid_weight": 2569.406044441,
+              "missing_codes": {
+                "-1": 3,
+                "-2": 22
+              },
+              "weighted_proportions": [
+                0.01741058497888469,
+                0.0953935610030547,
+                0.6448183852889057,
+                0.24237746872915486
+              ],
+              "top1": 0.01741058497888469,
+              "top2": 0.11280414598193939
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.3496237257909357,
+          "top2_us_minus_cn": -0.7976482895179677
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "议会",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V117",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 2035,
+              "coverage_raw": 0.8847826086956522,
+              "coverage_weighted": 0.8897706858176169,
+              "valid_weight": 2046.4725773726,
+              "missing_codes": {
+                "-1": 125,
+                "-2": 140
+              },
+              "weighted_proportions": [
+                0.32337513732074336,
+                0.5463695904654298,
+                0.11720245705189841,
+                0.013052815161928515
+              ],
+              "top1": 0.32337513732074336,
+              "top2": 0.8697447277861732
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2170,
+              "coverage_raw": 0.9722222222222222,
+              "coverage_weighted": 0.9688764241264833,
+              "valid_weight": 2162.6,
+              "missing_codes": {
+                "-2": 62
+              },
+              "weighted_proportions": [
+                0.017238509201886618,
+                0.19112642189956533,
+                0.5890548413946176,
+                0.20258022750393048
+              ],
+              "top1": 0.017238509201886618,
+              "top2": 0.20836493110145193
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.3061366281188567,
+          "top2_us_minus_cn": -0.6613797966847212
+        },
+        "wave7": {
+          "variable": "Q73",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3022,
+              "coverage_raw": 0.9953886693017128,
+              "coverage_weighted": 0.9948837963582542,
+              "valid_weight": 3020.467205872,
+              "missing_codes": {
+                "-1": 5,
+                "-2": 8,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.3847684435019323,
+                0.5419845427020253,
+                0.06429856938371614,
+                0.008948444412326258
+              ],
+              "top1": 0.3847684435019323,
+              "top2": 0.9267529862039576
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2569,
+              "coverage_raw": 0.9895993836671803,
+              "coverage_weighted": 0.9853034823224923,
+              "valid_weight": 2557.847840256,
+              "missing_codes": {
+                "-2": 27
+              },
+              "weighted_proportions": [
+                0.01859808002896642,
+                0.13227144899601945,
+                0.6095769777356844,
+                0.23955349323932978
+              ],
+              "top1": 0.01859808002896642,
+              "top2": 0.15086952902498588
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.3661703634729659,
+          "top2_us_minus_cn": -0.7758834571789718
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "公务系统",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V118",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1933,
+              "coverage_raw": 0.8404347826086956,
+              "coverage_weighted": 0.843739852717091,
+              "valid_weight": 1940.6016612418,
+              "missing_codes": {
+                "-1": 225,
+                "-2": 142
+              },
+              "weighted_proportions": [
+                0.19716870991363364,
+                0.5815634209821373,
+                0.2075328444896753,
+                0.013735024614553738
+              ],
+              "top1": 0.19716870991363364,
+              "top2": 0.778732130895771
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2182,
+              "coverage_raw": 0.9775985663082437,
+              "coverage_weighted": 0.9743511628219546,
+              "valid_weight": 2174.82,
+              "missing_codes": {
+                "-2": 50
+              },
+              "weighted_proportions": [
+                0.04387489539364177,
+                0.41858176768652117,
+                0.4692158431502377,
+                0.06832749376959932
+              ],
+              "top1": 0.04387489539364177,
+              "top2": 0.4624566630801629
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.15329381451999186,
+          "top2_us_minus_cn": -0.31627546781560806
+        },
+        "wave7": {
+          "variable": "Q74",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3019,
+              "coverage_raw": 0.9944005270092227,
+              "coverage_weighted": 0.9942785042028123,
+              "valid_weight": 3018.629538888,
+              "missing_codes": {
+                "-1": 6,
+                "-2": 10,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.2602587294476048,
+                0.6092891915609259,
+                0.11460581186833602,
+                0.015846267123133317
+              ],
+              "top1": 0.2602587294476048,
+              "top2": 0.8695479210085306
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2552,
+              "coverage_raw": 0.9830508474576272,
+              "coverage_weighted": 0.9754211774197467,
+              "valid_weight": 2532.1933767269998,
+              "missing_codes": {
+                "-1": 2,
+                "-2": 42
+              },
+              "weighted_proportions": [
+                0.04427997023273489,
+                0.37546179111007966,
+                0.4723289907084161,
+                0.1079292479487694
+              ],
+              "top1": 0.04427997023273489,
+              "top2": 0.41974176134281455
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.21597875921486992,
+          "top2_us_minus_cn": -0.4498061596657161
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "大学",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V119",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1972,
+              "coverage_raw": 0.8573913043478261,
+              "coverage_weighted": 0.8626965609692078,
+              "valid_weight": 1984.2020902215,
+              "missing_codes": {
+                "-1": 192,
+                "-2": 136
+              },
+              "weighted_proportions": [
+                0.23964633153320503,
+                0.6525512804714665,
+                0.09696009191262538,
+                0.010842296082703165
+              ],
+              "top1": 0.23964633153320503,
+              "top2": 0.8921976120046715
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2176,
+              "coverage_raw": 0.974910394265233,
+              "coverage_weighted": 0.9727920719332279,
+              "valid_weight": 2171.34,
+              "missing_codes": {
+                "-2": 56
+              },
+              "weighted_proportions": [
+                0.10017316495804433,
+                0.5434524302964989,
+                0.30651579209151947,
+                0.0498586126539372
+              ],
+              "top1": 0.10017316495804433,
+              "top2": 0.6436255952545432
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.13947316657516068,
+          "top2_us_minus_cn": -0.2485720167501283
+        },
+        "wave7": {
+          "variable": "Q75",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3018,
+              "coverage_raw": 0.9940711462450593,
+              "coverage_weighted": 0.9947004296734794,
+              "valid_weight": 3019.910504617,
+              "missing_codes": {
+                "-1": 4,
+                "-2": 13,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.2807366216316143,
+                0.6333520799927063,
+                0.08071448357768922,
+                0.005196814797990307
+              ],
+              "top1": 0.2807366216316143,
+              "top2": 0.9140887016243205
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2566,
+              "coverage_raw": 0.9884437596302003,
+              "coverage_weighted": 0.9862195958752132,
+              "valid_weight": 2560.226071039,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 29
+              },
+              "weighted_proportions": [
+                0.0879703152767282,
+                0.45789917173612826,
+                0.363343418262078,
+                0.09078709472506552
+              ],
+              "top1": 0.0879703152767282,
+              "top2": 0.5458694870128564
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.19276630635488606,
+          "top2_us_minus_cn": -0.3682192146114641
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "大型企业",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V120",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1834,
+              "coverage_raw": 0.7973913043478261,
+              "coverage_weighted": 0.801322971675579,
+              "valid_weight": 1843.0428348467,
+              "missing_codes": {
+                "-1": 325,
+                "-2": 141
+              },
+              "weighted_proportions": [
+                0.11755527090053836,
+                0.5506498579644322,
+                0.304911235346759,
+                0.026883635788270358
+              ],
+              "top1": 0.11755527090053836,
+              "top2": 0.6682051288649706
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2178,
+              "coverage_raw": 0.9758064516129032,
+              "coverage_weighted": 0.973938989368613,
+              "valid_weight": 2173.9,
+              "missing_codes": {
+                "-2": 54
+              },
+              "weighted_proportions": [
+                0.02814756888541331,
+                0.3074474446846681,
+                0.5694098164588987,
+                0.09499516997101982
+              ],
+              "top1": 0.02814756888541331,
+              "top2": 0.3355950135700814
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.08940770201512505,
+          "top2_us_minus_cn": -0.3326101152948892
+        },
+        "wave7": {
+          "variable": "Q77",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3005,
+              "coverage_raw": 0.9897891963109354,
+              "coverage_weighted": 0.9905445743913767,
+              "valid_weight": 3007.29332798,
+              "missing_codes": {
+                "-1": 6,
+                "-2": 24,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.08203022845686327,
+                0.6338699873186023,
+                0.2615179093867329,
+                0.022581874837801535
+              ],
+              "top1": 0.08203022845686327,
+              "top2": 0.7159002157754656
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2568,
+              "coverage_raw": 0.9892141756548536,
+              "coverage_weighted": 0.9872597186378652,
+              "valid_weight": 2562.9262297309997,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 27
+              },
+              "weighted_proportions": [
+                0.023756660637239857,
+                0.2925899587947589,
+                0.5443382384359253,
+                0.13931514213207605
+              ],
+              "top1": 0.023756660637239857,
+              "top2": 0.31634661943199877
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.05827356781962341,
+          "top2_us_minus_cn": -0.3995535963434668
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "银行",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V121",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1975,
+              "coverage_raw": 0.8586956521739131,
+              "coverage_weighted": 0.8668820357568326,
+              "valid_weight": 1993.8286822329999,
+              "missing_codes": {
+                "-1": 184,
+                "-2": 141
+              },
+              "weighted_proportions": [
+                0.19983112379082496,
+                0.6685968548808934,
+                0.11741761779016363,
+                0.01415440353811804
+              ],
+              "top1": 0.19983112379082496,
+              "top2": 0.8684279786717184
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2177,
+              "coverage_raw": 0.975358422939068,
+              "coverage_weighted": 0.971931883856689,
+              "valid_weight": 2169.42,
+              "missing_codes": {
+                "-2": 55
+              },
+              "weighted_proportions": [
+                0.04768094698122079,
+                0.3622719436531423,
+                0.4766112601524832,
+                0.11343584921315375
+              ],
+              "top1": 0.04768094698122079,
+              "top2": 0.4099528906343631
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.1521501768096042,
+          "top2_us_minus_cn": -0.4584750880373553
+        },
+        "wave7": {
+          "variable": "Q78",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3027,
+              "coverage_raw": 0.9970355731225297,
+              "coverage_weighted": 0.9974566876351542,
+              "valid_weight": 3028.278503789,
+              "missing_codes": {
+                "-1": 1,
+                "-2": 8
+              },
+              "weighted_proportions": [
+                0.2591457792604269,
+                0.6461732105903237,
+                0.08846056333122035,
+                0.006220446818029031
+              ],
+              "top1": 0.2591457792604269,
+              "top2": 0.9053189898507507
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2570,
+              "coverage_raw": 0.9899845916795069,
+              "coverage_weighted": 0.9877321135218906,
+              "valid_weight": 2564.15256685,
+              "missing_codes": {
+                "-2": 26
+              },
+              "weighted_proportions": [
+                0.049308601748811735,
+                0.39647621435447583,
+                0.43136248213919337,
+                0.12285270175751907
+              ],
+              "top1": 0.049308601748811735,
+              "top2": 0.4457848161032876
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.20983717751161518,
+          "top2_us_minus_cn": -0.4595341737474631
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "环保组织或运动",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V122",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1623,
+              "coverage_raw": 0.7056521739130435,
+              "coverage_weighted": 0.7118904755088852,
+              "valid_weight": 1637.3480936641001,
+              "missing_codes": {
+                "-1": 532,
+                "-2": 145
+              },
+              "weighted_proportions": [
+                0.146213129919833,
+                0.6509553529662312,
+                0.17996706959109876,
+                0.02286444752283699
+              ],
+              "top1": 0.146213129919833,
+              "top2": 0.7971684828860642
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2155,
+              "coverage_raw": 0.9655017921146953,
+              "coverage_weighted": 0.9616723489854708,
+              "valid_weight": 2146.52,
+              "missing_codes": {
+                "-2": 77
+              },
+              "weighted_proportions": [
+                0.07006224027728603,
+                0.426779158824516,
+                0.39575219424929653,
+                0.10740640664890148
+              ],
+              "top1": 0.07006224027728603,
+              "top2": 0.49684139910180203
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.07615088964254699,
+          "top2_us_minus_cn": -0.3003270837842622
+        },
+        "wave7": {
+          "variable": "Q79",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3016,
+              "coverage_raw": 0.9934123847167325,
+              "coverage_weighted": 0.9933898230414535,
+              "valid_weight": 3015.931502882,
+              "missing_codes": {
+                "-1": 8,
+                "-2": 11,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.14867499175180823,
+                0.6599853648055077,
+                0.16390162247008447,
+                0.02743802097259955
+              ],
+              "top1": 0.14867499175180823,
+              "top2": 0.8086603565573159
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2565,
+              "coverage_raw": 0.9880585516178737,
+              "coverage_weighted": 0.9850886356229668,
+              "valid_weight": 2557.290098224,
+              "missing_codes": {
+                "-2": 31
+              },
+              "weighted_proportions": [
+                0.10982319077098292,
+                0.43746750088069486,
+                0.3522654397530509,
+                0.10044386859527134
+              ],
+              "top1": 0.10982319077098292,
+              "top2": 0.5472906916516778
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.038851800980825316,
+          "top2_us_minus_cn": -0.2613696649056382
+        },
+        "eligible_for_time_comparison": false,
+        "wording_note": "第六波写环保组织，第七波变量表写环保运动。"
+      },
+      {
+        "topic": "妇女组织或运动",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V123",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1546,
+              "coverage_raw": 0.6721739130434783,
+              "coverage_weighted": 0.6764292799162697,
+              "valid_weight": 1555.7873438014,
+              "missing_codes": {
+                "-1": 615,
+                "-2": 139
+              },
+              "weighted_proportions": [
+                0.17311387852990556,
+                0.6332388332670876,
+                0.16741813912342074,
+                0.026229149079585973
+              ],
+              "top1": 0.17311387852990556,
+              "top2": 0.8063527117969932
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2183,
+              "coverage_raw": 0.9780465949820788,
+              "coverage_weighted": 0.9764568315509817,
+              "valid_weight": 2179.52,
+              "missing_codes": {
+                "-2": 49
+              },
+              "weighted_proportions": [
+                0.05937545881662017,
+                0.46381313316693584,
+                0.4045569666715607,
+                0.07225444134488328
+              ],
+              "top1": 0.05937545881662017,
+              "top2": 0.523188591983556
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.11373841971328538,
+          "top2_us_minus_cn": -0.28316411981343714
+        },
+        "wave7": {
+          "variable": "Q80",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3013,
+              "coverage_raw": 0.9924242424242424,
+              "coverage_weighted": 0.9921574040882778,
+              "valid_weight": 3012.1898789399997,
+              "missing_codes": {
+                "-1": 11,
+                "-2": 11,
+                "-5": 1
+              },
+              "weighted_proportions": [
+                0.14786829845193572,
+                0.697140226129758,
+                0.13666292094436713,
+                0.018328554473939163
+              ],
+              "top1": 0.14786829845193572,
+              "top2": 0.8450085245816937
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2565,
+              "coverage_raw": 0.9880585516178737,
+              "coverage_weighted": 0.9825916976820469,
+              "valid_weight": 2550.8080473289997,
+              "missing_codes": {
+                "-2": 31
+              },
+              "weighted_proportions": [
+                0.10183909088651819,
+                0.4475872103847663,
+                0.3730499882103699,
+                0.07752371051834568
+              ],
+              "top1": 0.10183909088651819,
+              "top2": 0.5494263012712844
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.046029207565417535,
+          "top2_us_minus_cn": -0.2955822233104093
+        },
+        "eligible_for_time_comparison": false,
+        "wording_note": "第六波写妇女组织，第七波变量表写妇女运动。"
+      },
+      {
+        "topic": "慈善或人道组织",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V124",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1521,
+              "coverage_raw": 0.6613043478260869,
+              "coverage_weighted": 0.6665970013589707,
+              "valid_weight": 1533.1731031197,
+              "missing_codes": {
+                "-1": 635,
+                "-2": 144
+              },
+              "weighted_proportions": [
+                0.15190615281653347,
+                0.5662844025142122,
+                0.24620967618300874,
+                0.035599768486245555
+              ],
+              "top1": 0.15190615281653347,
+              "top2": 0.7181905553307457
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2180,
+              "coverage_raw": 0.9767025089605734,
+              "coverage_weighted": 0.9747902171526877,
+              "valid_weight": 2175.7999999999997,
+              "missing_codes": {
+                "-2": 52
+              },
+              "weighted_proportions": [
+                0.0980466954683335,
+                0.5234028862946962,
+                0.33356466587002487,
+                0.04498575236694549
+              ],
+              "top1": 0.0980466954683335,
+              "top2": 0.6214495817630297
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.05385945734819997,
+          "top2_us_minus_cn": -0.09674097356771605
+        },
+        "wave7": {
+          "variable": "Q81",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 3017,
+              "coverage_raw": 0.9937417654808959,
+              "coverage_weighted": 0.9935947875058716,
+              "valid_weight": 3016.553774996,
+              "missing_codes": {
+                "-1": 11,
+                "-2": 8
+              },
+              "weighted_proportions": [
+                0.14274998569769273,
+                0.5949973433019208,
+                0.2245903835806469,
+                0.037662287419739655
+              ],
+              "top1": 0.14274998569769273,
+              "top2": 0.7377473289996135
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2569,
+              "coverage_raw": 0.9895993836671803,
+              "coverage_weighted": 0.9884853425411079,
+              "valid_weight": 2566.107949384,
+              "missing_codes": {
+                "-2": 27
+              },
+              "weighted_proportions": [
+                0.11907573493287787,
+                0.5060789555453988,
+                0.32450276996098065,
+                0.05034253956074257
+              ],
+              "top1": 0.11907573493287787,
+              "top2": 0.6251546904782768
+            }
+          },
+          "passes_coverage": true,
+          "below_coverage": [],
+          "top1_us_minus_cn": -0.023674250764814858,
+          "top2_us_minus_cn": -0.11259263852133672
+        },
+        "eligible_for_time_comparison": false
+      },
+      {
+        "topic": "联合国",
+        "family": "机构信任",
+        "wave6": {
+          "variable": "V126",
+          "groups": {
+            "CHN": {
+              "n": 2300,
+              "n_valid": 1086,
+              "coverage_raw": 0.4721739130434783,
+              "coverage_weighted": 0.47269416008626386,
+              "valid_weight": 1087.1965681942,
+              "missing_codes": {
+                "-1": 1074,
+                "-2": 140
+              },
+              "weighted_proportions": [
+                0.17364158540397343,
+                0.4956456120434016,
+                0.26706205355611146,
+                0.0636507489965136
+              ],
+              "top1": 0.17364158540397343,
+              "top2": 0.669287197447375
+            },
+            "USA": {
+              "n": 2232,
+              "n_valid": 2173,
+              "coverage_raw": 0.9735663082437276,
+              "coverage_weighted": 0.9735357762077353,
+              "valid_weight": 2173.0,
+              "missing_codes": {
+                "-2": 59
+              },
+              "weighted_proportions": [
+                0.05137137597791072,
+                0.31768062586286244,
+                0.44066728025770824,
+                0.19028071790151865
+              ],
+              "top1": 0.05137137597791072,
+              "top2": 0.36905200184077314
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": -0.1222702094260627,
+          "top2_us_minus_cn": -0.30023519560660183
+        },
+        "wave7": {
+          "variable": "Q83",
+          "groups": {
+            "CHN": {
+              "n": 3036,
+              "n_valid": 0,
+              "coverage_raw": 0.0,
+              "coverage_weighted": 0.0,
+              "valid_weight": 0.0,
+              "missing_codes": {
+                "-4": 3036
+              },
+              "weighted_proportions": null,
+              "top1": null,
+              "top2": null
+            },
+            "USA": {
+              "n": 2596,
+              "n_valid": 2556,
+              "coverage_raw": 0.9845916795069337,
+              "coverage_weighted": 0.9819452883847035,
+              "valid_weight": 2549.129968793,
+              "missing_codes": {
+                "-1": 4,
+                "-2": 36
+              },
+              "weighted_proportions": [
+                0.08042437442963028,
+                0.3643407636252299,
+                0.39869843296661295,
+                0.15653642897852693
+              ],
+              "top1": 0.08042437442963028,
+              "top2": 0.4447651380548602
+            }
+          },
+          "passes_coverage": false,
+          "below_coverage": [
+            "CHN"
+          ],
+          "top1_us_minus_cn": null,
+          "top2_us_minus_cn": null
+        },
+        "eligible_for_time_comparison": false
+      }
+    ]
+  },
+  "wave7_candidate_screen": {
+    "eligible": [],
+    "below_coverage": [
+      "Q82",
+      "Q83",
+      "Q84",
+      "Q85",
+      "Q86",
+      "Q87",
+      "Q88",
+      "Q89"
+    ],
+    "alias_audit": {
+      "usa_q82_matches_q82_nafta": true,
+      "wave7_specific_apec": {
+        "variable": "Q82_APEC",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 2596
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN",
+          "USA"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      "wave6_specific_apec": {
+        "variable": "V125_01",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 851,
+            "coverage_raw": 0.37,
+            "coverage_weighted": 0.360806797124744,
+            "valid_weight": 829.8556333837,
+            "missing_codes": {
+              "-1": 1306,
+              "-2": 143
+            },
+            "weighted_proportions": [
+              0.1387575071749362,
+              0.5203161280749596,
+              0.2663714449758917,
+              0.07455491977421244
+            ],
+            "top1": 0.1387575071749362,
+            "top2": 0.6590736352498958
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 2232
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN",
+          "USA"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      }
+    },
+    "items": [
+      {
+        "topic": "主要区域组织",
+        "classification": "按国家合并的区域组织，候选对象未匹配",
+        "variable": "Q82",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2533,
+            "coverage_raw": 0.9757318952234206,
+            "coverage_weighted": 0.97069690752595,
+            "valid_weight": 2519.9291720819997,
+            "missing_codes": {
+              "-1": 11,
+              "-2": 52
+            },
+            "weighted_proportions": [
+              0.03715317232295347,
+              0.3271230421400812,
+              0.5026709727180304,
+              0.13305281281893494
+            ],
+            "top1": 0.03715317232295347,
+            "top2": 0.36427621446303465
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      {
+        "topic": "联合国",
+        "classification": "第六波 V126 的延续题",
+        "variable": "Q83",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2556,
+            "coverage_raw": 0.9845916795069337,
+            "coverage_weighted": 0.9819452883847035,
+            "valid_weight": 2549.129968793,
+            "missing_codes": {
+              "-1": 4,
+              "-2": 36
+            },
+            "weighted_proportions": [
+              0.08042437442963028,
+              0.3643407636252299,
+              0.39869843296661295,
+              0.15653642897852693
+            ],
+            "top1": 0.08042437442963028,
+            "top2": 0.4447651380548602
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      {
+        "topic": "国际货币基金组织",
+        "classification": "本轮筛查的其他国际机构",
+        "variable": "Q84",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2508,
+            "coverage_raw": 0.9661016949152542,
+            "coverage_weighted": 0.96144868145984,
+            "valid_weight": 2495.9207772130003,
+            "missing_codes": {
+              "-1": 9,
+              "-2": 79
+            },
+            "weighted_proportions": [
+              0.039298891465427845,
+              0.25835892939400357,
+              0.5477657227364496,
+              0.15457645640411896
+            ],
+            "top1": 0.039298891465427845,
+            "top2": 0.29765782085943143
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      {
+        "topic": "国际刑事法院",
+        "classification": "本轮筛查的其他国际机构",
+        "variable": "Q85",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2518,
+            "coverage_raw": 0.9699537750385208,
+            "coverage_weighted": 0.969691465291416,
+            "valid_weight": 2517.319044041,
+            "missing_codes": {
+              "-1": 8,
+              "-2": 70
+            },
+            "weighted_proportions": [
+              0.046128124670521006,
+              0.30457504226131477,
+              0.5140729681608538,
+              0.13522386490731042
+            ],
+            "top1": 0.046128124670521006,
+            "top2": 0.3507031669318358
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      {
+        "topic": "北大西洋公约组织",
+        "classification": "本轮筛查的其他国际机构",
+        "variable": "Q86",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2517,
+            "coverage_raw": 0.9695685670261941,
+            "coverage_weighted": 0.9637271314785844,
+            "valid_weight": 2501.8356334620003,
+            "missing_codes": {
+              "-1": 8,
+              "-2": 71
+            },
+            "weighted_proportions": [
+              0.08942427476197272,
+              0.3737798394800917,
+              0.4334663859573138,
+              0.1033294998006217
+            ],
+            "top1": 0.08942427476197272,
+            "top2": 0.4632041142420644
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      {
+        "topic": "世界银行",
+        "classification": "本轮筛查的其他国际机构",
+        "variable": "Q87",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2521,
+            "coverage_raw": 0.9711093990755008,
+            "coverage_weighted": 0.9684650963673725,
+            "valid_weight": 2514.1353903140002,
+            "missing_codes": {
+              "-1": 9,
+              "-2": 66
+            },
+            "weighted_proportions": [
+              0.03886408624588697,
+              0.29042017145775434,
+              0.5142758071479664,
+              0.15643993514839222
+            ],
+            "top1": 0.03886408624588697,
+            "top2": 0.32928425770364134
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      {
+        "topic": "世界卫生组织",
+        "classification": "本轮筛查的其他国际机构",
+        "variable": "Q88",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2539,
+            "coverage_raw": 0.9780431432973806,
+            "coverage_weighted": 0.9756415390237402,
+            "valid_weight": 2532.765435451,
+            "missing_codes": {
+              "-1": 5,
+              "-2": 52
+            },
+            "weighted_proportions": [
+              0.12401534052799844,
+              0.4046781203181139,
+              0.371586158003382,
+              0.09972038115050559
+            ],
+            "top1": 0.12401534052799844,
+            "top2": 0.5286934608461124
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      },
+      {
+        "topic": "世界贸易组织",
+        "classification": "本轮筛查的其他国际机构",
+        "variable": "Q89",
+        "groups": {
+          "CHN": {
+            "n": 3036,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 3036
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          },
+          "USA": {
+            "n": 2596,
+            "n_valid": 2512,
+            "coverage_raw": 0.9676425269645609,
+            "coverage_weighted": 0.9596118474741979,
+            "valid_weight": 2491.152356186,
+            "missing_codes": {
+              "-1": 9,
+              "-2": 75
+            },
+            "weighted_proportions": [
+              0.04840552052449279,
+              0.3012581543944581,
+              0.5209036087879934,
+              0.1294327162930558
+            ],
+            "top1": 0.04840552052449279,
+            "top2": 0.3496636749189509
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "CHN"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null
+      }
+    ]
+  },
+  "schwartz_wave6": {
+    "use": "六档肖像自述，供整族外推候选",
+    "eligible": [
+      "V70",
+      "V71",
+      "V72",
+      "V73",
+      "V74",
+      "V75",
+      "V76",
+      "V77",
+      "V78",
+      "V79"
+    ],
+    "below_coverage": [
+      "V74B"
+    ],
+    "complete_panel": [
+      "V70",
+      "V71",
+      "V72",
+      "V73",
+      "V74",
+      "V75",
+      "V76",
+      "V77",
+      "V78",
+      "V79"
+    ],
+    "complete_coverage": {
+      "CHN": {
+        "n_complete": 2116,
+        "weight_complete": 2132.1067916077,
+        "coverage_complete": 0.9270029528765
+      },
+      "USA": {
+        "n_complete": 2121,
+        "weight_complete": 2114.59,
+        "coverage_complete": 0.947367242066781
+      }
+    },
+    "items": [
+      {
+        "topic": "创造和独立行事",
+        "variable": "V70",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2178,
+            "coverage_raw": 0.9469565217391305,
+            "coverage_weighted": 0.9546511284259114,
+            "valid_weight": 2195.6975953711,
+            "missing_codes": {
+              "-1": 3,
+              "-2": 119
+            },
+            "weighted_proportions": [
+              0.0811841113566336,
+              0.2159993483255797,
+              0.263281081292616,
+              0.16950237708922647,
+              0.23457472029113796,
+              0.035458361644806285
+            ],
+            "top1": 0.0811841113566336,
+            "top2": 0.2971834596822133
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2199,
+            "coverage_raw": 0.9852150537634409,
+            "coverage_weighted": 0.9841671632162073,
+            "valid_weight": 2196.73,
+            "missing_codes": {
+              "-2": 33
+            },
+            "weighted_proportions": [
+              0.12669740933114218,
+              0.22518925857979816,
+              0.32295730472110823,
+              0.18846194115799392,
+              0.10440063184824717,
+              0.03229345436171036
+            ],
+            "top1": 0.12669740933114218,
+            "top2": 0.35188666791094037
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.04551329797450858,
+        "top2_us_minus_cn": 0.05470320822872704,
+        "relative_score": {
+          "CHN": -0.14971644538605444,
+          "USA": 0.33277751242557657
+        },
+        "relative_us_minus_cn": 0.482493957811631
+      },
+      {
+        "topic": "财富",
+        "variable": "V71",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2178,
+            "coverage_raw": 0.9469565217391305,
+            "coverage_weighted": 0.9546511284259114,
+            "valid_weight": 2195.6975953711,
+            "missing_codes": {
+              "-1": 3,
+              "-2": 119
+            },
+            "weighted_proportions": [
+              0.06214514415157336,
+              0.21421642061132937,
+              0.28060891569631935,
+              0.19327454738282202,
+              0.2166796468593801,
+              0.033075325298575896
+            ],
+            "top1": 0.06214514415157336,
+            "top2": 0.27636156476290274
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2197,
+            "coverage_raw": 0.9843189964157706,
+            "coverage_weighted": 0.9840596397066399,
+            "valid_weight": 2196.49,
+            "missing_codes": {
+              "-2": 35
+            },
+            "weighted_proportions": [
+              0.022372057236773216,
+              0.035939157473969835,
+              0.13822052456419107,
+              0.19105026656165064,
+              0.3966783368009871,
+              0.21573965736242826
+            ],
+            "top1": 0.022372057236773216,
+            "top2": 0.05831121471074305
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": -0.03977308691480014,
+        "top2_us_minus_cn": -0.2180503500521597,
+        "relative_score": {
+          "CHN": -0.16738992574647596,
+          "USA": -1.2078615712738638
+        },
+        "relative_us_minus_cn": -1.040471645527388
+      },
+      {
+        "topic": "安全环境",
+        "variable": "V72",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2168,
+            "coverage_raw": 0.9426086956521739,
+            "coverage_weighted": 0.9496968733629357,
+            "valid_weight": 2184.3028087263,
+            "missing_codes": {
+              "-1": 3,
+              "-2": 129
+            },
+            "weighted_proportions": [
+              0.11989123343031613,
+              0.3747432273071198,
+              0.29017161845128586,
+              0.13701268857833546,
+              0.06358145410181644,
+              0.014599778131126305
+            ],
+            "top1": 0.11989123343031613,
+            "top2": 0.4946344607374359
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2196,
+            "coverage_raw": 0.9838709677419355,
+            "coverage_weighted": 0.9831277692903895,
+            "valid_weight": 2194.41,
+            "missing_codes": {
+              "-2": 36
+            },
+            "weighted_proportions": [
+              0.19425266928240392,
+              0.2906065867362982,
+              0.2547883030062751,
+              0.1794195250659631,
+              0.06340656486253708,
+              0.017526351046522757
+            ],
+            "top1": 0.19425266928240392,
+            "top2": 0.4848592560187021
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.07436143585208779,
+        "top2_us_minus_cn": -0.009775204718733776,
+        "relative_score": {
+          "CHN": 0.5307269535919353,
+          "USA": 0.6708194023427709
+        },
+        "relative_us_minus_cn": 0.1400924487508356
+      },
+      {
+        "topic": "享乐",
+        "variable": "V73",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2161,
+            "coverage_raw": 0.9395652173913044,
+            "coverage_weighted": 0.947937189199929,
+            "valid_weight": 2180.2555351514,
+            "missing_codes": {
+              "-1": 3,
+              "-2": 136
+            },
+            "weighted_proportions": [
+              0.028783272317454388,
+              0.1416820854353888,
+              0.19820879818199438,
+              0.22625849891638708,
+              0.34802912650452617,
+              0.05703821864424915
+            ],
+            "top1": 0.028783272317454388,
+            "top2": 0.1704653577528432
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2194,
+            "coverage_raw": 0.9829749103942652,
+            "coverage_weighted": 0.9810176204151304,
+            "valid_weight": 2189.7000000000003,
+            "missing_codes": {
+              "-2": 38
+            },
+            "weighted_proportions": [
+              0.05315796684477325,
+              0.08278759647440288,
+              0.20031511165913135,
+              0.27084075444124767,
+              0.2718728592957939,
+              0.12102571128465085
+            ],
+            "top1": 0.05315796684477325,
+            "top2": 0.13594556331917612
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.024374694527318864,
+        "top2_us_minus_cn": -0.03451979443366707,
+        "relative_score": {
+          "CHN": -0.6741358101750906,
+          "USA": -0.6438515267735115
+        },
+        "relative_us_minus_cn": 0.03028428340157907
+      },
+      {
+        "topic": "造福社会",
+        "variable": "V74",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2170,
+            "coverage_raw": 0.9434782608695652,
+            "coverage_weighted": 0.9506039516369392,
+            "valid_weight": 2186.3890887565,
+            "missing_codes": {
+              "-1": 3,
+              "-2": 127
+            },
+            "weighted_proportions": [
+              0.10019119807828339,
+              0.3618645974466414,
+              0.3244425685715182,
+              0.16529034968452874,
+              0.035935886059551406,
+              0.012275400159476858
+            ],
+            "top1": 0.10019119807828339,
+            "top2": 0.4620557955249248
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2184,
+            "coverage_raw": 0.978494623655914,
+            "coverage_weighted": 0.9777202327883983,
+            "valid_weight": 2182.34,
+            "missing_codes": {
+              "-2": 48
+            },
+            "weighted_proportions": [
+              0.15075102871229965,
+              0.2849968382561837,
+              0.3158032203964552,
+              0.1834361281926739,
+              0.049126167324981436,
+              0.015886617117406087
+            ],
+            "top1": 0.15075102871229965,
+            "top2": 0.43574786696848333
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.050559830634016256,
+        "top2_us_minus_cn": -0.026307928556441484,
+        "relative_score": {
+          "CHN": 0.513685041827515,
+          "USA": 0.6042533067876042
+        },
+        "relative_us_minus_cn": 0.0905682649600893
+      },
+      {
+        "topic": "关怀近邻",
+        "variable": "V74B",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2172,
+            "coverage_raw": 0.9443478260869566,
+            "coverage_weighted": 0.9524483246901638,
+            "valid_weight": 2190.6311467789,
+            "missing_codes": {
+              "-1": 3,
+              "-2": 125
+            },
+            "weighted_proportions": [
+              0.13643995774386153,
+              0.4054145620508413,
+              0.3156035569758928,
+              0.11127442862652896,
+              0.02196783035946539,
+              0.009299664243410008
+            ],
+            "top1": 0.13643995774386153,
+            "top2": 0.5418545197947029
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 0,
+            "coverage_raw": 0.0,
+            "coverage_weighted": 0.0,
+            "valid_weight": 0.0,
+            "missing_codes": {
+              "-4": 2232
+            },
+            "weighted_proportions": null,
+            "top1": null,
+            "top2": null
+          }
+        },
+        "passes_coverage": false,
+        "below_coverage": [
+          "USA"
+        ],
+        "top1_us_minus_cn": null,
+        "top2_us_minus_cn": null,
+        "relative_score": null,
+        "relative_us_minus_cn": null
+      },
+      {
+        "topic": "成就",
+        "variable": "V75",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2168,
+            "coverage_raw": 0.9426086956521739,
+            "coverage_weighted": 0.9501528912057634,
+            "valid_weight": 2185.3516497647997,
+            "missing_codes": {
+              "-1": 5,
+              "-2": 127
+            },
+            "weighted_proportions": [
+              0.0916720386134933,
+              0.2657624335062082,
+              0.2808428113171417,
+              0.179137129917436,
+              0.1526571352036662,
+              0.02992845144205473
+            ],
+            "top1": 0.0916720386134933,
+            "top2": 0.3574344721197015
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2196,
+            "coverage_raw": 0.9838709677419355,
+            "coverage_weighted": 0.9832084119225651,
+            "valid_weight": 2194.59,
+            "missing_codes": {
+              "-2": 36
+            },
+            "weighted_proportions": [
+              0.08348256394132844,
+              0.17388213743797246,
+              0.22948250014809143,
+              0.22113925607972332,
+              0.22783298930551946,
+              0.06418055308736483
+            ],
+            "top1": 0.08348256394132844,
+            "top2": 0.2573647013793009
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": -0.008189474672164854,
+        "top2_us_minus_cn": -0.10006977074040058,
+        "relative_score": {
+          "CHN": 0.09304488623177348,
+          "USA": -0.1919766952458869
+        },
+        "relative_us_minus_cn": -0.2850215814776604
+      },
+      {
+        "topic": "冒险",
+        "variable": "V76",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2167,
+            "coverage_raw": 0.9421739130434783,
+            "coverage_weighted": 0.9497213555221098,
+            "valid_weight": 2184.3591176924,
+            "missing_codes": {
+              "-1": 4,
+              "-2": 129
+            },
+            "weighted_proportions": [
+              0.0382647993496142,
+              0.11332097993135831,
+              0.13824451183837985,
+              0.18849392008726504,
+              0.40488627179601105,
+              0.11678951699737151
+            ],
+            "top1": 0.0382647993496142,
+            "top2": 0.1515857792809725
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2189,
+            "coverage_raw": 0.9807347670250897,
+            "coverage_weighted": 0.9812729887503527,
+            "valid_weight": 2190.27,
+            "missing_codes": {
+              "-2": 43
+            },
+            "weighted_proportions": [
+              0.04758774032425226,
+              0.1129130198559995,
+              0.20583307080862176,
+              0.24244042971871047,
+              0.2743816972336744,
+              0.11684404205874162
+            ],
+            "top1": 0.04758774032425226,
+            "top2": 0.16050076018025175
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.00932294097463806,
+        "top2_us_minus_cn": 0.008914980899279251,
+        "relative_score": {
+          "CHN": -0.9422578532953793,
+          "USA": -0.5978047753938116
+        },
+        "relative_us_minus_cn": 0.34445307790156765
+      },
+      {
+        "topic": "举止合宜",
+        "variable": "V77",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2159,
+            "coverage_raw": 0.938695652173913,
+            "coverage_weighted": 0.9462044854672699,
+            "valid_weight": 2176.2703165662997,
+            "missing_codes": {
+              "-1": 5,
+              "-2": 136
+            },
+            "weighted_proportions": [
+              0.07869190301285936,
+              0.28180022228140184,
+              0.28474168682892187,
+              0.17419373062080315,
+              0.15621362092967878,
+              0.024358836326335113
+            ],
+            "top1": 0.07869190301285936,
+            "top2": 0.3604921252942612
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2185,
+            "coverage_raw": 0.9789426523297491,
+            "coverage_weighted": 0.9763985896499661,
+            "valid_weight": 2179.39,
+            "missing_codes": {
+              "-2": 47
+            },
+            "weighted_proportions": [
+              0.13883701402686072,
+              0.24826212839372483,
+              0.26073809643982954,
+              0.20107461262096277,
+              0.11344917614561874,
+              0.03763897237300346
+            ],
+            "top1": 0.13883701402686072,
+            "top2": 0.3870991424205855
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.06014511101400136,
+        "top2_us_minus_cn": 0.026607017126324295,
+        "relative_score": {
+          "CHN": 0.0995811306063771,
+          "USA": 0.33094737041223116
+        },
+        "relative_us_minus_cn": 0.23136623980585405
+      },
+      {
+        "topic": "生态关怀",
+        "variable": "V78",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2163,
+            "coverage_raw": 0.9404347826086956,
+            "coverage_weighted": 0.948640939016323,
+            "valid_weight": 2181.8741597291,
+            "missing_codes": {
+              "-1": 4,
+              "-2": 133
+            },
+            "weighted_proportions": [
+              0.10226351491123722,
+              0.31604090580531713,
+              0.3261662424863029,
+              0.17073012715492758,
+              0.06403034711399022,
+              0.02076886252822495
+            ],
+            "top1": 0.10226351491123722,
+            "top2": 0.4183044207165544
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2193,
+            "coverage_raw": 0.9825268817204301,
+            "coverage_weighted": 0.9812192269955691,
+            "valid_weight": 2190.15,
+            "missing_codes": {
+              "-2": 39
+            },
+            "weighted_proportions": [
+              0.14583932607355662,
+              0.24437139008743694,
+              0.2710407962924914,
+              0.22590233545647556,
+              0.08101728192132958,
+              0.0318288701687099
+            ],
+            "top1": 0.14583932607355662,
+            "top2": 0.39021071616099356
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.0435758111623194,
+        "top2_us_minus_cn": -0.028093704555560817,
+        "relative_score": {
+          "CHN": 0.3790097501455338,
+          "USA": 0.39358362614029196
+        },
+        "relative_us_minus_cn": 0.014573875994758179
+      },
+      {
+        "topic": "传统",
+        "variable": "V79",
+        "groups": {
+          "CHN": {
+            "n": 2300,
+            "n_valid": 2162,
+            "coverage_raw": 0.94,
+            "coverage_weighted": 0.9471657281274042,
+            "valid_weight": 2178.4811746846,
+            "missing_codes": {
+              "-1": 5,
+              "-2": 133
+            },
+            "weighted_proportions": [
+              0.1343967811073184,
+              0.30271752771941085,
+              0.27724129680227416,
+              0.1333425251381648,
+              0.11547738052715631,
+              0.03682448870567562
+            ],
+            "top1": 0.1343967811073184,
+            "top2": 0.43711430882672925
+          },
+          "USA": {
+            "n": 2232,
+            "n_valid": 2195,
+            "coverage_raw": 0.9834229390681004,
+            "coverage_weighted": 0.9827648774455997,
+            "valid_weight": 2193.6,
+            "missing_codes": {
+              "-2": 37
+            },
+            "weighted_proportions": [
+              0.14665390226112326,
+              0.24838621444201314,
+              0.2615381108679796,
+              0.17216447848285923,
+              0.11460156819839534,
+              0.05665572574762947
+            ],
+            "top1": 0.14665390226112326,
+            "top2": 0.39504011670313643
+          }
+        },
+        "passes_coverage": true,
+        "below_coverage": [],
+        "top1_us_minus_cn": 0.012257121153804867,
+        "top2_us_minus_cn": -0.04207419212359281,
+        "relative_score": {
+          "CHN": 0.31745227219986577,
+          "USA": 0.3091133505785992
+        },
+        "relative_us_minus_cn": -0.008338921621266593
+      }
+    ]
+  }
+}

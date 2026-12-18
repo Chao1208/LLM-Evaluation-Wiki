@@ -1,0 +1,88 @@
+{
+  "time": "2026-12-19 03:46",
+  "scope": "只核查公开目录、下载响应和 DOI 元数据，未取得调查微数据",
+  "national_catalog": [
+    {
+      "wave": 6,
+      "country_label": "China 2012/13",
+      "study_id": 1339,
+      "catalog_url": "https://www.worldvaluessurvey.org/WVSDocumentationWV6.jsp",
+      "catalog_sha256": "a34a9e289982e743a1bbecbd50ef9b83cce70ad95b3a7c7198d8086d01843349",
+      "study_metadata_sha256": "bccda1fde27acb85a04c305551184ab818ef243161e2520a0fe542a63e695580",
+      "questionnaire_document": {
+        "id": 2622,
+        "title": "WV6 Questionnaire China 2012"
+      },
+      "data_document": {
+        "id": 17790,
+        "title": "WV6 Data China Csv v20221117.1"
+      },
+      "verified_data_file": false,
+      "download_response_bytes": 1
+    },
+    {
+      "wave": 6,
+      "country_label": "United States 2011",
+      "study_id": 341,
+      "catalog_url": "https://www.worldvaluessurvey.org/WVSDocumentationWV6.jsp",
+      "catalog_sha256": "a34a9e289982e743a1bbecbd50ef9b83cce70ad95b3a7c7198d8086d01843349",
+      "study_metadata_sha256": "9c7bb162123e3679b6b3050d990a0053572773b3a0c87030ca108f504e63fbb6",
+      "questionnaire_document": {
+        "id": 5840,
+        "title": "WV6 Questionnaire UnitedStates 2011 English"
+      },
+      "data_document": {
+        "id": 17835,
+        "title": "WV6 Data United States Csv v20221117.1"
+      },
+      "verified_data_file": false,
+      "download_response_bytes": 1
+    },
+    {
+      "wave": 7,
+      "country_label": "China 2018",
+      "study_id": 3267,
+      "catalog_url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp",
+      "catalog_sha256": "f562ad18fb5345243f0d17316ec1c7b42b348fa3c781272f532e895689f4edc4",
+      "study_metadata_sha256": "985a2687cee72ffe0bbbfd68c785d4e187346dfedea92027f315d6425534cd58",
+      "questionnaire_document": {
+        "id": 11251,
+        "title": "WVS7 Questionnaire China 2018 Mandarin.pdf"
+      },
+      "data_document": {
+        "id": 13125,
+        "title": "WVS Wave 7 China Csv v5.1"
+      },
+      "verified_data_file": false,
+      "download_response_bytes": 1
+    },
+    {
+      "wave": 7,
+      "country_label": "USA 2017",
+      "study_id": 3745,
+      "catalog_url": "https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp",
+      "catalog_sha256": "f562ad18fb5345243f0d17316ec1c7b42b348fa3c781272f532e895689f4edc4",
+      "study_metadata_sha256": "c9bcf977af06036f18b94720b4bcccaa00369f54bd0e1bfc17959af216117a6c",
+      "questionnaire_document": {
+        "id": 8646,
+        "title": "WVS7 Questionnaire USA 2017 English.pdf"
+      },
+      "data_document": {
+        "id": 13169,
+        "title": "WVS Wave 7 United States Csv v5.1"
+      },
+      "verified_data_file": false,
+      "download_response_bytes": 1
+    }
+  ],
+  "official_site_download": "正常公开目录列出的下载入口返回单个空格",
+  "gesis": {
+    "doi": "10.4232/1.14320",
+    "version": "5.0.0",
+    "title": "Joint EVS/WVS 2017-2022 Dataset (Joint EVS/WVS)",
+    "url": "https://search.gesis.org/research_data/ZA7505?doi=10.4232/1.14320",
+    "metadata_sha256": "d8a52f7462fe0bbdd31f168e3fca18091e25111ef968d9f5376beb764f197ede",
+    "landing_http": 403,
+    "verified_data_file": false
+  }
+}

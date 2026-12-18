@@ -47,3 +47,7 @@ sources: ["2507.14805-subliminal-learning.pdf", "2508.13426-align-word-associati
 - [国家媒体与模型回答](../sources/waight-state-media-control-20260513.md)
 - [模型所属地区、语言与政治评价](../sources/buyl-creator-ideology-20260107.md)
 - [GlobalOpinionQA 评测基准](../benchmarks/globalopinionqa.md)
+
+## 独立调查与同一问卷内的新题
+
+已登记 [[world-values-survey-crosswave-20261219|WVS 两波原表]]、[[wellcome-global-monitor-science-trust-20261219|Wellcome 科学家信任]] 与 [[tisp-science-trust-20261219|TISP 四维科学家信任问卷]]。WVS 的肖像题可作整族留出，Wellcome 两题的最高档在人类中换向，旧适配器未复现。TISP 的各维度可作为同一问卷内的新题，须区分整体选档偏好与逐题方向。
