@@ -1,6 +1,6 @@
 # LLM Evaluation Wiki 索引
 
-> 最后更新: 2026-09-14 | 总页面数: 190 | 资料摘要页: 144 | 论文语料: manifest 1355 条（真值源）
+> 最后更新: 2026-12-18 | 总页面数: 220 | 资料摘要页: 171 | 论文语料: manifest 1641 条（真值源）
 >
 > **本机磁盘 1347 篇 PDF，全部经 sha256 逐篇核对与 manifest 一致（2026-09-14 核）。** 仍缺 8 篇（见下），
 > 均从未进过 git，只能按 manifest 里的 arXiv url 重下，而本机 arXiv 全域直连被拦（curl exit 35），待网络可用时跑 `scripts/fetch_papers.py`。
@@ -14,6 +14,31 @@
 ## 资料摘要
 | 页面 | 类型 | 摘要 | 日期 |
 |------|------|------|------|
+| [用数字串传递偏好](wiki/sources/2507.14805-subliminal-learning.md) | 论文 | arXiv 2507.14805v1 | 2026-12-18 |
+| [词联想训练与文化价值观](wiki/sources/2508.13426-align-word-association.md) | 论文 | arXiv 2508.13426v2 | 2026-12-18 |
+| [隐性强化学习](wiki/sources/2610.41301-subliminal-reinforcement-learning.md) | 论文 | arXiv 2610.41301v2 | 2026-12-18 |
+| [偏好标签里的隐性信号](wiki/sources/2603.01204.md) | 论文 | arXiv 2603.01204v2 | 2026-12-18 |
+| [群体偏好训练与去国名评估](wiki/sources/2610.06562.md) | 论文 | arXiv 2610.06562v1 | 2026-12-18 |
+| [对齐训练与文化问题的拒答](wiki/sources/2510.13154-alignment-veto.md) | 论文 | arXiv 2510.13154v3 | 2026-12-18 |
+| [问卷模拟的组内差异](wiki/sources/2609.25760-limits-simulated-societies.md) | 论文 | arXiv 2609.25760v1 | 2026-12-18 |
+| [GRPO 学习人口画像与价值判断](wiki/sources/2605.14420-dvmap.md) | 论文 | arXiv 2605.14420v1 | 2026-12-18 |
+| [用偏好数据调节政治取向](wiki/sources/2404.08699-politune.md) | 论文 | arXiv 2404.08699v3 | 2026-12-18 |
+| [从激活方向观察微调后的行为变化](wiki/sources/2507.21509-persona-vectors.md) | 论文 | arXiv 2507.21509v3 | 2026-12-18 |
+| [用调查题及改写微调文化模型](wiki/sources/2402.10946.md) | 论文 | arXiv 2402.10946v3 | 2026-12-18 |
+| [微调中的语言与文化判断](wiki/sources/2405.12744.md) | 论文 | arXiv 2405.12744v1 | 2026-12-18 |
+| [问卷与文化叙事的训练对照](wiki/sources/2505.16408.md) | 论文 | arXiv 2505.16408v2 | 2026-12-18 |
+| [文化奖励模型的评测](wiki/sources/2509.21798.md) | 论文 | arXiv 2509.21798v2 | 2026-12-18 |
+| [强化学习奖励与涌现行为](wiki/sources/2605.31328.md) | 论文 | arXiv 2605.31328v2 | 2026-12-18 |
+| [训练可调节的文化奖励模型](wiki/sources/2606.18606.md) | 论文 | arXiv 2606.18606v1 | 2026-12-18 |
+| [文化匹配与多样性的权衡](wiki/sources/2609.00565.md) | 论文 | arXiv 2609.00565v1 | 2026-12-18 |
+| [定向微调与人群距离](wiki/sources/2609.04485.md) | 论文 | arXiv 2609.04485v1 | 2026-12-18 |
+| [跨底座的隐性蒸馏](wiki/sources/2610.30884.md) | 论文 | arXiv 2610.30884v2 | 2026-12-18 |
+| [通过激活方向干预隐性学习](wiki/sources/2606.00995.md) | 论文 | arXiv 2606.00995v4 | 2026-12-18 |
+| [教师产生隐性特征的不同方式](wiki/sources/2608.05734.md) | 论文 | arXiv 2608.05734v1 | 2026-12-18 |
+| [模型会隐性传递偏好](wiki/sources/nature-news-subliminal-learning-20260415.md) | 在线资料 | 出版社、作者报告或复现资料 | 2026-12-18 |
+| [Anthropic 的隐性学习研究介绍](wiki/sources/anthropic-subliminal-learning-20250722.md) | 在线资料 | 出版社、作者报告或复现资料 | 2026-12-18 |
+| [国家媒体与模型回答](wiki/sources/waight-state-media-control-20260513.md) | 在线资料 | 出版社、作者报告或复现资料 | 2026-12-18 |
+| [模型所属地区、语言与政治评价](wiki/sources/buyl-creator-ideology-20260107.md) | 在线资料 | 出版社、作者报告或复现资料 | 2026-12-18 |
 | [标注饱和点取决于指标](wiki/sources/2605.29797-metric-dependent-annotation-saturation.md) | 论文 | arXiv 2026, KL 在 N≈10 饱和、熵相关性要 N≈20–50；label smoothing 不可替代软标签 | 2026-09-01 |
 | [推理链结构审计（NLI 超图）](wiki/sources/2607.19678-reference-free-reasoning-audit-hypergraph.md) | 论文 | arXiv 2026, 把 LLM 从裁判降级为局部 NLI 标注器 + 确定性 AND–OR 搜索；judge 特异度低至 0.041 | 2026-09-01 |
 | [Parisi 谱元学习器](wiki/sources/1303.3257-parisi-spectral-meta-learner.md) | 论文 | PNAS 2014, 条件独立 ⇒ 协方差秩一的无监督集成；20–25% cartel 即崩溃 | 2026-08-29 |
@@ -226,6 +251,8 @@
 | [010 多模型 Judge 融合方法调研](wiki/researches/010-multi-judge-fusion-survey.md) | 融合方法四族全景：A 无模型规则（多数票/平均/**几何中位数** RoPoLL 抗污染）、B 潜变量模型（Dawid-Skene→谱方法→依赖感知 Ising/CARE/FUSE→高阶信息 ISP）、C 交互生成（ChatEval 辩论/meta-judge 面板 +15.55%/辩论自适应停机 NeurIPS 2025）、D 推断纠偏（PPI+gold 层，与前三族正交）。**承重负面结果：瓶颈不在聚合算法在误差相关**——9 judge 有效票数 ≈2.2，oracle 金标签加权也只关 ≤11% Condorcet gap，DS 高相关下反噬（MNLI 输给多数票），最好单 judge 常胜一切聚合；同家族相关仅比跨家族高 +0.047（削弱 PoLL 跨家族论据）。工程顺序：多样性（不同证据通道）> 聚合规则；下游估计走 PPI；上 DS/CARE 前先跑 009 空白 A 诊断。含证据级别三档声明与检索条件 | 2026-08-30 |
 
 ## ModelBorders 项目资料
+
+- 2026-12-18 [文化偏好与后训练](wiki/concepts/cultural-preferences-post-training.md) 汇总直接微调、隐性迁移与隐层干预的证据。
 
 - 2026-12-15 新增厂商与跨代候选的固定修订、许可和底座线索。[来源归档](wiki/sources/modelborders-open-roster-20261215.md)
 

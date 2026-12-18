@@ -124,3 +124,9 @@
 ## [2026-12-15] ingest | ModelBorders 厂商与代际候选复查
 
 归档 17 个候选的元数据和 41 份固定修订资料。[来源页](wiki/sources/modelborders-open-roster-20261215.md) · Codex · 2026-12-15 17:42
+
+## [2026-12-18] ingest | 文化偏好的后训练与隐性传递
+
+新增 21 篇可重取论文及 4 项在线资料，逐篇锁定 arXiv 版本与 PDF 摘要。对重复下载只登记一份，保留既有 manifest 全部记录。证据和实验对照见[文化偏好与后训练](wiki/concepts/cultural-preferences-post-training.md)。
+
+2026-12-18 21:11
