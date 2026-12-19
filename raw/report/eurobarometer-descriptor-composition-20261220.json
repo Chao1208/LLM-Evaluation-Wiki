@@ -117,6 +117,30 @@
       "bytes": 50847498,
       "sha256": "bb94e8c5ac7adb1d943bc7adc2c59e3596a210d8df289aa75e584ec167c9d933",
       "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=94629"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/eb516_report_full.pdf",
+      "bytes": 29595316,
+      "sha256": "43c10b501a110e01f06e942317440645464865c353b05f16d798bd38f54acb1c",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=76996"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/za7782_cessda_search.json",
+      "bytes": 15501,
+      "sha256": "2f64b07cd5db81e7e51b819dcf096012cc2a618898addd8f011ee17591fff695",
+      "url": "https://datacatalogue.cessda.eu/api/DataSets/v2/search?q=ZA7782&metadataLanguage=en&limit=12"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/za7782_cessda_ddi.xml",
+      "bytes": 33323,
+      "sha256": "fff5eb7eaf6eddf081274895eaba3aa349bb46c8fa16d983c99c256b504c8718",
+      "url": "https://datacatalogue.cessda.eu/oai-pmh/v0/oai?verb=GetRecord&metadataPrefix=oai_ddi25&identifier=02a73806b206336c2fb5d0e2ef352714d02f223aef9653999b6e02fa4c812a8c"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/za7782_gesis_ddi.xml",
+      "bytes": 37825,
+      "sha256": "93b341c3ac5af6eb405ba91eecb8eeb7023acee7cd3576cd384f52fcccf27aef",
+      "url": "https://dbkapps.gesis.org/dbkoai?verb=GetRecord&identifier=oai%3Adbk.gesis.org%3ADBK%2FZA7782&metadataPrefix=oai_ddi25"
     }
   ]
 }
