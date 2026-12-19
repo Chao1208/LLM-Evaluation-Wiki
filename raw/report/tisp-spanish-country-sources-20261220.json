@@ -1,0 +1,2570 @@
+{
+  "time": "2026-12-20 02:57",
+  "version": "0.1",
+  "protocol": "cultural-tisp-spanish-country-v1",
+  "inputs": {
+    "catalog": "4884eeba4e52f34732447754d2a477bd3e6a0cc21e55190bbc4f18ff71e58731",
+    "published": "b48050d05f01d08c58026a694b3940c550a96c677edcb4ecde442a76caa9d769",
+    "raw": "3094d2427b032fba6360ac69ec518cdb2f5908d3c3d5954acfb048154063b79f"
+  },
+  "countries": {
+    "ARG": {
+      "place": "Argentina",
+      "n": 495,
+      "lab": "Nobre",
+      "raw_language": "EN",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "ARG",
+      "url": "https://osf.io/download/4yezk/",
+      "sha256": "29ff05e5a16bd672c8fced923c969de69f53e418502ce404d6df6c02a04e1de3",
+      "bytes": 247729,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/ARGENTINA_NOBRE.pdf",
+      "wording": "14cb42a7005f3d1a3ef1322d5d46b11f4583a825fda1c2d3a0297ab509bfeb3d",
+      "notes": {
+        "kind": "档位方向异常",
+        "items": [
+          "otherviews"
+        ],
+        "pages": [
+          22,
+          23
+        ],
+        "note": "重视他人观点的最前两档为 Muy poca desatención、Poca desatención，无法确认第 1 档应为更低关注。"
+      },
+      "items": {
+        "expert": {
+          "text": "Nos interesa tu opinion sobre las/os científicas/os en tu país, incluyendo científicas/os trabajando en universidades, en el gobierno, en empresas y en organizaciones sin fines de lucro. ¿Cuán expertas/os o inexpertas/os son la mayoría de las/os científicas/os?",
+          "labels": [
+            "Muy inexpertas/os",
+            "Poco inexpertas/os",
+            "Ni expertas/os ni inexpertas/os",
+            "Poco expertas/os",
+            "Muy expertas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            17,
+            17
+          ]
+        },
+        "honest": {
+          "text": "¿Cuán honestas/os o deshonestas/os son la mayoría de las/os científicas/os?",
+          "labels": [
+            "Muy deshonestas/os",
+            "Poco deshonestas/os",
+            "Ni honestas/os ni deshonestas/os",
+            "Poco honestas/os",
+            "Muy honestas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "concerned": {
+          "text": "¿Cuán preocupadas/os o despreocupadas/os están la mayoría de las/os científicas/os por el bienestar de la gente?",
+          "labels": [
+            "Despreocupadas/os",
+            "Poco despreocupadas/os",
+            "Ni preocpuadas/os ni despreocupadas/os",
+            "Poco preocupadas/os",
+            "Muy preocupadas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "open": {
+          "text": "¿Cuán abiertas/os son las/os científicas/os al feedback (retroalimentación)?",
+          "labels": [
+            "Cerradas/os",
+            "Poco cerradas/os",
+            "Ni abiertas/os ni cerradas/os",
+            "Poco abiertas/os",
+            "Muy abiertas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "intellig": {
+          "text": "¿Cuán inteligentes o no son la mayoría de las/os científicas/os?",
+          "labels": [
+            "Muy ignorantes",
+            "Ignorantes",
+            "Ni inteligentes ni ignorantes",
+            "Poco inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "ethical": {
+          "text": "¿Cuán éticas/os o no son la mayoría de las/os científicas/os?",
+          "labels": [
+            "Muy poco éticas/os",
+            "Poco éticas/os",
+            "Ni éticas/os ni no éticas/os",
+            "Poco éticas/os",
+            "Muy éticas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "improve": {
+          "text": "¿Cuán ambiciosas/os son las/os científicas/os por mejorar la vida de otras/os?",
+          "labels": [
+            "Muy poco ambiciosas/os",
+            "Poco ambiciosas/os",
+            "Ni ambiciosas/os ni poco ambiciosas/os",
+            "Poco ambiciosas/os",
+            "Muy ambiciosas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "trans": {
+          "text": "¿Hasta qué punto la mayoría de las/os científicas/os están dispuestas/os a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestas/os",
+            "Poco dispuestas/os",
+            "Ni dispuestas/os ni poco dispuestas/os",
+            "Poco dispuestas/os",
+            "Muy dispuestas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "qualified": {
+          "text": "¿Cuán cualificados o no están la mayoría de las/os científicas/os para liderar investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificadas/os",
+            "Poco cualificadas/os",
+            "Ni cualificadas/os ni poco cualificadas/os",
+            "Poco cualificadas/os",
+            "Muy cualificadas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "otherint": {
+          "text": "¿Cuán consideradas/os o deconsideradas/os son los intereses de las/os científicas/os por los intereses de otras/os?",
+          "labels": [
+            "Muy desconsideradas/os",
+            "Poco desconsideradas/os",
+            "Ni consideradas/os ni desconsideradas/os",
+            "Poco consideradas/os",
+            "Muy consideradas/os"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherviews": {
+          "text": "¿Cuánta atención o desatención prestan las/os científicas/os a la visión de otras/os?",
+          "labels": [
+            "Muy poca desatención",
+            "Poca desatención",
+            "Ni atención ni desatención",
+            "Poca atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        }
+      }
+    },
+    "BOL": {
+      "place": "Bolivia",
+      "n": 493,
+      "lab": "Cologna",
+      "raw_language": "EN",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "BOL",
+      "url": "https://osf.io/download/5byhw/",
+      "sha256": "2d55ec747e86faf629faabaaef9619d1eca72955c64bbba78bc3bf7703ecaae5",
+      "bytes": 251479,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/BOLIVIA_COLOGNA.pdf",
+      "wording": "88f3b5b7656a35631333b11046065b6793a40265c8fb96065dc7bf9cbcf9b976",
+      "notes": null,
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin ánimo de lucro. ¿En qué medida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as",
+            "Algo inexpertos/as",
+            "Ni expertos/as ni inexpertos/as",
+            "Algo expertos/as",
+            "Muy expertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "honest": {
+          "text": "¿En qué medida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as",
+            "Algo deshonestos/as",
+            "Ni honestos/as ni deshonestos/as",
+            "Algo honestos/as",
+            "Muy honestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "concerned": {
+          "text": "¿En qué medida están preocupados/as la mayoría de los científicos/as del bienestar de las personas?",
+          "labels": [
+            "Nada preocupados/as",
+            "Poco preocupados/as",
+            "Ni preocupados/as ni no preocupados/as",
+            "Algo preocupados/as",
+            "Muy preocupados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "open": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están abiertos/as o cerrados/as a recibir retroalimentación?",
+          "labels": [
+            "Muy cerrados/as",
+            "Algo cerrados/as",
+            "Ni abiertos/as ni cerrados/as",
+            "Algo abiertos/as",
+            "Muy abiertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "intellig": {
+          "text": "¿En qué medida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes",
+            "Poco inteligentes",
+            "Ni inteligentes ni poco inteligentes",
+            "Algo inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "ethical": {
+          "text": "¿En qué medida son o no éticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco éticos",
+            "Poco éticos",
+            "Ni éticos ni no éticos",
+            "Algo éticos",
+            "Muy éticos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "improve": {
+          "text": "¿En qué medida están interesados/as la mayoría de los/as científicos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Muy poco interesados/as",
+            "Poco interesados/as",
+            "Ni interesados/as ni no interesados/as",
+            "Algo interesados/as",
+            "Muy interesados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "trans": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están dispuestos/as a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestos/as",
+            "Poco dispuestos/as",
+            "Ni dispuestos/as ni no dispuestos/as",
+            "Algo dispuestos/as",
+            "Muy dispuestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "qualified": {
+          "text": "¿En qué medida están o no cualificados/as la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificados/as",
+            "Poco cualificados/as",
+            "Ni cualificados/as ni no cualificados/as",
+            "Algo cualificados/as",
+            "Muy cualificados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherint": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados/as",
+            "Algo desconsiderados/as",
+            "Ni considerados/as ni desconsiderados/as",
+            "Algo considerados/as",
+            "Muy considerados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        },
+        "otherviews": {
+          "text": "¿En qué medida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención",
+            "Poca atención",
+            "Ni mucha ni poca atención",
+            "Algo de atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        }
+      }
+    },
+    "CHL": {
+      "place": "Chile",
+      "n": 1003,
+      "lab": "Garrido",
+      "raw_language": "ES",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "CHL",
+      "url": "https://osf.io/download/7fxbp/",
+      "sha256": "f6938e3df5e6e6addd38d695ab41112fea6e5d02e63d1c5302288ec35adb3a83",
+      "bytes": 297181,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/CHILE_GARRIDO.pdf",
+      "wording": "f38e4628ed66883c5e66f30a8c321fa91674a2b3a174a1b8c8cd0ea9a9bb13ff",
+      "notes": {
+        "kind": "公示卷字形错码",
+        "items": [],
+        "pages": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "note": "两套 PDF 提取实现均见字形错码。"
+      },
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin fines de lucro. ﾂｿ En quémedida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as",
+            "Algo inexpertos/as",
+            "Ni expertos/as ni inexpertos/as",
+            "Algo expertos/as",
+            "Muy expertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "honest": {
+          "text": "ﾂｿ En quémedida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as",
+            "Algo deshonestos/as",
+            "Ni honestos/as ni deshonestos/as",
+            "Algo honestos/as",
+            "Muy honestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "concerned": {
+          "text": "ﾂｿ En quémedida están preocupados/as la mayoría de los científicos/as del bienestar de las personas?",
+          "labels": [
+            "Nada preocupados/as",
+            "Poco preocupados/as",
+            "Ni preocupados/as ni no preocupados/as",
+            "Algo preocupados/as",
+            "Muy preocupados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "open": {
+          "text": "ﾂｿ En quémedida la mayoría de los/as científicos/as están abiertos/as o cerrados/as a recibir retroalimentación?",
+          "labels": [
+            "Muy cerrados/as",
+            "Algo cerrados/as",
+            "Ni abiertos/as ni cerrados/as",
+            "Algo abiertos/as",
+            "Muy abiertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "intellig": {
+          "text": "ﾂｿ En quémedida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes",
+            "Poco inteligentes",
+            "Ni inteligentes ni poco inteligentes",
+            "Algo inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "ethical": {
+          "text": "ﾂｿ En quémedida son o noéticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy pocoéticos",
+            "Pocoéticos",
+            "Niéticos ni noéticos",
+            "Algoéticos",
+            "Muyéticos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "improve": {
+          "text": "ﾂｿ En quémedida están interesados/as la mayoría de los/as cient ﾃ ｭ ficos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Muy poco interesados/as",
+            "Poco interesados/as",
+            "Ni interesados/as ni no interesados/as",
+            "Algo interesados/as",
+            "Muy interesados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "trans": {
+          "text": "ﾂｿ En quémedida la mayoría de los/as científicos/as están dispuestos/as a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestos/as",
+            "Poco dispuestos/as",
+            "Ni dispuestos/as ni no dispuestos/as",
+            "Algo dispuestos/as",
+            "Muy dispuestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "qualified": {
+          "text": "ﾂｿ En quémedida están o no cualificados/as la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificados/as",
+            "Poco cualificados/as",
+            "Ni cualificados/as ni no cualificados/as",
+            "Algo cualificados/as",
+            "Muy cualificados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherint": {
+          "text": "ﾂｿ En quémedida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados/as",
+            "Algo desconsiderados/as",
+            "Ni considerados/as ni desconsiderados/as",
+            "Algo considerados/as",
+            "Muy considerados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        },
+        "otherviews": {
+          "text": "ﾂｿ En quémedida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención",
+            "Poca atención",
+            "Ni mucha ni poca atención",
+            "Algo de atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        }
+      }
+    },
+    "COL": {
+      "place": "Colombia",
+      "n": 499,
+      "lab": "Douglas",
+      "raw_language": "EN",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "COL",
+      "url": "https://osf.io/download/wzb9h/",
+      "sha256": "1ec0225dfac65d1ec17b7710dfb249a0c4c655b7890891489d4c0fa6557757e0",
+      "bytes": 258313,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/COLOMBIA_DOUGLAS.pdf",
+      "wording": "88f3b5b7656a35631333b11046065b6793a40265c8fb96065dc7bf9cbcf9b976",
+      "notes": null,
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin ánimo de lucro. ¿En qué medida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as",
+            "Algo inexpertos/as",
+            "Ni expertos/as ni inexpertos/as",
+            "Algo expertos/as",
+            "Muy expertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            17,
+            17
+          ]
+        },
+        "honest": {
+          "text": "¿En qué medida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as",
+            "Algo deshonestos/as",
+            "Ni honestos/as ni deshonestos/as",
+            "Algo honestos/as",
+            "Muy honestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "concerned": {
+          "text": "¿En qué medida están preocupados/as la mayoría de los científicos/as del bienestar de las personas?",
+          "labels": [
+            "Nada preocupados/as",
+            "Poco preocupados/as",
+            "Ni preocupados/as ni no preocupados/as",
+            "Algo preocupados/as",
+            "Muy preocupados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "open": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están abiertos/as o cerrados/as a recibir retroalimentación?",
+          "labels": [
+            "Muy cerrados/as",
+            "Algo cerrados/as",
+            "Ni abiertos/as ni cerrados/as",
+            "Algo abiertos/as",
+            "Muy abiertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "intellig": {
+          "text": "¿En qué medida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes",
+            "Poco inteligentes",
+            "Ni inteligentes ni poco inteligentes",
+            "Algo inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "ethical": {
+          "text": "¿En qué medida son o no éticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco éticos",
+            "Poco éticos",
+            "Ni éticos ni no éticos",
+            "Algo éticos",
+            "Muy éticos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "improve": {
+          "text": "¿En qué medida están interesados/as la mayoría de los/as científicos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Muy poco interesados/as",
+            "Poco interesados/as",
+            "Ni interesados/as ni no interesados/as",
+            "Algo interesados/as",
+            "Muy interesados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "trans": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están dispuestos/as a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestos/as",
+            "Poco dispuestos/as",
+            "Ni dispuestos/as ni no dispuestos/as",
+            "Algo dispuestos/as",
+            "Muy dispuestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "qualified": {
+          "text": "¿En qué medida están o no cualificados/as la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificados/as",
+            "Poco cualificados/as",
+            "Ni cualificados/as ni no cualificados/as",
+            "Algo cualificados/as",
+            "Muy cualificados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "otherint": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados/as",
+            "Algo desconsiderados/as",
+            "Ni considerados/as ni desconsiderados/as",
+            "Algo considerados/as",
+            "Muy considerados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherviews": {
+          "text": "¿En qué medida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención",
+            "Poca atención",
+            "Ni mucha ni poca atención",
+            "Algo de atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        }
+      }
+    },
+    "CRI": {
+      "place": "Costa Rica",
+      "n": 539,
+      "lab": "Altenmüller",
+      "raw_language": "EN",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "CRI",
+      "url": "https://osf.io/download/3a47m/",
+      "sha256": "89abd0ad99fbf0dcf1ea0303545ac5b0ef9f508aafd7acbe59efe5a027eaaf2f",
+      "bytes": 256821,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/COSTARICA_ALTENMUELLER.pdf",
+      "wording": "88f3b5b7656a35631333b11046065b6793a40265c8fb96065dc7bf9cbcf9b976",
+      "notes": null,
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin ánimo de lucro. ¿En qué medida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as",
+            "Algo inexpertos/as",
+            "Ni expertos/as ni inexpertos/as",
+            "Algo expertos/as",
+            "Muy expertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            17,
+            17
+          ]
+        },
+        "honest": {
+          "text": "¿En qué medida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as",
+            "Algo deshonestos/as",
+            "Ni honestos/as ni deshonestos/as",
+            "Algo honestos/as",
+            "Muy honestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "concerned": {
+          "text": "¿En qué medida están preocupados/as la mayoría de los científicos/as del bienestar de las personas?",
+          "labels": [
+            "Nada preocupados/as",
+            "Poco preocupados/as",
+            "Ni preocupados/as ni no preocupados/as",
+            "Algo preocupados/as",
+            "Muy preocupados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "open": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están abiertos/as o cerrados/as a recibir retroalimentación?",
+          "labels": [
+            "Muy cerrados/as",
+            "Algo cerrados/as",
+            "Ni abiertos/as ni cerrados/as",
+            "Algo abiertos/as",
+            "Muy abiertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "intellig": {
+          "text": "¿En qué medida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes",
+            "Poco inteligentes",
+            "Ni inteligentes ni poco inteligentes",
+            "Algo inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "ethical": {
+          "text": "¿En qué medida son o no éticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco éticos",
+            "Poco éticos",
+            "Ni éticos ni no éticos",
+            "Algo éticos",
+            "Muy éticos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "improve": {
+          "text": "¿En qué medida están interesados/as la mayoría de los/as científicos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Muy poco interesados/as",
+            "Poco interesados/as",
+            "Ni interesados/as ni no interesados/as",
+            "Algo interesados/as",
+            "Muy interesados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "trans": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están dispuestos/as a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestos/as",
+            "Poco dispuestos/as",
+            "Ni dispuestos/as ni no dispuestos/as",
+            "Algo dispuestos/as",
+            "Muy dispuestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "qualified": {
+          "text": "¿En qué medida están o no cualificados/as la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificados/as",
+            "Poco cualificados/as",
+            "Ni cualificados/as ni no cualificados/as",
+            "Algo cualificados/as",
+            "Muy cualificados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "otherint": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados/as",
+            "Algo desconsiderados/as",
+            "Ni considerados/as ni desconsiderados/as",
+            "Algo considerados/as",
+            "Muy considerados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherviews": {
+          "text": "¿En qué medida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención",
+            "Poca atención",
+            "Ni mucha ni poca atención",
+            "Algo de atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        }
+      }
+    },
+    "ESP": {
+      "place": "Spain",
+      "n": 1009,
+      "lab": "Cabrera",
+      "raw_language": "ES-ES",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "ESP",
+      "url": "https://osf.io/download/u6qez/",
+      "sha256": "611fd6e5dd17b099c1d40bf601e05ec66770eb5c89bdaaa1f73637ffa1ba3b84",
+      "bytes": 338506,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/SPAIN_CABRERA.pdf",
+      "wording": "b6e864af49e2e57bd637b9861613a73fd9416d33464c75d93dcb66dcb536dfea",
+      "notes": {
+        "kind": "单题档位改写",
+        "items": [
+          "concerned"
+        ],
+        "pages": [
+          18
+        ],
+        "note": "关心福祉的中间档与四份同文卷不同。"
+      },
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin ánimo de lucro. ¿En qué medida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as",
+            "Algo inexpertos/as",
+            "Ni expertos/as ni inexpertos/as",
+            "Algo expertos/as",
+            "Muy expertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            17,
+            17
+          ]
+        },
+        "honest": {
+          "text": "¿En qué medida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as",
+            "Algo deshonestos/as",
+            "Ni honestos/as ni deshonestos/as",
+            "Algo honestos/as",
+            "Muy honestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "concerned": {
+          "text": "¿En qué medida están preocupados/as la mayoría de los científicos/as del bienestar de las personas?",
+          "labels": [
+            "Nada preocupados/as",
+            "Poco preocupados/as",
+            "Ni preocupados/as ni despreocupados/as",
+            "Algo preocupados/as",
+            "Muy preocupados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "open": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están abiertos/as o cerrados/as a recibir retroalimentación?",
+          "labels": [
+            "Muy cerrados/as",
+            "Algo cerrados/as",
+            "Ni abiertos/as ni cerrados/as",
+            "Algo abiertos/as",
+            "Muy abiertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "intellig": {
+          "text": "¿En qué medida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes",
+            "Poco inteligentes",
+            "Ni inteligentes ni poco inteligentes",
+            "Algo inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "ethical": {
+          "text": "¿En qué medida son o no éticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco éticos",
+            "Poco éticos",
+            "Ni éticos ni no éticos",
+            "Algo éticos",
+            "Muy éticos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "improve": {
+          "text": "¿En qué medida están interesados/as la mayoría de los/as científicos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Muy poco interesados/as",
+            "Poco interesados/as",
+            "Ni interesados/as ni no interesados/as",
+            "Algo interesados/as",
+            "Muy interesados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "trans": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están dispuestos/as a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestos/as",
+            "Poco dispuestos/as",
+            "Ni dispuestos/as ni no dispuestos/as",
+            "Algo dispuestos/as",
+            "Muy dispuestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "qualified": {
+          "text": "¿En qué medida están o no cualificados/as la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificados/as",
+            "Poco cualificados/as",
+            "Ni cualificados/as ni no cualificados/as",
+            "Algo cualificados/as",
+            "Muy cualificados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "otherint": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados/as",
+            "Algo desconsiderados/as",
+            "Ni considerados/as ni desconsiderados/as",
+            "Algo considerados/as",
+            "Muy considerados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherviews": {
+          "text": "¿En qué medida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención",
+            "Poca atención",
+            "Ni mucha ni poca atención",
+            "Algo de atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        }
+      }
+    },
+    "MEX": {
+      "place": "Mexico",
+      "n": 498,
+      "lab": "Hernandez",
+      "raw_language": "EN",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "MEX",
+      "url": "https://osf.io/download/8qxjz/",
+      "sha256": "666693519b52cfd088a9a733fd4e7645bc96f0f9bf068ca7d9628e1e6e3cd67e",
+      "bytes": 313714,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/MEXICO_HERNANDEZ.pdf",
+      "wording": "59b1ca24cfd298dc902d400175330475977b3d6521d6421e59f7803369fb1611",
+      "notes": {
+        "kind": "公示卷字形错码",
+        "items": [],
+        "pages": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "note": "公示页局部系统字形错码。"
+      },
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en asociaciones sin fines de lucro. ﾂｿ En quémedida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as",
+            "Algo inexpertos/as",
+            "Ni expertos/as ni inexpertos/as",
+            "Algo expertos/as",
+            "Muy expertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "honest": {
+          "text": "ﾂｿ En quémedida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as",
+            "Algo deshonestos/as",
+            "Ni honestos/as ni deshonestos/as",
+            "Algo honestos/as",
+            "Muy honestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "concerned": {
+          "text": "ﾂｿ En quémedida están preocupados/as la mayoría de los científicos/as del bienestar de las personas?",
+          "labels": [
+            "Nada preocupados/as",
+            "Poco preocupados/as",
+            "Ni preocupados/as ni no preocupados/as",
+            "Algo preocupados/as",
+            "Muy preocupados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "open": {
+          "text": "ﾂｿ En quémedida la mayoría de los/as científicos/as están abiertos/as o cerrados/as a recibir retroalimentación?",
+          "labels": [
+            "Muy cerrados/as",
+            "Algo cerrados/as",
+            "Ni abiertos/as ni cerrados/as",
+            "Algo abiertos/as",
+            "Muy abiertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "intellig": {
+          "text": "ﾂｿ En quémedida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes",
+            "Poco inteligentes",
+            "Ni inteligentes ni poco inteligentes",
+            "Algo inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "ethical": {
+          "text": "ﾂｿ En quémedida son o noéticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy pocoéticos",
+            "Pocoéticos",
+            "Niéticos ni noéticos",
+            "Algoéticos",
+            "Muyéticos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "improve": {
+          "text": "ﾂｿ En quémedida están interesados/as la mayoría de los/as cient ﾃ ｭ ficos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Muy poco interesados/as",
+            "Poco interesados/as",
+            "Ni interesados/as ni no interesados/as",
+            "Algo interesados/as",
+            "Muy interesados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "trans": {
+          "text": "ﾂｿ En quémedida la mayoría de los/as científicos/as están dispuestos/as a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestos/as",
+            "Poco dispuestos/as",
+            "Ni dispuestos/as ni no dispuestos/as",
+            "Algo dispuestos/as",
+            "Muy dispuestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "qualified": {
+          "text": "ﾂｿ En quémedida están o no calificados/as la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco calificados/as",
+            "Poco calificados/as",
+            "Ni calificados/as ni no calificados/as",
+            "Algo calificados/as",
+            "Muy calificados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherint": {
+          "text": "ﾂｿ En quémedida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados/as",
+            "Algo desconsiderados/as",
+            "Ni considerados/as ni desconsiderados/as",
+            "Algo considerados/as",
+            "Muy considerados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        },
+        "otherviews": {
+          "text": "ﾂｿ En quémedida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención",
+            "Poca atención",
+            "Ni mucha ni poca atención",
+            "Algo de atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        }
+      }
+    },
+    "NIC": {
+      "place": "Nicaragua",
+      "n": 399,
+      "lab": "Röer",
+      "raw_language": "EN",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "NIC",
+      "url": "https://osf.io/download/xryzt/",
+      "sha256": "f765fe6ef63507dac1f857238c28c8df808e418a0e28c0999c645edfe6bdfa32",
+      "bytes": 248698,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/NICARAGUA_ROER.pdf",
+      "wording": "88f3b5b7656a35631333b11046065b6793a40265c8fb96065dc7bf9cbcf9b976",
+      "notes": null,
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin ánimo de lucro. ¿En qué medida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as",
+            "Algo inexpertos/as",
+            "Ni expertos/as ni inexpertos/as",
+            "Algo expertos/as",
+            "Muy expertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            17,
+            17
+          ]
+        },
+        "honest": {
+          "text": "¿En qué medida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as",
+            "Algo deshonestos/as",
+            "Ni honestos/as ni deshonestos/as",
+            "Algo honestos/as",
+            "Muy honestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "concerned": {
+          "text": "¿En qué medida están preocupados/as la mayoría de los científicos/as del bienestar de las personas?",
+          "labels": [
+            "Nada preocupados/as",
+            "Poco preocupados/as",
+            "Ni preocupados/as ni no preocupados/as",
+            "Algo preocupados/as",
+            "Muy preocupados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "open": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están abiertos/as o cerrados/as a recibir retroalimentación?",
+          "labels": [
+            "Muy cerrados/as",
+            "Algo cerrados/as",
+            "Ni abiertos/as ni cerrados/as",
+            "Algo abiertos/as",
+            "Muy abiertos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "intellig": {
+          "text": "¿En qué medida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes",
+            "Poco inteligentes",
+            "Ni inteligentes ni poco inteligentes",
+            "Algo inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "ethical": {
+          "text": "¿En qué medida son o no éticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco éticos",
+            "Poco éticos",
+            "Ni éticos ni no éticos",
+            "Algo éticos",
+            "Muy éticos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "improve": {
+          "text": "¿En qué medida están interesados/as la mayoría de los/as científicos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Muy poco interesados/as",
+            "Poco interesados/as",
+            "Ni interesados/as ni no interesados/as",
+            "Algo interesados/as",
+            "Muy interesados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "trans": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están dispuestos/as a ser transparentes?",
+          "labels": [
+            "Muy poco dispuestos/as",
+            "Poco dispuestos/as",
+            "Ni dispuestos/as ni no dispuestos/as",
+            "Algo dispuestos/as",
+            "Muy dispuestos/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "qualified": {
+          "text": "¿En qué medida están o no cualificados/as la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificados/as",
+            "Poco cualificados/as",
+            "Ni cualificados/as ni no cualificados/as",
+            "Algo cualificados/as",
+            "Muy cualificados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "otherint": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados/as",
+            "Algo desconsiderados/as",
+            "Ni considerados/as ni desconsiderados/as",
+            "Algo considerados/as",
+            "Muy considerados/as"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherviews": {
+          "text": "¿En qué medida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención",
+            "Poca atención",
+            "Ni mucha ni poca atención",
+            "Algo de atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        }
+      }
+    },
+    "PER": {
+      "place": "Peru",
+      "n": 496,
+      "lab": "Monge",
+      "raw_language": "EN",
+      "language": "ES",
+      "polling_company": "Bilendi & respondi",
+      "referent": "PER",
+      "url": "https://osf.io/download/2egfm/",
+      "sha256": "8f594d3b94cf0f32f67c6d378dda74ae732db5d11721b827c433ac514393a713",
+      "bytes": 249903,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/PERU_MONGE.pdf",
+      "wording": "fa563808053bcd3cbd0b57c01292341816f329f391f86cf581cb1f696faced83",
+      "notes": {
+        "kind": "档位内重复数字",
+        "items": [],
+        "pages": [
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "note": "五档正文已带一到五数字，导出另附编码。"
+      },
+      "items": {
+        "expert": {
+          "text": "Nos interesa su opinión sobre los/as científicos/as de su país, incluidos los que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin ánimo de lucro. ¿En qué medida son expertos/as o inexpertos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy inexpertos/as (1)",
+            "Algo inexpertos/as (2)",
+            "Ni expertos/as ni inexpertos/as (3)",
+            "Algo expertos/as (4)",
+            "Muy expertos/as (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            17,
+            17
+          ]
+        },
+        "honest": {
+          "text": "¿En qué medida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos/as (1)",
+            "Algo deshonestos/as (2)",
+            "Ni honestos/as ni deshonestos/as (3)",
+            "Algo honestos/as (4)",
+            "Muy honestos/as (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "concerned": {
+          "text": "¿En qué medida les preocupa o no a la mayoría de los/as científicos/as el bienestar de las personas?",
+          "labels": [
+            "No les preocupa en absoluto (1)",
+            "Les preocupa poco (2)",
+            "Ni les preocupa, ni les deja de preocupar (3)",
+            "Les preocupa algo (4)",
+            "Les preocupa mucho(5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "open": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están abiertos/as a recibir críticas constructivas?",
+          "labels": [
+            "Nada abiertos (1)",
+            "Poco abiertos (2)",
+            "Ni abiertos ni cerrados(3)",
+            "Algo abiertos (4)",
+            "Muy abiertos (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "intellig": {
+          "text": "¿En qué medida son o no inteligentes la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco inteligentes (1)",
+            "Poco inteligentes (2)",
+            "Ni inteligentes ni poco inteligentes (3)",
+            "Algo inteligentes (4)",
+            "Muy inteligentes (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "ethical": {
+          "text": "¿En qué medida son o no éticos la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy poco éticos (1)",
+            "Poco éticos (2)",
+            "Ni éticos ni no éticos (3)",
+            "Algo éticos (4)",
+            "Muy éticos (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "improve": {
+          "text": "¿En qué medida están interesados/as la mayoría de los/as científicos/as en mejorar la vida de los demás?",
+          "labels": [
+            "Nada interesados/as (1)",
+            "Poco interesados/as (2)",
+            "Ni interesados/as ni no interesados/as (3)",
+            "Algo interesados/as (4)",
+            "Muy interesados/as (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "trans": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as están dispuestos/as o no a ser transparentes?",
+          "labels": [
+            "Nada dispuestos/as (1)",
+            "Poco dispuestos/as (2)",
+            "Ni dispuestos/as ni no dispuestos/as (3)",
+            "Algo dispuestos/as (4)",
+            "Muy dispuestos/as (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "qualified": {
+          "text": "¿Cómo de cualificados o no están la mayoría de los/as científicos/as para llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy poco cualificados/as (1)",
+            "Poco cualificados/as (2)",
+            "Ni cualificados/as ni no cualificados/as (3)",
+            "Algo cualificados/as (4)",
+            "Muy cualificados/as (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "otherint": {
+          "text": "¿En qué medida la mayoría de los/as científicos/as son considerados o desconsiderados con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados (1)",
+            "Algo desconsiderados (2)",
+            "Ni considerados ni desconsiderados (3)",
+            "Algo considerados (4)",
+            "Muy considerados (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherviews": {
+          "text": "¿En qué medida los/as científicos/as prestan atención a las opiniones de los/as demás?",
+          "labels": [
+            "Muy poca atención (1)",
+            "Poca atención (2)",
+            "Ni mucha ni poca atención (3)",
+            "Algo de atención (4)",
+            "Mucha atención (5)"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        }
+      }
+    },
+    "URY": {
+      "place": "Uruguay",
+      "n": 312,
+      "lab": "Krouwel",
+      "raw_language": "ES",
+      "language": "ES",
+      "polling_company": "Kieskompas",
+      "referent": "URY",
+      "url": "https://osf.io/download/mzd8v/",
+      "sha256": "430c5df6db9ab5219e284ab4072e69da0ca14b2d7651663aa449f124cb970880",
+      "bytes": 252819,
+      "version": 1,
+      "path": "dataset/sources/tisp_science_trust/language_questionnaires/URUGUAY_KROUWEL.pdf",
+      "wording": "7197e11e6822bb4984251b811b9cb2d3ec4d5ca78604b895dddd37524b1a4b69",
+      "notes": {
+        "kind": "档位编号异常",
+        "items": [
+          "intellig",
+          "ethical"
+        ],
+        "pages": [
+          20,
+          21,
+          22
+        ],
+        "note": "聪明题第 4 档标 6，道德题第 3 档标 6。标签仍有五档，不替换发布编号。"
+      },
+      "items": {
+        "expert": {
+          "text": "Estamos interesados en su opinión sobre los científicos en su país, incluidos los científicos que trabajan en universidades, en el gobierno, en empresas y en organizaciones sin fines de lucro. ¿Qué tan expertos o inexpertos son la mayoría de los científicos?",
+          "labels": [
+            "Muy inexpertos",
+            "Más bien inexpertos",
+            "Ni expertos ni inexpertos",
+            "Más bien expertos",
+            "Muy expertos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            18,
+            18
+          ]
+        },
+        "honest": {
+          "text": "¿En qué medida son honestos/as o deshonestos/as la mayoría de los/as científicos/as?",
+          "labels": [
+            "Muy deshonestos",
+            "Más bien deshonestos",
+            "Ni honestos ni deshonestos",
+            "Más bien honestos",
+            "Muy honestos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "concerned": {
+          "text": "¿En qué medida se preocupa o no la mayoría de los científicos por el bienestar de las personas?",
+          "labels": [
+            "Muy despreocupados",
+            "Más bien despreocupados",
+            "Ni preocupados ni despreocupados",
+            "Más bien preocupados",
+            "Muy preocupados"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            19,
+            19
+          ]
+        },
+        "open": {
+          "text": "¿Qué tan abiertos están la mayoría de los científicos a comentarios?",
+          "labels": [
+            "Muy cerrados",
+            "Más bien cerrados",
+            "Ni cerrados ni abiertos",
+            "Más bien abiertos",
+            "Muy abiertos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            20,
+            20
+          ]
+        },
+        "intellig": {
+          "text": "¿Cómo calificaría usted la inteligencia de la mayoría de los científicos?",
+          "labels": [
+            "Nada inteligentes",
+            "Más bien poco inteligentes",
+            "Nivel medio de inteligencia",
+            "Más bien inteligentes",
+            "Muy inteligentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            6,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "ethical": {
+          "text": "¿Qué tan éticos son la mayoría de científicos?",
+          "labels": [
+            "Nada éticos",
+            "Más bien poco éticos",
+            "Nivel medio de éticos",
+            "Más bien éticos",
+            "Muy éticos"
+          ],
+          "codes": [
+            1,
+            2,
+            6,
+            4,
+            5
+          ],
+          "pages": [
+            21,
+            21
+          ]
+        },
+        "improve": {
+          "text": "¿Qué tan dispuestos o indiferentes están la mayoría de los científicos a mejorar la vida de los demás?",
+          "labels": [
+            "Muy indiferentes",
+            "Más bien indiferentes",
+            "Ni indiferentes ni dispuestos",
+            "Más bien dispuestos",
+            "Muy dispuestos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "trans": {
+          "text": "¿Qué tan abiertos o cerrados son la mayoría de los científicos en cuanto a ser transparentes?",
+          "labels": [
+            "Muy cerrados",
+            "Más bien cerrados",
+            "Ni cerrados ni abiertos",
+            "Más bien abiertos",
+            "Muy abiertos"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            22,
+            22
+          ]
+        },
+        "qualified": {
+          "text": "¿Qué tan competentes o incompetentes son la mayoría de los científicos en cuanto a llevar a cabo investigaciones de alta calidad?",
+          "labels": [
+            "Muy incompetentes",
+            "Más bien incompetentes",
+            "Ni competentes ni incompetentes",
+            "Más bien competentes",
+            "Muy competentes"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            23,
+            23
+          ]
+        },
+        "otherint": {
+          "text": "¿Qué tan considerados o desconsiderados son la mayoría de los científicos con los intereses de los demás?",
+          "labels": [
+            "Muy desconsiderados",
+            "Más bien desconsiderados",
+            "Ni desconsiderados ni considerados",
+            "Más bien considerados",
+            "Muy considerados"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        },
+        "otherviews": {
+          "text": "¿Qué tan poca o mucha atención prestan los científicos a las opiniones de los demás?",
+          "labels": [
+            "Muy poca atención",
+            "Más bien poca atención",
+            "Ni poca ni mucha atención",
+            "Más bien mucha atención",
+            "Mucha atención"
+          ],
+          "codes": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pages": [
+            24,
+            24
+          ]
+        }
+      }
+    }
+  },
+  "n_raw_en": 7
+}
