@@ -55,6 +55,16 @@ ModelBorders 核对了英语母本、中国问卷与三份美国问卷。中国�
 
 此证据区分同语、逐题同文和跨招募复现。人类差的读法及所有小样本边界见 ModelBorders 的 `openspec/changes/cultural-tisp-greek-same-questionnaire/reproduction.md`。本轮无模型结果。
 
+## 德瑞同卷的两道诚信题
+
+2026-12-20 06:57
+
+德国八批和瑞士 Freundt 德语组共 8,585 人，现场问卷明确指向德国科学家。两道题分别以相同五档评价诚实和道德。每批中把诚实打得较高的人均多于反向者，德国各批净胜 +14.19 至 +23.76 点，瑞士 +17.46 点，约一半同档。
+
+同一瑞士批与八个德国批比较，原权五正三负，年龄性别学历配平后七正一负。把九批统一到同一人口构成，十二格全部可用，八对仍为七正一负。德国国内原权最大绝对差 9.57 点，大于最大跨境差 6.30 点。合并德国原权 +1.16 点，逐一撤掉某批仍全正。真实作答日期有六对重叠，按日配平仅两对过门槛，分别 +4.46 和 −8.83 点。数据论文分国供应商同为 Bilendi & respondi，九份公示原卷未见分批供应商。各批共享一个瑞士样本，无法据此判定可跨招募推广的国别方向。
+
+报告为 ModelBorders 的 `project/experiment_reports/2026-12-20_德瑞同卷的逐人诚信排序_v1.0.html`，复跑在 `openspec/changes/cultural-tisp-german-integrity-order/reproduction.md`。附近独立调查见 [[scientist-ability-external-surveys-20261220|欧洲晴雨表诚信题源]]，其题义和档位不可直接等同。
+
 ## 相关页面
 
 - [[wellcome-global-monitor-science-trust-20261219|Wellcome 科学家信任题]]
