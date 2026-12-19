@@ -17,6 +17,8 @@
 | [世界价值观调查第六与第七波中美题源核查](wiki/sources/world-values-survey-national-catalog-20261219.md) | 官方目录 | 核对四份分国条目、版本与取得状态 | 2026-12-19 |
 | [WVS 两波中美原表与权重核验](wiki/sources/world-values-survey-crosswave-20261219.md) | 原始调查 | 覆盖、权重、重复题与肖像题 | 2026-12-19 |
 | [世界价值观调查两波的公民参与题](wiki/sources/world-values-survey-civic-participation-20261220.md) | 官方题文及原档 | 社团成员、投票、样本覆盖与历史题重叠 | 2026-12-20 |
+| [世界价值观调查第六波的十个价值观肖像](wiki/sources/world-values-survey-value-portraits-20261220.md) | 官方题文及原档 | 六档肖像、同人排序与翻译 | 2026-12-20 |
+| [Schwartz 基本人类价值理论与肖像问卷](wiki/sources/schwartz-basic-values-2012.md) | 论文摘要 | 价值竞争结构与原肖像方法 | 2026-12-20 |
 | [Wellcome 科学家信任题](wiki/sources/wellcome-global-monitor-science-trust-20261219.md) | 原始调查 | 科学家能力与造福公众的信任对照 | 2026-12-19 |
 | [TISP 科学家信任题源](wiki/sources/tisp-science-trust-20261219.md) | 原始调查 | 四维五档、施测语言、英德西语同卷与整批复现 | 2026-12-20 |
 | [ISSP 2012 家庭与性别角色题源](wiki/sources/issp-family-2012-20261219.md) | 原始调查 | 分国施测、第三国参照、同人排序和双语措辞 | 2026-12-20 |
