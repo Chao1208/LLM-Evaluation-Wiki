@@ -25,6 +25,8 @@ sources: ["2507.14805-subliminal-learning.pdf", "2508.13426-align-word-associati
 
 ## 相关页面
 
+- [[modelborders-olmo-tisp-population-20261220|Olmo 3 固定读出的 52 地对照]]。偏好优化与最终指令间的固定读出在美中参照下同向，删能力题族后转负。固定预测与各对重拟合的排序口径分开保留。
+
 - [用数字串传递偏好](../sources/2507.14805-subliminal-learning.md)
 - [词联想训练与文化价值观](../sources/2508.13426-align-word-association.md)
 - [隐性强化学习](../sources/2610.41301-subliminal-reinforcement-learning.md)

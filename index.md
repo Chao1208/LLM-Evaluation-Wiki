@@ -263,6 +263,8 @@
 
 ## ModelBorders 项目资料
 
+- 2026-12-20 [[modelborders-olmo-tisp-population-20261220|Olmo 3 固定隐层读出的多调查地对照]]。六个本地与十二个迁移读出，52 个调查地和固定美中外部参照。
+
 - 2026-12-18 [文化偏好与后训练](wiki/concepts/cultural-preferences-post-training.md) 汇总直接微调、隐性迁移与隐层干预的证据。
 
 - 2026-12-15 新增厂商与跨代候选的固定修订、许可和底座线索。[来源归档](wiki/sources/modelborders-open-roster-20261215.md)

@@ -50,6 +50,7 @@ ModelBorders 核对了英语母本、中国问卷与三份美国问卷。中国�
 - [[wellcome-global-monitor-science-trust-20261219|Wellcome 科学家信任题]]
 - [[world-values-survey-crosswave-20261219|WVS 中美原表与权重]]
 - [[cultural-preferences-post-training|文化偏好与后训练]]
+- [[modelborders-olmo-tisp-population-20261220|Olmo 3 固定与重拟合的调查地对照]]
 
 2026-12-19 05:19
 
