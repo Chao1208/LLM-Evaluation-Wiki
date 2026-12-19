@@ -23,6 +23,14 @@ sources: [ModelBorders 229fd67, "10.1038/s41597-024-04100-7"]
 
 ModelBorders 的报告为 `project/experiment_reports/2026-12-20_Olmo3固定隐层读出的多调查地对照_v1.0.html`，复算入口为 `openspec/changes/cultural-olmo-fixed-layer-population/reproduction.md`。
 
+## 独立题源的准入核查
+
+2026-12-20 05:36
+
+Wellcome 2020 的两地采用固定及移动电话。W7A/B 衡量查明准确信息与造福公众，共同原权覆盖巴西 84.80%、台湾地区 86.08%，低于 90% 的预定准入。访谈日期不重合。2018 年两地的施测方式不同，现有材料是题目边际。WVS 两波的相邻题衡量科学技术态度，ISSP 2012 家庭题公开子集缺巴西。Pew 原件未取得，不能判定其适用性。此次未找出合格独立能力题，也未追加模型前向。
+
+来源核查、覆盖复算及摘要见 ModelBorders 的 `project/survey_reports/2026-12-20_巴西与台湾地区科学家信任的独立题源_v1.0.html`（`4decd88`）。
+
 ## 相关页面
 
 - [[2512.13961-olmo-3|Olmo 3 开放训练阶段]]

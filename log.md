@@ -226,3 +226,9 @@
 登记 [[modelborders-olmo-tisp-population-20261220|固定读出和各对重拟合]]、原权有效量、删能力和样本重复使用的边界。原访问记录与隐层数组留在 ModelBorders。
 
 2026-12-20 05:26
+
+## [2026-12-20] ingest | 巴西与台湾地区的独立科学家信任题源
+
+在 [[modelborders-olmo-tisp-population-20261220|Olmo 人群对照]] 补记两期 Wellcome、两波 WVS、ISSP 家庭题的适用性，以及 Pew 原件未取得的限制。
+
+2026-12-20 05:36
