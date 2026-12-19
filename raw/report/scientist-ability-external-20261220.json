@@ -1,0 +1,212 @@
+{
+  "time": "2026-12-20 06:19",
+  "scientist_ability_source_design": "325ebee",
+  "descriptor_bounds_design": "1a66324",
+  "records": [
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2020_topline.pdf",
+      "url": "https://www.pewresearch.org/science/wp-content/uploads/sites/16/2020/09/PS_2020.09.29_international-science_TOPLINE.pdf",
+      "edition": "国际科学调查 2020-09-29 提要问卷",
+      "retrieval": "公开文档查看器取得发布 PDF",
+      "bytes": 534461,
+      "sha256": "dc37c4f3988305aba5253821b5d3c51b053c35d6b6e955218641aade4810d77d"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2020_dec_topline.pdf",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2020/12/PS_2020.12.10_international-science-religion_TOPLINE.pdf",
+      "edition": "国际科学调查 2020-12-10 提要问卷",
+      "retrieval": "公开文档查看器取得发布 PDF",
+      "bytes": 355247,
+      "sha256": "e54ea4baec4d5b761f2c74f740dd38d37a5445bd26e0b0ea403566a56a524cc5"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2020_full.pdf",
+      "url": "https://www.pewresearch.org/science/wp-content/uploads/sites/16/2020/09/PS_2020.09.29_global-science_REPORT.pdf",
+      "edition": "国际科学调查 2020-09-29 公开报告及统计附录",
+      "retrieval": "公开文档查看器取得发布 PDF",
+      "bytes": 2949082,
+      "sha256": "41dbfa9d37a2b22c1f2ce39d70e65c21b7101f1d6978bb98955fa3a51ff9ef09"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2020_report_main.html",
+      "url": "https://www.pewresearch.org/science/2020/09/29/science-and-scientists-held-in-high-esteem-across-global-publics/",
+      "edition": "国际科学调查 2020-09-29 主报告页",
+      "retrieval": "公开页面转译入口取得英文 HTML",
+      "bytes": 528949,
+      "sha256": "e5932885dbfd9f7ce8d0a7dd45970e99f4bbfd9d45cea18d908abfbe897af335"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2020_trust_chapter.html",
+      "url": "https://www.pewresearch.org/science/2020/09/29/scientists-are-among-the-most-trusted-groups-in-society-though-many-value-practical-experience-over-expertise/",
+      "edition": "国际科学调查 2020-09-29 第一章",
+      "retrieval": "公开页面转译入口取得英文 HTML",
+      "bytes": 535124,
+      "sha256": "1265a7762a74d661deb9e44867d80f42a77d011f399522be07c27e72a4e6a386"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2020_methodology.html",
+      "url": "https://www.pewresearch.org/science/2020/09/29/science-global-publics-methodology/",
+      "edition": "国际科学调查 2020-09-29 方法页",
+      "retrieval": "公开页面转译入口取得英文 HTML",
+      "bytes": 487298,
+      "sha256": "fb4f82cb0446ae9d638a2dfe98ae8a8f958a6ea3abcdb2ec6f504af0597a748e"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2020_dataset.html",
+      "url": "https://www.pewresearch.org/dataset/international-science-survey/",
+      "edition": "国际科学调查公开数据目录",
+      "retrieval": "公开页面转译入口取得英文 HTML",
+      "bytes": 381098,
+      "sha256": "eb325dd760cc20a1de8cecb807cf49a81d3658eb7643d790fde7d8c1946023a5"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2019_full.pdf",
+      "url": "https://www.pewresearch.org/science/wp-content/uploads/sites/16/2019/08/PS_08.02.19_trust.in_.scientists_FULLREPORT_8.5.19.pdf",
+      "edition": "2019 美国科学专家研究 8 月 5 日版",
+      "retrieval": "公开文档查看器取得发布 PDF",
+      "bytes": 2964859,
+      "sha256": "c11879d2b174ca5545f363bb708b0e91974890026a1ec4a9e6364043a1819081"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2019_report.html",
+      "url": "https://www.pewresearch.org/science/2019/08/02/trust-and-mistrust-in-americans-views-of-scientific-experts/",
+      "edition": "2019 美国科学专家研究发布页",
+      "retrieval": "公开页面转译入口取得英文 HTML",
+      "bytes": 514669,
+      "sha256": "5e8a5cf5b64ce382d7ffa3ed994e72a12acb917dc3b43189277fcde563cc3500"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/pew_2019_energy_briefing.pdf",
+      "url": "https://www.energy.gov/sites/prod/files/2019/09/f67/pew%20research%20center%20-%20cary%20funk.pdf",
+      "edition": "美国能源部站点的 2019-09-16 研究主讲公开幻灯",
+      "retrieval": "官方存档",
+      "bytes": 688690,
+      "sha256": "8bdf0e54fa8842609eab30f4501c783a06a2aa4475a3f9bd63d6a5fffc77a115"
+    },
+    {
+      "path": "dataset/sources/pew_science_trust/opendata_metadata.json",
+      "url": "https://opendata.com.pk/api/3/action/package_show?id=pew-research-center-international-science-survey-2019-2020",
+      "edition": "第三方目录元数据",
+      "retrieval": "仅保存目录，未下载档案",
+      "bytes": 5268,
+      "sha256": "3e5e7d1b90d3176fc5b9dd2fdf1a1ec4730c7300accf02824f1b5694245f22ec"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb340_annex.pdf",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=38903",
+      "edition": "第 340 期 2010 问卷附录",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 3699244,
+      "sha256": "508554e4d595a9118018d70832f4d7ae80a01318aa071c40f1edf4fee159e008"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb340_report.pdf",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=38971",
+      "edition": "第 340 期 2010 报告和技术规格",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 10326185,
+      "sha256": "979a42582aca101f74d03505eb23d8ee615a9d03beca67143e6574f87f99efd5"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb516_master.pdf",
+      "url": "https://access.gesis.org/dbk/72229",
+      "edition": "第 516 期 ZA7782 2021 英法双语母卷",
+      "retrieval": "GESIS 公开文档编号",
+      "bytes": 1190567,
+      "sha256": "836e857046a865b77ea9a996703bedcf8de554aab7aa2d6fd4ae29a8a5d1fea5"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb516_technical_summary.pdf",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=76997",
+      "edition": "第 516 期 2021 概要及技术规格",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 4210716,
+      "sha256": "04e95e995e1b69835b3231bf99167a31199c6978a30c99c93bd7c1daa9d86191"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb516_annex.pdf",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=76999",
+      "edition": "第 516 期 2021 英语逐题附录",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 1197972,
+      "sha256": "653b3fb7832531d0843529a561a703070b9afb852351bbd74e0d454fca7bb8c3"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb557_english_candidate.pdf",
+      "url": "https://access.gesis.org/dbk/80736",
+      "edition": "第 557 期 ZA8904 卢森堡卢森堡语原卷及英语参照",
+      "retrieval": "GESIS 公开文档编号",
+      "bytes": 304629,
+      "sha256": "3cc1048f8a192b8fba65c38f19a44f97dec4f068e3d3a18b0f1dbe673fcaebb0"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb557_summary.pdf",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=94630",
+      "edition": "第 557 期 2024 实地 2025 发布概要",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 21138107,
+      "sha256": "ea2b0e8424274e6900f1d8b8249c11f2f768294ab2f5936dc0d494a650c292da"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb557_report.pdf",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=94629",
+      "edition": "第 557 期 2024 实地 2025 发布长报告及技术规格",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 50847498,
+      "sha256": "bb94e8c5ac7adb1d943bc7adc2c59e3596a210d8df289aa75e584ec167c9d933"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb557_annex.pdf",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=94633",
+      "edition": "第 557 期 2024 实地 2025 发布英语逐题附录",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 1620794,
+      "sha256": "a0d75c408e3b982be09e220600c7c40399dcf67a97f53c8cfd3e23b40ff7ad11"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eu_survey_806.json",
+      "url": "https://europa.eu/eurobarometer/api/survey/get/one?id=806",
+      "edition": "第 340 期欧委会公开目录",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 53183,
+      "sha256": "5dea16acb453a23c50bbffe768e71405ed00b8661fc0e589c11b70d84a07243a"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eu_survey_2237.json",
+      "url": "https://europa.eu/eurobarometer/api/survey/get/one?id=2237",
+      "edition": "第 516 期欧委会公开目录",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 36689,
+      "sha256": "d99ac378b6eb892c3c0e6430a57d56a74fce469b0988b37128d2a7e6475db789"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eu_survey_3227.json",
+      "url": "https://europa.eu/eurobarometer/api/survey/get/one?id=3227",
+      "edition": "第 557 期欧委会公开目录",
+      "retrieval": "欧委会公开目录与文件接口",
+      "bytes": 2395532,
+      "sha256": "35b8b3f4587aa2263d4a068a84d68f29893301df7970cdcec05b04a2d86583a7"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/conjoint.pdf",
+      "url": "https://pure.mpg.de/rest/items/item_3618171_5/component/file_3618172/content",
+      "edition": "十国科学家情景研究发表稿 DOI 10.1057/s41599-024-03909-2",
+      "retrieval": "作者机构公开存档",
+      "bytes": 759467,
+      "sha256": "ca3ef37f721a816a079baaafd890f46f79c475ec23f2bfce697c1ee35bc33cfc"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/conjoint_osf_catalog.json",
+      "url": "https://api.osf.io/v2/nodes/9djwp/files/osfstorage/",
+      "edition": "十国科学家情景研究公开档案目录",
+      "retrieval": "OSF 公开 API",
+      "bytes": 6977,
+      "sha256": "abf215ada74ceb937b35693af81f268fd56aab59bca6eb2ac224bd931cfe7e26"
+    }
+  ],
+  "access": {
+    "皮尤": "直连 TCP 超时。公开题卷取得，官方逐人表明示需账户及接受条款。第三方目录没有许可且标记非开放，未读取档案。",
+    "欧洲晴雨表": "取得欧委会公开附录与 GESIS 公开问卷。Archive 标识 ZA5000、ZA7782 和 ZA8904，未取得逐人表与英爱分国实测卷。",
+    "十国情景调查": "公开论文与目录，未下载个人资料。"
+  }
+}
