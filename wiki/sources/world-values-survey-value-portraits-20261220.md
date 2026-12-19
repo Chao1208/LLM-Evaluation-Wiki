@@ -15,6 +15,8 @@ sources: [wvs-schwartz-official-online-20261220.zip]
 
 ## 相关页面
 
+- [特立尼达和多巴哥的英语价值观肖像](world-values-survey-tto-english-20261220.md)
+
 - [Schwartz 基本价值理论](schwartz-basic-values-2012.md)
 - [世界价值观调查两波的中美原表](world-values-survey-crosswave-20261219.md)
 - [世界价值观调查的分国题源](world-values-survey-national-catalog-20261219.md)
