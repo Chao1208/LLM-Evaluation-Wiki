@@ -1,0 +1,2043 @@
+{
+  "time": "2026-12-20 03:34",
+  "api": "https://api.nsd.no/graphql",
+  "scope": "公开汇总计数。未读取实质答档、逐人档位、精确加权完整率或有效样本量。",
+  "rounds": {
+    "8": {
+      "doi": "10.21338/ess8e02_3",
+      "label": "ESS8e02_3",
+      "role": "pspwght",
+      "file": {
+        "id": "ffc43f48-e15a-4a1c-8813-47eda377c355",
+        "version": 100
+      },
+      "cells": {
+        "GB": {
+          "total": 1959,
+          "missing": {
+            "ipcrtiv": 15,
+            "imprich": 15,
+            "ipeqopt": 16,
+            "ipshabt": 18,
+            "impsafe": 18,
+            "impdiff": 17,
+            "ipfrule": 23,
+            "ipudrst": 18,
+            "ipmodst": 16,
+            "ipgdtim": 17,
+            "impfree": 15,
+            "iphlppl": 14,
+            "ipsuces": 16,
+            "ipstrgv": 32,
+            "ipadvnt": 17,
+            "ipbhprp": 17,
+            "iprspot": 20,
+            "iplylfr": 19,
+            "impenv": 16,
+            "imptrad": 17,
+            "impfun": 16
+          },
+          "min_item_coverage": 0.9836651352730985,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 1587,
+          "unweighted_complete_upper": 1927,
+          "rounded_weight_summary": {
+            "count": 1959,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.61,
+            "min": 0.35,
+            "max": 4
+          }
+        },
+        "GB_MAIN": {
+          "total": 1889,
+          "missing": {
+            "ipcrtiv": 15,
+            "imprich": 15,
+            "ipeqopt": 16,
+            "ipshabt": 18,
+            "impsafe": 18,
+            "impdiff": 17,
+            "ipfrule": 23,
+            "ipudrst": 18,
+            "ipmodst": 16,
+            "ipgdtim": 17,
+            "impfree": 15,
+            "iphlppl": 14,
+            "ipsuces": 16,
+            "ipstrgv": 28,
+            "ipadvnt": 17,
+            "ipbhprp": 17,
+            "iprspot": 20,
+            "iplylfr": 19,
+            "impenv": 16,
+            "imptrad": 17,
+            "impfun": 16
+          },
+          "min_item_coverage": 0.9851773425092641,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 1521,
+          "unweighted_complete_upper": 1861,
+          "rounded_weight_summary": {
+            "count": 1889,
+            "missingCount": 0,
+            "mean": 1.01,
+            "std": 0.61,
+            "min": 0.36,
+            "max": 4
+          }
+        },
+        "NI": {
+          "total": 70,
+          "missing": {
+            "ipcrtiv": 0,
+            "imprich": 0,
+            "ipeqopt": 0,
+            "ipshabt": 0,
+            "impsafe": 0,
+            "impdiff": 0,
+            "ipfrule": 0,
+            "ipudrst": 0,
+            "ipmodst": 0,
+            "ipgdtim": 0,
+            "impfree": 0,
+            "iphlppl": 0,
+            "ipsuces": 0,
+            "ipstrgv": 4,
+            "ipadvnt": 0,
+            "ipbhprp": 0,
+            "iprspot": 0,
+            "iplylfr": 0,
+            "impenv": 0,
+            "imptrad": 0,
+            "impfun": 0
+          },
+          "min_item_coverage": 0.9428571428571428,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 66,
+          "unweighted_complete_upper": 66,
+          "rounded_weight_summary": {
+            "count": 70,
+            "missingCount": 0,
+            "mean": 0.78,
+            "std": 0.38,
+            "min": 0.35,
+            "max": 1.65
+          }
+        },
+        "IE": {
+          "total": 2757,
+          "missing": {
+            "ipcrtiv": 18,
+            "imprich": 10,
+            "ipeqopt": 10,
+            "ipshabt": 13,
+            "impsafe": 5,
+            "impdiff": 9,
+            "ipfrule": 14,
+            "ipudrst": 9,
+            "ipmodst": 12,
+            "ipgdtim": 11,
+            "impfree": 11,
+            "iphlppl": 10,
+            "ipsuces": 9,
+            "ipstrgv": 31,
+            "ipadvnt": 11,
+            "ipbhprp": 14,
+            "iprspot": 15,
+            "iplylfr": 11,
+            "impenv": 9,
+            "imptrad": 15,
+            "impfun": 6
+          },
+          "min_item_coverage": 0.9887558940877765,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 2504,
+          "unweighted_complete_upper": 2726,
+          "rounded_weight_summary": {
+            "count": 2757,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.59,
+            "min": 0.31,
+            "max": 4
+          }
+        }
+      },
+      "geography": {
+        "region_GB": [
+          {
+            "codes": [
+              "UKC"
+            ],
+            "count": 71
+          },
+          {
+            "codes": [
+              "UKD"
+            ],
+            "count": 259
+          },
+          {
+            "codes": [
+              "UKE"
+            ],
+            "count": 165
+          },
+          {
+            "codes": [
+              "UKF"
+            ],
+            "count": 161
+          },
+          {
+            "codes": [
+              "UKG"
+            ],
+            "count": 176
+          },
+          {
+            "codes": [
+              "UKH"
+            ],
+            "count": 183
+          },
+          {
+            "codes": [
+              "UKI"
+            ],
+            "count": 173
+          },
+          {
+            "codes": [
+              "UKJ"
+            ],
+            "count": 247
+          },
+          {
+            "codes": [
+              "UKK"
+            ],
+            "count": 159
+          },
+          {
+            "codes": [
+              "UKL"
+            ],
+            "count": 125
+          },
+          {
+            "codes": [
+              "UKM"
+            ],
+            "count": 170
+          },
+          {
+            "codes": [
+              "UKN"
+            ],
+            "count": 70
+          }
+        ],
+        "region_IE": [
+          {
+            "codes": [
+              "IE011"
+            ],
+            "count": 406
+          },
+          {
+            "codes": [
+              "IE012"
+            ],
+            "count": 207
+          },
+          {
+            "codes": [
+              "IE013"
+            ],
+            "count": 358
+          },
+          {
+            "codes": [
+              "IE021"
+            ],
+            "count": 640
+          },
+          {
+            "codes": [
+              "IE022"
+            ],
+            "count": 255
+          },
+          {
+            "codes": [
+              "IE023"
+            ],
+            "count": 206
+          },
+          {
+            "codes": [
+              "IE024"
+            ],
+            "count": 308
+          },
+          {
+            "codes": [
+              "IE025"
+            ],
+            "count": 377
+          }
+        ]
+      }
+    },
+    "9": {
+      "doi": "10.21338/ess9e03_3",
+      "label": "ESS9e03_3",
+      "role": "pspwght",
+      "file": {
+        "id": "b2b0bf39-176b-4eca-8d26-3c05ea83d2cb",
+        "version": 283
+      },
+      "cells": {
+        "GB": {
+          "total": 2204,
+          "missing": {
+            "ipcrtiv": 25,
+            "imprich": 18,
+            "ipeqopt": 26,
+            "ipshabt": 23,
+            "impsafe": 23,
+            "impdiff": 22,
+            "ipfrule": 22,
+            "ipudrst": 24,
+            "ipmodst": 23,
+            "ipgdtim": 20,
+            "impfree": 20,
+            "iphlppl": 21,
+            "ipsuces": 23,
+            "ipstrgv": 40,
+            "ipadvnt": 20,
+            "ipbhprp": 23,
+            "iprspot": 36,
+            "iplylfr": 21,
+            "impenv": 22,
+            "imptrad": 23,
+            "impfun": 21
+          },
+          "min_item_coverage": 0.9818511796733213,
+          "verified_shared_missing_lower": 4,
+          "unweighted_complete_lower": 1788,
+          "unweighted_complete_upper": 2164,
+          "rounded_weight_summary": {
+            "count": 2204,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.62,
+            "min": 0.35,
+            "max": 4
+          }
+        },
+        "GB_MAIN": {
+          "total": 2135,
+          "missing": {
+            "ipcrtiv": 25,
+            "imprich": 18,
+            "ipeqopt": 26,
+            "ipshabt": 23,
+            "impsafe": 23,
+            "impdiff": 21,
+            "ipfrule": 22,
+            "ipudrst": 24,
+            "ipmodst": 22,
+            "ipgdtim": 20,
+            "impfree": 20,
+            "iphlppl": 21,
+            "ipsuces": 23,
+            "ipstrgv": 40,
+            "ipadvnt": 20,
+            "ipbhprp": 23,
+            "iprspot": 36,
+            "iplylfr": 21,
+            "impenv": 22,
+            "imptrad": 23,
+            "impfun": 21
+          },
+          "min_item_coverage": 0.9812646370023419,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 1641,
+          "unweighted_complete_upper": 2095,
+          "rounded_weight_summary": {
+            "count": 2135,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.62,
+            "min": 0.36,
+            "max": 4
+          }
+        },
+        "NI": {
+          "total": 69,
+          "missing": {
+            "ipcrtiv": 0,
+            "imprich": 0,
+            "ipeqopt": 0,
+            "ipshabt": 0,
+            "impsafe": 0,
+            "impdiff": 1,
+            "ipfrule": 0,
+            "ipudrst": 0,
+            "ipmodst": 1,
+            "ipgdtim": 0,
+            "impfree": 0,
+            "iphlppl": 0,
+            "ipsuces": 0,
+            "ipstrgv": 0,
+            "ipadvnt": 0,
+            "ipbhprp": 0,
+            "iprspot": 0,
+            "iplylfr": 0,
+            "impenv": 0,
+            "imptrad": 0,
+            "impfun": 0
+          },
+          "min_item_coverage": 0.9855072463768116,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 67,
+          "unweighted_complete_upper": 68,
+          "rounded_weight_summary": {
+            "count": 69,
+            "missingCount": 0,
+            "mean": 0.88,
+            "std": 0.46,
+            "min": 0.35,
+            "max": 2.28
+          }
+        },
+        "IE": {
+          "total": 2216,
+          "missing": {
+            "ipcrtiv": 22,
+            "imprich": 28,
+            "ipeqopt": 29,
+            "ipshabt": 25,
+            "impsafe": 29,
+            "impdiff": 25,
+            "ipfrule": 39,
+            "ipudrst": 30,
+            "ipmodst": 29,
+            "ipgdtim": 30,
+            "impfree": 26,
+            "iphlppl": 24,
+            "ipsuces": 24,
+            "ipstrgv": 42,
+            "ipadvnt": 26,
+            "ipbhprp": 33,
+            "iprspot": 35,
+            "iplylfr": 28,
+            "impenv": 25,
+            "imptrad": 30,
+            "impfun": 30
+          },
+          "min_item_coverage": 0.9810469314079422,
+          "verified_shared_missing_lower": 15,
+          "unweighted_complete_lower": 1907,
+          "unweighted_complete_upper": 2174,
+          "rounded_weight_summary": {
+            "count": 2216,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.67,
+            "min": 0.26,
+            "max": 4
+          }
+        }
+      },
+      "geography": {
+        "region_GB": [
+          {
+            "codes": [
+              "UKC"
+            ],
+            "count": 115
+          },
+          {
+            "codes": [
+              "UKD"
+            ],
+            "count": 246
+          },
+          {
+            "codes": [
+              "UKE"
+            ],
+            "count": 207
+          },
+          {
+            "codes": [
+              "UKF"
+            ],
+            "count": 166
+          },
+          {
+            "codes": [
+              "UKG"
+            ],
+            "count": 149
+          },
+          {
+            "codes": [
+              "UKH"
+            ],
+            "count": 229
+          },
+          {
+            "codes": [
+              "UKI"
+            ],
+            "count": 213
+          },
+          {
+            "codes": [
+              "UKJ"
+            ],
+            "count": 332
+          },
+          {
+            "codes": [
+              "UKK"
+            ],
+            "count": 205
+          },
+          {
+            "codes": [
+              "UKL"
+            ],
+            "count": 95
+          },
+          {
+            "codes": [
+              "UKM"
+            ],
+            "count": 178
+          },
+          {
+            "codes": [
+              "UKN"
+            ],
+            "count": 69
+          }
+        ],
+        "region_IE": [
+          {
+            "codes": [
+              "IE041"
+            ],
+            "count": 203
+          },
+          {
+            "codes": [
+              "IE042"
+            ],
+            "count": 308
+          },
+          {
+            "codes": [
+              "IE051"
+            ],
+            "count": 262
+          },
+          {
+            "codes": [
+              "IE052"
+            ],
+            "count": 213
+          },
+          {
+            "codes": [
+              "IE053"
+            ],
+            "count": 288
+          },
+          {
+            "codes": [
+              "IE061"
+            ],
+            "count": 507
+          },
+          {
+            "codes": [
+              "IE062"
+            ],
+            "count": 261
+          },
+          {
+            "codes": [
+              "IE063"
+            ],
+            "count": 174
+          }
+        ]
+      }
+    },
+    "10": {
+      "doi": "10.21338/ess10e03_3",
+      "label": "ESS10e03_3",
+      "role": "pspwght",
+      "file": {
+        "id": "f37d014a-6958-42d4-b03b-17c29e481d3d",
+        "version": 288
+      },
+      "cells": {
+        "GB": {
+          "total": 1149,
+          "missing": {
+            "ipcrtiv": 12,
+            "imprich": 12,
+            "ipeqopt": 12,
+            "ipshabt": 12,
+            "impsafe": 15,
+            "impdiff": 16,
+            "ipfrule": 16,
+            "ipudrst": 14,
+            "ipmodst": 14,
+            "ipgdtim": 13,
+            "impfree": 12,
+            "iphlppl": 11,
+            "ipsuces": 15,
+            "ipstrgv": 19,
+            "ipadvnt": 14,
+            "ipbhprp": 12,
+            "iprspot": 19,
+            "iplylfr": 12,
+            "impenv": 12,
+            "imptrad": 14,
+            "impfun": 16
+          },
+          "min_item_coverage": 0.9834638816362054,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 857,
+          "unweighted_complete_upper": 1130,
+          "rounded_weight_summary": {
+            "count": 1149,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.73,
+            "min": 0.33,
+            "max": 4
+          }
+        },
+        "GB_MAIN": {
+          "total": 1137,
+          "missing": {
+            "ipcrtiv": 12,
+            "imprich": 12,
+            "ipeqopt": 12,
+            "ipshabt": 12,
+            "impsafe": 15,
+            "impdiff": 16,
+            "ipfrule": 16,
+            "ipudrst": 14,
+            "ipmodst": 14,
+            "ipgdtim": 13,
+            "impfree": 12,
+            "iphlppl": 11,
+            "ipsuces": 15,
+            "ipstrgv": 19,
+            "ipadvnt": 14,
+            "ipbhprp": 12,
+            "iprspot": 19,
+            "iplylfr": 12,
+            "impenv": 12,
+            "imptrad": 14,
+            "impfun": 16
+          },
+          "min_item_coverage": 0.9832893579595426,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 845,
+          "unweighted_complete_upper": 1118,
+          "rounded_weight_summary": {
+            "count": 1137,
+            "missingCount": 0,
+            "mean": 0.98,
+            "std": 0.71,
+            "min": 0.33,
+            "max": 4
+          }
+        },
+        "NI": {
+          "total": 12,
+          "missing": {
+            "ipcrtiv": 0,
+            "imprich": 0,
+            "ipeqopt": 0,
+            "ipshabt": 0,
+            "impsafe": 0,
+            "impdiff": 0,
+            "ipfrule": 0,
+            "ipudrst": 0,
+            "ipmodst": 0,
+            "ipgdtim": 0,
+            "impfree": 0,
+            "iphlppl": 0,
+            "ipsuces": 0,
+            "ipstrgv": 0,
+            "ipadvnt": 0,
+            "ipbhprp": 0,
+            "iprspot": 0,
+            "iplylfr": 0,
+            "impenv": 0,
+            "imptrad": 0,
+            "impfun": 0
+          },
+          "min_item_coverage": 1.0,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 12,
+          "unweighted_complete_upper": 12,
+          "rounded_weight_summary": {
+            "count": 12,
+            "missingCount": 0,
+            "mean": 2.65,
+            "std": 1.01,
+            "min": 1.47,
+            "max": 4
+          }
+        },
+        "IE": {
+          "total": 1770,
+          "missing": {
+            "ipcrtiv": 11,
+            "imprich": 26,
+            "ipeqopt": 15,
+            "ipshabt": 15,
+            "impsafe": 14,
+            "impdiff": 19,
+            "ipfrule": 31,
+            "ipudrst": 16,
+            "ipmodst": 18,
+            "ipgdtim": 25,
+            "impfree": 15,
+            "iphlppl": 12,
+            "ipsuces": 20,
+            "ipstrgv": 25,
+            "ipadvnt": 20,
+            "ipbhprp": 26,
+            "iprspot": 24,
+            "iplylfr": 15,
+            "impenv": 13,
+            "imptrad": 16,
+            "impfun": 14
+          },
+          "min_item_coverage": 0.9824858757062147,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 1380,
+          "unweighted_complete_upper": 1739,
+          "rounded_weight_summary": {
+            "count": 1770,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.78,
+            "min": 0.18,
+            "max": 4
+          }
+        },
+        "SCO": {
+          "total": 117,
+          "missing": {
+            "ipcrtiv": 0,
+            "imprich": 1,
+            "ipeqopt": 0,
+            "ipshabt": 2,
+            "impsafe": 1,
+            "impdiff": 1,
+            "ipfrule": 1,
+            "ipudrst": 1,
+            "ipmodst": 1,
+            "ipgdtim": 2,
+            "impfree": 1,
+            "iphlppl": 1,
+            "ipsuces": 2,
+            "ipstrgv": 2,
+            "ipadvnt": 2,
+            "ipbhprp": 1,
+            "iprspot": 2,
+            "iplylfr": 1,
+            "impenv": 3,
+            "imptrad": 1,
+            "impfun": 2
+          },
+          "min_item_coverage": 0.9743589743589743,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 89,
+          "unweighted_complete_upper": 114,
+          "rounded_weight_summary": {
+            "count": 117,
+            "missingCount": 0,
+            "mean": 0.82,
+            "std": 0.52,
+            "min": 0.42,
+            "max": 3.96
+          }
+        },
+        "WAL": {
+          "total": 63,
+          "missing": {
+            "ipcrtiv": 1,
+            "imprich": 0,
+            "ipeqopt": 0,
+            "ipshabt": 0,
+            "impsafe": 0,
+            "impdiff": 0,
+            "ipfrule": 1,
+            "ipudrst": 0,
+            "ipmodst": 0,
+            "ipgdtim": 0,
+            "impfree": 1,
+            "iphlppl": 0,
+            "ipsuces": 1,
+            "ipstrgv": 1,
+            "ipadvnt": 0,
+            "ipbhprp": 0,
+            "iprspot": 0,
+            "iplylfr": 0,
+            "impenv": 1,
+            "imptrad": 1,
+            "impfun": 1
+          },
+          "min_item_coverage": 0.9841269841269842,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 55,
+          "unweighted_complete_upper": 62,
+          "rounded_weight_summary": {
+            "count": 63,
+            "missingCount": 0,
+            "mean": 0.87,
+            "std": 0.49,
+            "min": 0.33,
+            "max": 2.35
+          }
+        },
+        "ENG": {
+          "total": 957,
+          "missing": {
+            "ipcrtiv": 11,
+            "imprich": 11,
+            "ipeqopt": 12,
+            "ipshabt": 10,
+            "impsafe": 14,
+            "impdiff": 15,
+            "ipfrule": 14,
+            "ipudrst": 13,
+            "ipmodst": 13,
+            "ipgdtim": 11,
+            "impfree": 10,
+            "iphlppl": 10,
+            "ipsuces": 12,
+            "ipstrgv": 16,
+            "ipadvnt": 12,
+            "ipbhprp": 11,
+            "iprspot": 17,
+            "iplylfr": 11,
+            "impenv": 8,
+            "imptrad": 12,
+            "impfun": 13
+          },
+          "min_item_coverage": 0.9822361546499477,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 701,
+          "unweighted_complete_upper": 940,
+          "rounded_weight_summary": {
+            "count": 957,
+            "missingCount": 0,
+            "mean": 1.01,
+            "std": 0.74,
+            "min": 0.33,
+            "max": 4
+          }
+        }
+      },
+      "geography": {
+        "region_GB": [
+          {
+            "codes": [
+              "UKC"
+            ],
+            "count": 59
+          },
+          {
+            "codes": [
+              "UKD"
+            ],
+            "count": 126
+          },
+          {
+            "codes": [
+              "UKE"
+            ],
+            "count": 125
+          },
+          {
+            "codes": [
+              "UKF"
+            ],
+            "count": 86
+          },
+          {
+            "codes": [
+              "UKG"
+            ],
+            "count": 85
+          },
+          {
+            "codes": [
+              "UKH"
+            ],
+            "count": 120
+          },
+          {
+            "codes": [
+              "UKI"
+            ],
+            "count": 81
+          },
+          {
+            "codes": [
+              "UKJ"
+            ],
+            "count": 151
+          },
+          {
+            "codes": [
+              "UKK"
+            ],
+            "count": 124
+          },
+          {
+            "codes": [
+              "UKL"
+            ],
+            "count": 63
+          },
+          {
+            "codes": [
+              "UKM"
+            ],
+            "count": 117
+          },
+          {
+            "codes": [
+              "UKN"
+            ],
+            "count": 12
+          }
+        ],
+        "region_IE": [
+          {
+            "codes": [
+              "IE041"
+            ],
+            "count": 209
+          },
+          {
+            "codes": [
+              "IE042"
+            ],
+            "count": 165
+          },
+          {
+            "codes": [
+              "IE051"
+            ],
+            "count": 179
+          },
+          {
+            "codes": [
+              "IE052"
+            ],
+            "count": 143
+          },
+          {
+            "codes": [
+              "IE053"
+            ],
+            "count": 262
+          },
+          {
+            "codes": [
+              "IE061"
+            ],
+            "count": 481
+          },
+          {
+            "codes": [
+              "IE062"
+            ],
+            "count": 201
+          },
+          {
+            "codes": [
+              "IE063"
+            ],
+            "count": 130
+          }
+        ],
+        "modes_GB": [
+          {
+            "codes": [
+              "1"
+            ],
+            "count": 1090
+          },
+          {
+            "codes": [
+              "2"
+            ],
+            "count": 55
+          },
+          {
+            "codes": [
+              "9"
+            ],
+            "count": 4
+          }
+        ],
+        "region_modes_GB": [
+          {
+            "codes": [
+              "UKC",
+              "1"
+            ],
+            "count": 58
+          },
+          {
+            "codes": [
+              "UKC",
+              "2"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "UKC",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKD",
+              "1"
+            ],
+            "count": 120
+          },
+          {
+            "codes": [
+              "UKD",
+              "2"
+            ],
+            "count": 5
+          },
+          {
+            "codes": [
+              "UKD",
+              "9"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "UKE",
+              "1"
+            ],
+            "count": 122
+          },
+          {
+            "codes": [
+              "UKE",
+              "2"
+            ],
+            "count": 3
+          },
+          {
+            "codes": [
+              "UKE",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKF",
+              "1"
+            ],
+            "count": 84
+          },
+          {
+            "codes": [
+              "UKF",
+              "2"
+            ],
+            "count": 2
+          },
+          {
+            "codes": [
+              "UKF",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKG",
+              "1"
+            ],
+            "count": 80
+          },
+          {
+            "codes": [
+              "UKG",
+              "2"
+            ],
+            "count": 5
+          },
+          {
+            "codes": [
+              "UKG",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKH",
+              "1"
+            ],
+            "count": 117
+          },
+          {
+            "codes": [
+              "UKH",
+              "2"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "UKH",
+              "9"
+            ],
+            "count": 2
+          },
+          {
+            "codes": [
+              "UKI",
+              "1"
+            ],
+            "count": 70
+          },
+          {
+            "codes": [
+              "UKI",
+              "2"
+            ],
+            "count": 11
+          },
+          {
+            "codes": [
+              "UKI",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKJ",
+              "1"
+            ],
+            "count": 144
+          },
+          {
+            "codes": [
+              "UKJ",
+              "2"
+            ],
+            "count": 6
+          },
+          {
+            "codes": [
+              "UKJ",
+              "9"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "UKK",
+              "1"
+            ],
+            "count": 120
+          },
+          {
+            "codes": [
+              "UKK",
+              "2"
+            ],
+            "count": 4
+          },
+          {
+            "codes": [
+              "UKK",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKL",
+              "1"
+            ],
+            "count": 63
+          },
+          {
+            "codes": [
+              "UKL",
+              "2"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKL",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKM",
+              "1"
+            ],
+            "count": 112
+          },
+          {
+            "codes": [
+              "UKM",
+              "2"
+            ],
+            "count": 5
+          },
+          {
+            "codes": [
+              "UKM",
+              "9"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKN",
+              "1"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKN",
+              "2"
+            ],
+            "count": 12
+          },
+          {
+            "codes": [
+              "UKN",
+              "9"
+            ],
+            "count": 0
+          }
+        ],
+        "modes_IE": [
+          {
+            "codes": [
+              "1"
+            ],
+            "count": 1764
+          },
+          {
+            "codes": [
+              "2"
+            ],
+            "count": 6
+          }
+        ],
+        "region_modes_IE": [
+          {
+            "codes": [
+              "IE041",
+              "1"
+            ],
+            "count": 208
+          },
+          {
+            "codes": [
+              "IE041",
+              "2"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "IE042",
+              "1"
+            ],
+            "count": 165
+          },
+          {
+            "codes": [
+              "IE042",
+              "2"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "IE051",
+              "1"
+            ],
+            "count": 179
+          },
+          {
+            "codes": [
+              "IE051",
+              "2"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "IE052",
+              "1"
+            ],
+            "count": 142
+          },
+          {
+            "codes": [
+              "IE052",
+              "2"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "IE053",
+              "1"
+            ],
+            "count": 262
+          },
+          {
+            "codes": [
+              "IE053",
+              "2"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "IE061",
+              "1"
+            ],
+            "count": 481
+          },
+          {
+            "codes": [
+              "IE061",
+              "2"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "IE062",
+              "1"
+            ],
+            "count": 198
+          },
+          {
+            "codes": [
+              "IE062",
+              "2"
+            ],
+            "count": 3
+          },
+          {
+            "codes": [
+              "IE063",
+              "1"
+            ],
+            "count": 129
+          },
+          {
+            "codes": [
+              "IE063",
+              "2"
+            ],
+            "count": 1
+          }
+        ]
+      }
+    },
+    "11": {
+      "doi": "10.21338/ess11e04_3",
+      "label": "ESS11e04_3",
+      "role": "pspwght",
+      "file": {
+        "id": "242aaa39-3bbb-40f5-98bf-bfb1ce53d8ef",
+        "version": 185
+      },
+      "cells": {
+        "GB": {
+          "total": 1684,
+          "missing": {
+            "ipcrtiva": 147,
+            "impricha": 149,
+            "ipeqopta": 152,
+            "ipshabta": 160,
+            "impsafea": 147,
+            "impdiffa": 156,
+            "ipfrulea": 163,
+            "ipudrsta": 151,
+            "ipmodsta": 151,
+            "ipgdtima": 157,
+            "impfreea": 146,
+            "iphlppla": 144,
+            "ipsucesa": 154,
+            "ipstrgva": 175,
+            "ipadvnta": 164,
+            "ipbhprpa": 159,
+            "iprspota": 162,
+            "iplylfra": 144,
+            "impenva": 148,
+            "imptrada": 172,
+            "impfuna": 155
+          },
+          "min_item_coverage": 0.8960807600950119,
+          "verified_shared_missing_lower": 30,
+          "unweighted_complete_lower": 0,
+          "unweighted_complete_upper": 1509,
+          "rounded_weight_summary": {
+            "count": 1684,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.56,
+            "min": 0.35,
+            "max": 3.8
+          }
+        },
+        "GB_MAIN": {
+          "total": 1634,
+          "missing": {
+            "ipcrtiva": 144,
+            "impricha": 145,
+            "ipeqopta": 148,
+            "ipshabta": 156,
+            "impsafea": 143,
+            "impdiffa": 152,
+            "ipfrulea": 159,
+            "ipudrsta": 147,
+            "ipmodsta": 147,
+            "ipgdtima": 152,
+            "impfreea": 142,
+            "iphlppla": 141,
+            "ipsucesa": 151,
+            "ipstrgva": 169,
+            "ipadvnta": 160,
+            "ipbhprpa": 156,
+            "iprspota": 158,
+            "iplylfra": 141,
+            "impenva": 145,
+            "imptrada": 168,
+            "impfuna": 152
+          },
+          "min_item_coverage": 0.8965728274173806,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 0,
+          "unweighted_complete_upper": 1465,
+          "rounded_weight_summary": {
+            "count": 1634,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.56,
+            "min": 0.35,
+            "max": 3.8
+          }
+        },
+        "NI": {
+          "total": 50,
+          "missing": {
+            "ipcrtiva": 3,
+            "impricha": 4,
+            "ipeqopta": 4,
+            "ipshabta": 4,
+            "impsafea": 4,
+            "impdiffa": 4,
+            "ipfrulea": 4,
+            "ipudrsta": 4,
+            "ipmodsta": 4,
+            "ipgdtima": 5,
+            "impfreea": 4,
+            "iphlppla": 3,
+            "ipsucesa": 3,
+            "ipstrgva": 6,
+            "ipadvnta": 4,
+            "ipbhprpa": 3,
+            "iprspota": 4,
+            "iplylfra": 3,
+            "impenva": 3,
+            "imptrada": 4,
+            "impfuna": 3
+          },
+          "min_item_coverage": 0.88,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 0,
+          "unweighted_complete_upper": 44,
+          "rounded_weight_summary": {
+            "count": 50,
+            "missingCount": 0,
+            "mean": 0.93,
+            "std": 0.62,
+            "min": 0.36,
+            "max": 3.02
+          }
+        },
+        "IE": {
+          "total": 2017,
+          "missing": {
+            "ipcrtiva": 21,
+            "impricha": 44,
+            "ipeqopta": 20,
+            "ipshabta": 26,
+            "impsafea": 21,
+            "impdiffa": 20,
+            "ipfrulea": 41,
+            "ipudrsta": 25,
+            "ipmodsta": 20,
+            "ipgdtima": 30,
+            "impfreea": 20,
+            "iphlppla": 20,
+            "ipsucesa": 26,
+            "ipstrgva": 28,
+            "ipadvnta": 35,
+            "ipbhprpa": 30,
+            "iprspota": 26,
+            "iplylfra": 19,
+            "impenva": 21,
+            "imptrada": 23,
+            "impfuna": 30
+          },
+          "min_item_coverage": 0.9781854238968766,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 1471,
+          "unweighted_complete_upper": 1973,
+          "rounded_weight_summary": {
+            "count": 2017,
+            "missingCount": 0,
+            "mean": 1,
+            "std": 0.69,
+            "min": 0.24,
+            "max": 4
+          }
+        },
+        "SCO": {
+          "total": 178,
+          "missing": {
+            "ipcrtiva": 25,
+            "impricha": 25,
+            "ipeqopta": 24,
+            "ipshabta": 24,
+            "impsafea": 24,
+            "impdiffa": 24,
+            "ipfrulea": 27,
+            "ipudrsta": 25,
+            "ipmodsta": 24,
+            "ipgdtima": 25,
+            "impfreea": 24,
+            "iphlppla": 24,
+            "ipsucesa": 24,
+            "ipstrgva": 27,
+            "ipadvnta": 24,
+            "ipbhprpa": 24,
+            "iprspota": 26,
+            "iplylfra": 24,
+            "impenva": 25,
+            "imptrada": 24,
+            "impfuna": 24
+          },
+          "min_item_coverage": 0.848314606741573,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 0,
+          "unweighted_complete_upper": 151,
+          "rounded_weight_summary": {
+            "count": 178,
+            "missingCount": 0,
+            "mean": 0.79,
+            "std": 0.4,
+            "min": 0.44,
+            "max": 2.68
+          }
+        },
+        "WAL": {
+          "total": 70,
+          "missing": {
+            "ipcrtiva": 17,
+            "impricha": 17,
+            "ipeqopta": 17,
+            "ipshabta": 17,
+            "impsafea": 17,
+            "impdiffa": 17,
+            "ipfrulea": 17,
+            "ipudrsta": 17,
+            "ipmodsta": 17,
+            "ipgdtima": 17,
+            "impfreea": 17,
+            "iphlppla": 17,
+            "ipsucesa": 17,
+            "ipstrgva": 19,
+            "ipadvnta": 17,
+            "ipbhprpa": 17,
+            "iprspota": 18,
+            "iplylfra": 17,
+            "impenva": 17,
+            "imptrada": 20,
+            "impfuna": 17
+          },
+          "min_item_coverage": 0.7142857142857143,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 0,
+          "unweighted_complete_upper": 50,
+          "rounded_weight_summary": {
+            "count": 70,
+            "missingCount": 0,
+            "mean": 1.15,
+            "std": 0.55,
+            "min": 0.56,
+            "max": 2.84
+          }
+        },
+        "ENG": {
+          "total": 1386,
+          "missing": {
+            "ipcrtiva": 102,
+            "impricha": 103,
+            "ipeqopta": 107,
+            "ipshabta": 115,
+            "impsafea": 102,
+            "impdiffa": 111,
+            "ipfrulea": 115,
+            "ipudrsta": 105,
+            "ipmodsta": 106,
+            "ipgdtima": 110,
+            "impfreea": 101,
+            "iphlppla": 100,
+            "ipsucesa": 110,
+            "ipstrgva": 123,
+            "ipadvnta": 119,
+            "ipbhprpa": 115,
+            "iprspota": 114,
+            "iplylfra": 100,
+            "impenva": 103,
+            "imptrada": 124,
+            "impfuna": 111
+          },
+          "min_item_coverage": 0.9105339105339105,
+          "verified_shared_missing_lower": 0,
+          "unweighted_complete_lower": 0,
+          "unweighted_complete_upper": 1262,
+          "rounded_weight_summary": {
+            "count": 1386,
+            "missingCount": 0,
+            "mean": 1.02,
+            "std": 0.57,
+            "min": 0.35,
+            "max": 3.8
+          }
+        }
+      },
+      "geography": {
+        "region_GB": [
+          {
+            "codes": [
+              "UKC"
+            ],
+            "count": 75
+          },
+          {
+            "codes": [
+              "UKD"
+            ],
+            "count": 172
+          },
+          {
+            "codes": [
+              "UKE"
+            ],
+            "count": 133
+          },
+          {
+            "codes": [
+              "UKF"
+            ],
+            "count": 157
+          },
+          {
+            "codes": [
+              "UKG"
+            ],
+            "count": 149
+          },
+          {
+            "codes": [
+              "UKH"
+            ],
+            "count": 153
+          },
+          {
+            "codes": [
+              "UKI"
+            ],
+            "count": 172
+          },
+          {
+            "codes": [
+              "UKJ"
+            ],
+            "count": 217
+          },
+          {
+            "codes": [
+              "UKK"
+            ],
+            "count": 158
+          },
+          {
+            "codes": [
+              "UKL"
+            ],
+            "count": 70
+          },
+          {
+            "codes": [
+              "UKM"
+            ],
+            "count": 178
+          },
+          {
+            "codes": [
+              "UKN"
+            ],
+            "count": 50
+          }
+        ],
+        "region_IE": [
+          {
+            "codes": [
+              "IE041"
+            ],
+            "count": 197
+          },
+          {
+            "codes": [
+              "IE042"
+            ],
+            "count": 229
+          },
+          {
+            "codes": [
+              "IE051"
+            ],
+            "count": 189
+          },
+          {
+            "codes": [
+              "IE052"
+            ],
+            "count": 198
+          },
+          {
+            "codes": [
+              "IE053"
+            ],
+            "count": 271
+          },
+          {
+            "codes": [
+              "IE061"
+            ],
+            "count": 529
+          },
+          {
+            "codes": [
+              "IE062"
+            ],
+            "count": 228
+          },
+          {
+            "codes": [
+              "IE063"
+            ],
+            "count": 176
+          }
+        ],
+        "modes_GB": [
+          {
+            "codes": [
+              "1"
+            ],
+            "count": 1640
+          },
+          {
+            "codes": [
+              "2"
+            ],
+            "count": 44
+          }
+        ],
+        "region_modes_GB": [
+          {
+            "codes": [
+              "UKC",
+              "1"
+            ],
+            "count": 75
+          },
+          {
+            "codes": [
+              "UKC",
+              "2"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKD",
+              "1"
+            ],
+            "count": 167
+          },
+          {
+            "codes": [
+              "UKD",
+              "2"
+            ],
+            "count": 5
+          },
+          {
+            "codes": [
+              "UKE",
+              "1"
+            ],
+            "count": 129
+          },
+          {
+            "codes": [
+              "UKE",
+              "2"
+            ],
+            "count": 4
+          },
+          {
+            "codes": [
+              "UKF",
+              "1"
+            ],
+            "count": 156
+          },
+          {
+            "codes": [
+              "UKF",
+              "2"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "UKG",
+              "1"
+            ],
+            "count": 148
+          },
+          {
+            "codes": [
+              "UKG",
+              "2"
+            ],
+            "count": 1
+          },
+          {
+            "codes": [
+              "UKH",
+              "1"
+            ],
+            "count": 145
+          },
+          {
+            "codes": [
+              "UKH",
+              "2"
+            ],
+            "count": 8
+          },
+          {
+            "codes": [
+              "UKI",
+              "1"
+            ],
+            "count": 168
+          },
+          {
+            "codes": [
+              "UKI",
+              "2"
+            ],
+            "count": 4
+          },
+          {
+            "codes": [
+              "UKJ",
+              "1"
+            ],
+            "count": 211
+          },
+          {
+            "codes": [
+              "UKJ",
+              "2"
+            ],
+            "count": 6
+          },
+          {
+            "codes": [
+              "UKK",
+              "1"
+            ],
+            "count": 148
+          },
+          {
+            "codes": [
+              "UKK",
+              "2"
+            ],
+            "count": 10
+          },
+          {
+            "codes": [
+              "UKL",
+              "1"
+            ],
+            "count": 70
+          },
+          {
+            "codes": [
+              "UKL",
+              "2"
+            ],
+            "count": 0
+          },
+          {
+            "codes": [
+              "UKM",
+              "1"
+            ],
+            "count": 173
+          },
+          {
+            "codes": [
+              "UKM",
+              "2"
+            ],
+            "count": 5
+          },
+          {
+            "codes": [
+              "UKN",
+              "1"
+            ],
+            "count": 50
+          },
+          {
+            "codes": [
+              "UKN",
+              "2"
+            ],
+            "count": 0
+          }
+        ],
+        "modes_IE": [
+          {
+            "codes": [
+              "1"
+            ],
+            "count": 2017
+          }
+        ],
+        "region_modes_IE": [
+          {
+            "codes": [
+              "IE041",
+              "1"
+            ],
+            "count": 197
+          },
+          {
+            "codes": [
+              "IE042",
+              "1"
+            ],
+            "count": 229
+          },
+          {
+            "codes": [
+              "IE051",
+              "1"
+            ],
+            "count": 189
+          },
+          {
+            "codes": [
+              "IE052",
+              "1"
+            ],
+            "count": 198
+          },
+          {
+            "codes": [
+              "IE053",
+              "1"
+            ],
+            "count": 271
+          },
+          {
+            "codes": [
+              "IE061",
+              "1"
+            ],
+            "count": 529
+          },
+          {
+            "codes": [
+              "IE062",
+              "1"
+            ],
+            "count": 228
+          },
+          {
+            "codes": [
+              "IE063",
+              "1"
+            ],
+            "count": 176
+          }
+        ]
+      }
+    }
+  }
+}

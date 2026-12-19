@@ -52,3 +52,5 @@ ModelBorders 核对了英语母本、中国问卷与三份美国问卷。中国�
 - [[cultural-preferences-post-training|文化偏好与后训练]]
 
 2026-12-19 05:19
+
+- [[european-social-survey-values-20261220|ESS 同英语价值观题]]。用四波检验人类同人排序，给同语言的开放模型对照提供新调查地。
