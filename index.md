@@ -18,7 +18,8 @@
 | [WVS 两波中美原表与权重核验](wiki/sources/world-values-survey-crosswave-20261219.md) | 原始调查 | 覆盖、权重、重复题与肖像题 | 2026-12-19 |
 | [Wellcome 科学家信任题](wiki/sources/wellcome-global-monitor-science-trust-20261219.md) | 原始调查 | 科学家能力与造福公众的信任对照 | 2026-12-19 |
 | [TISP 科学家信任题源](wiki/sources/tisp-science-trust-20261219.md) | 原始调查 | 四维五档量表、权重敏感性和能力题反号 | 2026-12-19 |
-| [ISSP 2012 家庭与性别角色题源](wiki/sources/issp-family-2012-20261219.md) | 原始调查 | 分国参照、家庭题行为与同人排序 | 2026-12-20 |
+| [ISSP 2012 家庭与性别角色题源](wiki/sources/issp-family-2012-20261219.md) | 原始调查 | 分国施测、第三国参照、同人排序和双语措辞 | 2026-12-20 |
+| [Olmo 3 的开放训练流程与数据筛选](wiki/sources/2512.13961-olmo-3.md) | 技术报告 | 固定训练阶段、汉字筛选与强化学习支线 | 2026-12-20 |
 | [用数字串传递偏好](wiki/sources/2507.14805-subliminal-learning.md) | 论文 | arXiv 2507.14805v1 | 2026-12-18 |
 | [词联想训练与文化价值观](wiki/sources/2508.13426-align-word-association.md) | 论文 | arXiv 2508.13426v2 | 2026-12-18 |
 | [隐性强化学习](wiki/sources/2610.41301-subliminal-reinforcement-learning.md) | 论文 | arXiv 2610.41301v2 | 2026-12-18 |
