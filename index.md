@@ -17,7 +17,7 @@
 | [世界价值观调查第六与第七波中美题源核查](wiki/sources/world-values-survey-national-catalog-20261219.md) | 官方目录 | 核对四份分国条目、版本与取得状态 | 2026-12-19 |
 | [WVS 两波中美原表与权重核验](wiki/sources/world-values-survey-crosswave-20261219.md) | 原始调查 | 覆盖、权重、重复题与肖像题 | 2026-12-19 |
 | [Wellcome 科学家信任题](wiki/sources/wellcome-global-monitor-science-trust-20261219.md) | 原始调查 | 科学家能力与造福公众的信任对照 | 2026-12-19 |
-| [TISP 科学家信任题源](wiki/sources/tisp-science-trust-20261219.md) | 原始调查 | 四维五档量表、权重敏感性和能力题反号 | 2026-12-19 |
+| [TISP 科学家信任题源](wiki/sources/tisp-science-trust-20261219.md) | 原始调查 | 四维五档、各地招募卷、施测语言与问卷异常 | 2026-12-20 |
 | [ISSP 2012 家庭与性别角色题源](wiki/sources/issp-family-2012-20261219.md) | 原始调查 | 分国施测、第三国参照、同人排序和双语措辞 | 2026-12-20 |
 | [Olmo 3 的开放训练流程与数据筛选](wiki/sources/2512.13961-olmo-3.md) | 技术报告 | 固定训练阶段、汉字筛选与强化学习支线 | 2026-12-20 |
 | [用数字串传递偏好](wiki/sources/2507.14805-subliminal-learning.md) | 论文 | arXiv 2507.14805v1 | 2026-12-18 |

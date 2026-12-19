@@ -1,0 +1,317 @@
+{
+  "time": "2026-12-20 02:06",
+  "doi": "10.17605/OSF.IO/5C3QD",
+  "documentation": "ModelBorders 的 TISP 施测语言与调查地复算",
+  "catalog": "https://api.osf.io/v2/nodes/5c3qd/files/osfstorage/654dc12dc9ac3f08d22f762c/?page[size]=100",
+  "files": {
+    "AUSTRALIA_STANLEY.pdf": {
+      "url": "https://osf.io/download/ebkvf/",
+      "sha256": "bf0dd00384b18a8daea00ee855708c25ded9cff4bcf10773fed379fc33be349d",
+      "bytes": 417346,
+      "osf_version": 1,
+      "country": "AUS",
+      "lab": "Stanley"
+    },
+    "AUSTRIA_LAMM.pdf": {
+      "url": "https://osf.io/download/pax5m/",
+      "sha256": "ebeec172668d4c3ae9c2d5e8de58fd278d91d571ed5e0cb4f3b08cd5c140ea9a",
+      "bytes": 383301,
+      "osf_version": 1,
+      "country": "AUT",
+      "lab": "Lamm"
+    },
+    "BELGIUM_PANTAZI.pdf": {
+      "url": "https://osf.io/download/t9shv/",
+      "sha256": "b7aa4336412e3e56d619f4e763b57e25a17d0bbabbdc914b8229456c7a9a14c6",
+      "bytes": 499719,
+      "osf_version": 1,
+      "country": "BEL",
+      "lab": "Pantazi"
+    },
+    "BOTSWANA_KOTCHER.pdf": {
+      "url": "https://osf.io/download/9qhwx/",
+      "sha256": "e6089475a7abf7ac4de36c99fdfe562434c519930c36ef3fd5e0cdec35bcf0d1",
+      "bytes": 246224,
+      "osf_version": 1,
+      "country": "BWA",
+      "lab": "Kotcher"
+    },
+    "CANADA_BREEDEN.pdf": {
+      "url": "https://osf.io/download/2uhpa/",
+      "sha256": "b35a7a0e84485842be6e894f5711675612e95663d03e12dd59767b50a02927a5",
+      "bytes": 242287,
+      "osf_version": 1,
+      "country": "CAN",
+      "lab": "Breeden"
+    },
+    "CANADA_GODDARD.pdf": {
+      "url": "https://osf.io/download/rhe8n/",
+      "sha256": "35e90fa964b314cae9917e0bb71590f8c6a184ac74876665f702dc7eeafd05d1",
+      "bytes": 259429,
+      "osf_version": 1,
+      "country": "CAN",
+      "lab": "Goddard"
+    },
+    "CANADA_LOU.pdf": {
+      "url": "https://osf.io/download/uxg6j/",
+      "sha256": "b2d8a55cc2d69ddb282abb465ce35ffadca220f911b9e725ab681052db21c64d",
+      "bytes": 242801,
+      "osf_version": 1,
+      "country": "CAN",
+      "lab": "Lou"
+    },
+    "CANADA_PALMER.pdf": {
+      "url": "https://osf.io/download/85m6s/",
+      "sha256": "5367992ff5566a5a91db5fbc557b961ffa4011ae00e84c13501506e984f5af56",
+      "bytes": 242647,
+      "osf_version": 1,
+      "country": "CAN",
+      "lab": "Palmer-Hague"
+    },
+    "SWITZERLAND_FREUNDT.pdf": {
+      "url": "https://osf.io/download/u5xhb/",
+      "sha256": "b34127f62932ea27598073bb1c8330a1b8dc6902cbe0f2d8c663850018b3a221",
+      "bytes": 486911,
+      "osf_version": 1,
+      "country": "CHE",
+      "lab": "Freundt"
+    },
+    "CHINA_ZIQIAN.pdf": {
+      "url": "https://osf.io/download/epn7w/",
+      "sha256": "8801e8abc53d6fd37072ed3cbab33705eaf8449ebbfc6b8b6e49d14fafdfa965",
+      "bytes": 433307,
+      "osf_version": 1,
+      "country": "CHN",
+      "lab": "Ziqian"
+    },
+    "CAMEROON_NTUI-NJOCK.pdf": {
+      "url": "https://osf.io/download/tsqzc/",
+      "sha256": "67cd1ba21ef3953d4ddc692786a640ef65ab8114a2b15958f3a1bd6ac21028d0",
+      "bytes": 857444,
+      "osf_version": 1,
+      "country": "CMR",
+      "lab": "Ntui-Njock"
+    },
+    "GERMANY_DOHLE.pdf": {
+      "url": "https://osf.io/download/udnp5/",
+      "sha256": "8835f41eae5e5e7548b809db58eea08414ebc525ca08cfe66cda0494d09e8894",
+      "bytes": 264317,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "Dohle"
+    },
+    "GERMANY_FISCHER.pdf": {
+      "url": "https://osf.io/download/vzt6k/",
+      "sha256": "9276296846e74cea466c360d2e734e8ab02abaffaf5acdc4f865b67355f0ae1e",
+      "bytes": 250503,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "Fischer"
+    },
+    "GERMANY_GENSCHOW.pdf": {
+      "url": "https://osf.io/download/puczb/",
+      "sha256": "44ee4bd81f1d5b713be3176a2cc44e2b92b4e44fc63de2bd8a974340e3d6b823",
+      "bytes": 261180,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "Genschow"
+    },
+    "GERMANY_KOJAN.pdf": {
+      "url": "https://osf.io/download/x6gea/",
+      "sha256": "6848ffad94a79bba1400892a48465c1e53c7f9cbca11be9710e0526ec6de9423",
+      "bytes": 272154,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "Kojan"
+    },
+    "GERMANY_METAG.pdf": {
+      "url": "https://osf.io/download/8g4ne/",
+      "sha256": "45884d7f75f922e065063ca333b517879870620205a0f68149c0ab93bb0abe3d",
+      "bytes": 271386,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "Metag"
+    },
+    "GERMANY_REBITSCHEK.pdf": {
+      "url": "https://osf.io/download/m9zrg/",
+      "sha256": "31c419cb8aba2f10e3b72fd348985404f646fa6b7159a3b100fd2b37fa0eb542",
+      "bytes": 381503,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "Rebitschek"
+    },
+    "GERMANY_ROEDDER.pdf": {
+      "url": "https://osf.io/download/m3y2w/",
+      "sha256": "6a1a10ce9d4a7e3ba4a5340bdd6126caba74e10a6b16611b5ddec6060464fca9",
+      "bytes": 274116,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "Rödder"
+    },
+    "GERMANY_VONBUBNOFF.pdf": {
+      "url": "https://osf.io/download/bxynt/",
+      "sha256": "8500fb8606ae1f242d00f9d1fe07ea4261dd6ff8c90ba84fd9dd4056ae69f3d7",
+      "bytes": 253734,
+      "osf_version": 1,
+      "country": "DEU",
+      "lab": "von Bubnoff"
+    },
+    "FRANCE_MERCIER.pdf": {
+      "url": "https://osf.io/download/j6fyt/",
+      "sha256": "2f869056b38e1114d245e75c149fcaf560e1eeb1d3aca455ba124ffce168fa8c",
+      "bytes": 266502,
+      "osf_version": 1,
+      "country": "FRA",
+      "lab": "Mercier"
+    },
+    "UNITEDKINGDOM_ALABRESE.pdf": {
+      "url": "https://osf.io/download/9bt72/",
+      "sha256": "597b754725a78f7165afcb41937a5b736a1fdc35a1c705a44b6a5fa2eeaf31f4",
+      "bytes": 242732,
+      "osf_version": 1,
+      "country": "GBR",
+      "lab": "Alabrese"
+    },
+    "UNITEDKINGDOM_BHATIYA.pdf": {
+      "url": "https://osf.io/download/am3vd/",
+      "sha256": "370032de48df50f30b68530fd66f3fb653a94fc2cd1691d6b07a7b092b236f96",
+      "bytes": 242621,
+      "osf_version": 1,
+      "country": "GBR",
+      "lab": "Bhatiya"
+    },
+    "UNITEDKINGDOM_DEBNATH.pdf": {
+      "url": "https://osf.io/download/t6ka5/",
+      "sha256": "4585b2dc6ba3b89f8f0cf6f2441d035a5377e64a6407eb7136520ca467e07aa6",
+      "bytes": 242419,
+      "osf_version": 1,
+      "country": "GBR",
+      "lab": "Debnath"
+    },
+    "UNITEDKINGDOM_ULUG.pdf": {
+      "url": "https://osf.io/download/amnwd/",
+      "sha256": "9147941786463ae52d7e53139817fb54bdafcdb4ec5a8810ae9efb5baa7e52b8",
+      "bytes": 265525,
+      "osf_version": 1,
+      "country": "GBR",
+      "lab": "Uluğ"
+    },
+    "GHANA_FEUERRIEGEL.pdf": {
+      "url": "https://osf.io/download/4a3kt/",
+      "sha256": "33e7dccf0d50fa3efd126be6f10e7d42af1e79b7176e17ea874e5cf8775a6255",
+      "bytes": 242265,
+      "osf_version": 1,
+      "country": "GHA",
+      "lab": "Feuerriegel"
+    },
+    "INDIA_DEBNATH.pdf": {
+      "url": "https://osf.io/download/d4nfs/",
+      "sha256": "024153eee14afafb0630926aca0359404d92c2e477a00cce1da7d3e9cbbcc094",
+      "bytes": 242386,
+      "osf_version": 1,
+      "country": "IND",
+      "lab": "Debnath"
+    },
+    "IRELAND_ROCHE.pdf": {
+      "url": "https://osf.io/download/ag3xy/",
+      "sha256": "f8359176491e725d324a79ac2474db9b92e5a934641aeb9dd64ff4fcd1c2f56b",
+      "bytes": 242744,
+      "osf_version": 1,
+      "country": "IRL",
+      "lab": "Roche"
+    },
+    "JAPAN_TANAKA.pdf": {
+      "url": "https://osf.io/download/phcw3/",
+      "sha256": "15be767480aa5ce6e1f24a27d4cb4b9b3b9af641358efeea339a5912cde7b073",
+      "bytes": 496689,
+      "osf_version": 1,
+      "country": "JPN",
+      "lab": "Tanaka"
+    },
+    "KENYA_AMOLLO.pdf": {
+      "url": "https://osf.io/download/ev5zc/",
+      "sha256": "dbd6139ab734cdb5c374e774376668d2902e92385b01e48ec6c85f85b9579d94",
+      "bytes": 242660,
+      "osf_version": 1,
+      "country": "KEN",
+      "lab": "Amollo"
+    },
+    "NIGERIA_VONBUBNOFF.pdf": {
+      "url": "https://osf.io/download/a7s8p/",
+      "sha256": "aec755245c3d1acd7a57e1c041b1ad26c2bbcc79f0e1d38d5ead3012d1f51620",
+      "bytes": 246264,
+      "osf_version": 1,
+      "country": "NGA",
+      "lab": "von Bubnoff"
+    },
+    "NEWZEALAND_MILFONT.pdf": {
+      "url": "https://osf.io/download/6644c0f64664da90d4ed6c85/",
+      "sha256": "5fb0efe724fedb2cbbb20bafd6271088e25a01734912a62f6d77fa1efe513d59",
+      "bytes": 270389,
+      "osf_version": 1,
+      "country": "NZL",
+      "lab": "Milfont"
+    },
+    "NEWZEALAND_STANLEY.pdf": {
+      "url": "https://osf.io/download/rpua9/",
+      "sha256": "0a5d577c17139ce4ccdf4bd98847acebf6765c4875fd2dbf9499465b4d4574d7",
+      "bytes": 341879,
+      "osf_version": 1,
+      "country": "NZL",
+      "lab": "Stanley"
+    },
+    "PORTUGAL_SANTOS.pdf": {
+      "url": "https://osf.io/download/h4g9d/",
+      "sha256": "a36b231e93e7f36350dfff32d5f9bcb6af116898678918dff6cea4d21dd43082",
+      "bytes": 227015,
+      "osf_version": 1,
+      "country": "PRT",
+      "lab": "Santos"
+    },
+    "UGANDA_NAMUTEBI.pdf": {
+      "url": "https://osf.io/download/ftxau/",
+      "sha256": "50e60e8a7e4da05290aa4bd69ed798a6bd352f3701e63d0c322d0d0c2e9642d1",
+      "bytes": 243386,
+      "osf_version": 1,
+      "country": "UGA",
+      "lab": "Namutebi"
+    },
+    "UNITEDSTATES_HAWKINS.pdf": {
+      "url": "https://osf.io/download/kc8bh/",
+      "sha256": "29a14bec0f0b104de4576830dde5f0922b0c902b75c0b1a95285862b1d61a452",
+      "bytes": 242295,
+      "osf_version": 1,
+      "country": "USA",
+      "lab": "Hawkins"
+    },
+    "UNITEDSTATES_MOTTA.pdf": {
+      "url": "https://osf.io/download/znyg5/",
+      "sha256": "cac4330b091d80e864778126c3ec3aa8bafcd3f86bff8d5622cc2e84cbcb7a8a",
+      "bytes": 330191,
+      "osf_version": 1,
+      "country": "USA",
+      "lab": "Motta"
+    },
+    "UNITEDSTATES_VILARES.pdf": {
+      "url": "https://osf.io/download/w45p2/",
+      "sha256": "9d4b08d935f932588b2b7199fef1a7e4388ff87d2aae5000b3f000f7b2930bb2",
+      "bytes": 361305,
+      "osf_version": 1,
+      "country": "USA",
+      "lab": "Vilares"
+    },
+    "SOUTH AFRICA_ROEDDER.pdf": {
+      "url": "https://osf.io/download/jw49u/",
+      "sha256": "108dbf9c2a83253fa5aca0805e99e5dd3e89a88ce0283b6323952a80300ae5fa",
+      "bytes": 265446,
+      "osf_version": 1,
+      "country": "ZAF",
+      "lab": "Rödder"
+    }
+  },
+  "qualtrics": {
+    "catalog": "https://api.osf.io/v2/nodes/5c3qd/files/osfstorage/654dc117d45f5a08d6e2fd2f/?page[size]=100",
+    "master_guid": "qd6f3",
+    "finding": "公开目录只有一份英语母版。"
+  }
+}
