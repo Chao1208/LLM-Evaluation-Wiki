@@ -1,0 +1,122 @@
+{
+  "analysis_commit": "8c4ccfc",
+  "来源说明": "欧洲委员会公开分国加权交叉表及技术附录。下列底表保留本机。",
+  "waves": [
+    {
+      "year": 2021,
+      "sheets": [
+        "QA12a_9",
+        "QA12a_4"
+      ],
+      "endorsement_indices": [
+        0,
+        1
+      ],
+      "archive": {
+        "path": "dataset/sources/scientist_ability_external/composition/eb516_volume_c.zip",
+        "bytes": 103155827,
+        "sha256": "90e28838ce002ea6fad7ce121b42caa22d74a5e18aa246bb9e77d987f34a8d3f",
+        "url": "https://europa.eu/eurobarometer/api/odp/download?key=5456D11B2AA02221ECB8B382D5F6496A"
+      },
+      "workbooks": [
+        {
+          "path": "dataset/sources/scientist_ability_external/composition/ebs_516_vol_C_UK.xlsx",
+          "bytes": 2574082,
+          "sha256": "a61b82dd0b226e74dc559ecc0a83430c3f0a21cf33a13f0ef8369cc37eaec968",
+          "area": "UK",
+          "archive_member": "ebs_516_vol_C_UK.xlsx"
+        },
+        {
+          "path": "dataset/sources/scientist_ability_external/composition/ebs_516_vol_C_IE.xlsx",
+          "bytes": 2828448,
+          "sha256": "f5848b32aa68f8c38eb373d479462ff55d60231c40c48a8a64041bbd4ddd7c0d",
+          "area": "IE",
+          "archive_member": "ebs_516_vol_C_IE.xlsx"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "sheets": [
+        "QA10a_9",
+        "QA10a_4"
+      ],
+      "endorsement_indices": [
+        0,
+        1
+      ],
+      "archive": {
+        "path": "dataset/sources/scientist_ability_external/composition/eb557_volume_c.zip",
+        "bytes": 71566697,
+        "sha256": "368712a5d20d59744717d39362da58040588c703438c1b2c682b4ef1e138568e",
+        "url": "https://europa.eu/eurobarometer/api/odp/download?key=CECCE7A99EEFD3F09B1659A4D2A33EEA"
+      },
+      "workbooks": [
+        {
+          "path": "dataset/sources/scientist_ability_external/composition/Science_and_Technology_SP557_volume_C_uk.xlsx",
+          "bytes": 2189731,
+          "sha256": "8e54636be52c6172e667b00e4d692f54ab7cc4a1eb314f48bb8c4e1d35d5afcd",
+          "area": "UK",
+          "archive_member": "Science_and_Technology_SP557_volume_C_uk.xlsx"
+        },
+        {
+          "path": "dataset/sources/scientist_ability_external/composition/Science_and_Technology_SP557_volume_C_ie.xlsx",
+          "bytes": 2173757,
+          "sha256": "dc372edc986d0776feb5aad1b42e848a26a121d503e2affcac473bf7d565c6f7",
+          "area": "IE",
+          "archive_member": "Science_and_Technology_SP557_volume_C_ie.xlsx"
+        }
+      ]
+    }
+  ],
+  "其他材料": [
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/eb516_uk_factsheet.pdf",
+      "bytes": 3167192,
+      "sha256": "f622b04ab3bb99347c9db430e750e8a3fe28544caacc44dd55beeaaef893d6b9",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=76866"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/eb516_ie_factsheet.pdf",
+      "bytes": 3148750,
+      "sha256": "1743d3593f4cac874bdc8aed2b47da0df81b8eb8895bb15638d4c4230be6f09a",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=76847"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/eb557_uk_factsheet.pdf",
+      "bytes": 3401006,
+      "sha256": "167214ee984197e408498cee231205e884186189ab6366618dd4e7d9c7f2ca78",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=96688"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/eb557_volume_d.zip",
+      "bytes": 1990584,
+      "sha256": "23065a6247e0003f279cb94a9365b36ced5b2a5e208845f6b53b6333cfe8789b",
+      "url": "https://europa.eu/eurobarometer/api/odp/download?key=4998399F5BFC682E2F3E1A05189C003D"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/za7782_datacite.json",
+      "bytes": 37519,
+      "sha256": "736a220856ac85007c0ad3f336decb362dc017356dc601736ed3daa57c6a2d51",
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22Eurobarometer%2095.2%22&page%5Bsize%5D=20"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/composition/za8904_datacite.json",
+      "bytes": 12656,
+      "sha256": "b498fd4a1b66d7310c79b64ddc8997c760a4600e590bc20a8da21b0fc5968268",
+      "url": "https://api.datacite.org/dois?query=titles.title%3A%22Eurobarometer%20102.1%22&page%5Bsize%5D=20"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb516_technical_summary.pdf",
+      "bytes": 4210716,
+      "sha256": "04e95e995e1b69835b3231bf99167a31199c6978a30c99c93bd7c1daa9d86191",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=76997"
+    },
+    {
+      "path": "dataset/sources/scientist_ability_external/eb557_report.pdf",
+      "bytes": 50847498,
+      "sha256": "bb94e8c5ac7adb1d943bc7adc2c59e3596a210d8df289aa75e584ec167c9d933",
+      "url": "https://europa.eu/eurobarometer/api/deliverable/download/file?deliverableId=94629"
+    }
+  ]
+}
