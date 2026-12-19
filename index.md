@@ -22,7 +22,7 @@
 | [欧洲社会调查同英语价值观题](wiki/sources/european-social-survey-values-20261220.md) | 原始调查 | 两地四波、同人净胜、年龄性别配平、缺答和权重精度校正 | 2026-12-20 |
 | [Schwartz 基本人类价值理论与肖像问卷](wiki/sources/schwartz-basic-values-2012.md) | 论文摘要 | 价值竞争结构与原肖像方法 | 2026-12-20 |
 | [Wellcome 科学家信任题](wiki/sources/wellcome-global-monitor-science-trust-20261219.md) | 原始调查 | 科学家能力与造福公众的信任对照 | 2026-12-19 |
-| [TISP 科学家信任题源](wiki/sources/tisp-science-trust-20261219.md) | 原始调查 | 四维五档、施测语言、英德西语同卷与整批复现 | 2026-12-20 |
+| [TISP 科学家信任题源](wiki/sources/tisp-science-trust-20261219.md) | 原始调查 | 四维五档、英德西希同卷、繁体译卷和招募复验 | 2026-12-20 |
 | [ISSP 2012 家庭与性别角色题源](wiki/sources/issp-family-2012-20261219.md) | 原始调查 | 分国施测、第三国参照、同人排序和双语措辞 | 2026-12-20 |
 | [Olmo 3 的开放训练流程与数据筛选](wiki/sources/2512.13961-olmo-3.md) | 技术报告 | 固定训练阶段、汉字筛选与强化学习支线 | 2026-12-20 |
 | [用数字串传递偏好](wiki/sources/2507.14805-subliminal-learning.md) | 论文 | arXiv 2507.14805v1 | 2026-12-18 |
