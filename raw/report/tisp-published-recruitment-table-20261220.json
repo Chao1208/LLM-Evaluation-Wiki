@@ -1,0 +1,452 @@
+{
+  "time": "2026-12-20 02:18",
+  "version": "0.1",
+  "protocol": "cultural-tisp-anz-recruitment-v1",
+  "published_table": {
+    "path": "dataset/sources/tisp_science_trust/recruitment_metadata/scientific_data_table1.html",
+    "url": "https://www.nature.com/articles/s41597-024-04100-7/tables/1",
+    "doi": "10.1038/s41597-024-04100-7",
+    "sha256": "a490f46a8d984de6e06cfc618fe62aec7147e23cd3ee4da084193c1000c2d68a",
+    "raw_rows": 71922
+  },
+  "publication_rows": [
+    {
+      "place": "Albania",
+      "languages": "Albanian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 377
+    },
+    {
+      "place": "Argentina",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 509
+    },
+    {
+      "place": "Australia",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 3560
+    },
+    {
+      "place": "Austria",
+      "languages": "German",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1076
+    },
+    {
+      "place": "Bangladesh",
+      "languages": "Bengali",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 496
+    },
+    {
+      "place": "Belgium",
+      "languages": "French, Flemish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 2052
+    },
+    {
+      "place": "Bolivia",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 548
+    },
+    {
+      "place": "Botswana",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 508
+    },
+    {
+      "place": "Brazil",
+      "languages": "Portuguese",
+      "polling_company": "Offerwise",
+      "n_cleaned": 1336
+    },
+    {
+      "place": "Bulgaria",
+      "languages": "Bulgarian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 497
+    },
+    {
+      "place": "Cameroon",
+      "languages": "French, English",
+      "polling_company": "MSi",
+      "n_cleaned": 505
+    },
+    {
+      "place": "Canada",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 2535
+    },
+    {
+      "place": "Chile",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1058
+    },
+    {
+      "place": "China",
+      "languages": "Mandarin (simplified)",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 526
+    },
+    {
+      "place": "Colombia",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 514
+    },
+    {
+      "place": "Congo DR",
+      "languages": "French",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 408
+    },
+    {
+      "place": "Costa Rica",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 573
+    },
+    {
+      "place": "Côte d’Ivoire",
+      "languages": "French, English",
+      "polling_company": "MSi",
+      "n_cleaned": 514
+    },
+    {
+      "place": "Cyprus",
+      "languages": "Greek",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 509
+    },
+    {
+      "place": "Czech Republic",
+      "languages": "Czech",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 502
+    },
+    {
+      "place": "Denmark",
+      "languages": "Danish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1227
+    },
+    {
+      "place": "Egypt",
+      "languages": "Egyptian Arabic",
+      "polling_company": "MSi",
+      "n_cleaned": 512
+    },
+    {
+      "place": "Ethiopia",
+      "languages": "English",
+      "polling_company": "MSi",
+      "n_cleaned": 455
+    },
+    {
+      "place": "Finland",
+      "languages": "Finnish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1009
+    },
+    {
+      "place": "France",
+      "languages": "French",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 2029
+    },
+    {
+      "place": "Georgia",
+      "languages": "Georgian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 528
+    },
+    {
+      "place": "Germany",
+      "languages": "German",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 8134
+    },
+    {
+      "place": "Ghana",
+      "languages": "English",
+      "polling_company": "MSi",
+      "n_cleaned": 509
+    },
+    {
+      "place": "Greece",
+      "languages": "Greek",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1449
+    },
+    {
+      "place": "Hong Kong",
+      "languages": "Mandarin (traditional)",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 599
+    },
+    {
+      "place": "Hungary",
+      "languages": "Hungarian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 508
+    },
+    {
+      "place": "India",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 502
+    },
+    {
+      "place": "Indonesia",
+      "languages": "Indonesian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 2104
+    },
+    {
+      "place": "Ireland",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 506
+    },
+    {
+      "place": "Israel",
+      "languages": "Hebrew",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1049
+    },
+    {
+      "place": "Italy",
+      "languages": "Italian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1520
+    },
+    {
+      "place": "Japan",
+      "languages": "Japanese",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1004
+    },
+    {
+      "place": "Kazakhstan",
+      "languages": "Kazakh",
+      "polling_company": "MSi",
+      "n_cleaned": 520
+    },
+    {
+      "place": "Kenya",
+      "languages": "English",
+      "polling_company": "MSi",
+      "n_cleaned": 513
+    },
+    {
+      "place": "Malaysia",
+      "languages": "Malaysian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1046
+    },
+    {
+      "place": "Mexico",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 532
+    },
+    {
+      "place": "Morocco",
+      "languages": "Standard Arabic, Moroccan Arabic",
+      "polling_company": "MSi",
+      "n_cleaned": 503
+    },
+    {
+      "place": "Netherlands",
+      "languages": "Dutch",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1427
+    },
+    {
+      "place": "New Zealand",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 2028
+    },
+    {
+      "place": "Nicaragua",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 499
+    },
+    {
+      "place": "Nigeria",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1040
+    },
+    {
+      "place": "Norway",
+      "languages": "Norwegian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 513
+    },
+    {
+      "place": "Peru",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 513
+    },
+    {
+      "place": "Philippines",
+      "languages": "English, Filipino",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 661
+    },
+    {
+      "place": "Poland",
+      "languages": "Polish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 3037
+    },
+    {
+      "place": "Portugal",
+      "languages": "Portuguese",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 502
+    },
+    {
+      "place": "Romania",
+      "languages": "Romanian",
+      "polling_company": "Kieskompas",
+      "n_cleaned": 444
+    },
+    {
+      "place": "Russia",
+      "languages": "Russian",
+      "polling_company": "Toloka.Yandex",
+      "n_cleaned": 1518
+    },
+    {
+      "place": "Serbia",
+      "languages": "Serbian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 575
+    },
+    {
+      "place": "Slovakia",
+      "languages": "Slovakian",
+      "polling_company": "2Muse",
+      "n_cleaned": 543
+    },
+    {
+      "place": "Slovenia",
+      "languages": "Slovenian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 528
+    },
+    {
+      "place": "South Africa",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1027
+    },
+    {
+      "place": "South Korea",
+      "languages": "Korean",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 500
+    },
+    {
+      "place": "Spain",
+      "languages": "Spanish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1015
+    },
+    {
+      "place": "Sweden",
+      "languages": "Swedish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1013
+    },
+    {
+      "place": "Switzerland",
+      "languages": "German, Italian, French",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1018
+    },
+    {
+      "place": "Taiwan",
+      "languages": "Mandarin (traditional)",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1206
+    },
+    {
+      "place": "Türkiye",
+      "languages": "Turkish",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 508
+    },
+    {
+      "place": "Uganda",
+      "languages": "English",
+      "polling_company": "MSi",
+      "n_cleaned": 513
+    },
+    {
+      "place": "Ukraine",
+      "languages": "Ukrainian",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 1020
+    },
+    {
+      "place": "United Kingdom",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi; Prolific",
+      "n_cleaned": 2008
+    },
+    {
+      "place": "United States of America",
+      "languages": "English",
+      "polling_company": "Bilendi & respondi",
+      "n_cleaned": 2580
+    },
+    {
+      "place": "Uruguay",
+      "languages": "Spanish",
+      "polling_company": "Kieskompas",
+      "n_cleaned": 325
+    }
+  ],
+  "stanley_forms": {
+    "AUS": {
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/AUSTRALIA_STANLEY.pdf",
+      "source_sha256": "bf0dd00384b18a8daea00ee855708c25ded9cff4bcf10773fed379fc33be349d",
+      "source_id": "ebkvf",
+      "document_pages": 89,
+      "team_and_recruitment_pages": {
+        "study_team": 6,
+        "recruitment": 6,
+        "survey_account": 8
+      },
+      "wording_sha256": "ec2051aef9da9874aa488ee33f7265402682ebbf8e4722693080b1658123f626",
+      "referent": "AUS"
+    },
+    "NZL": {
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/NEWZEALAND_STANLEY.pdf",
+      "source_sha256": "0a5d577c17139ce4ccdf4bd98847acebf6765c4875fd2dbf9499465b4d4574d7",
+      "source_id": "rpua9",
+      "document_pages": 62,
+      "team_and_recruitment_pages": {
+        "study_team": 5,
+        "recruitment": 5,
+        "survey_account": 7
+      },
+      "wording_sha256": "ec2051aef9da9874aa488ee33f7265402682ebbf8e4722693080b1658123f626",
+      "referent": "NZL"
+    }
+  },
+  "shared_survey_flow_through_demography": true,
+  "limitation": "公开表 1 是清理后样本的调查地级名义供应商。无法凭供应商名称或印本确认个人样本池与完成日期。"
+}

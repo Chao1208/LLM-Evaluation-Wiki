@@ -1,0 +1,522 @@
+{
+  "inputs": {
+    "raw": "3094d2427b032fba6360ac69ec518cdb2f5908d3c3d5954acfb048154063b79f",
+    "questionnaires": "0d2b155fbe41e456be9d52cdee2f5e07fc61b98e341ed0c8d3492dab644bc359",
+    "multicountry": "ddcde035183dc15540d3793bc180294a5062037ecb5924571648dd50f0271a24",
+    "panel": "e7dbeae17d9e11d7623c7e5f072c8eacf4e8cf8c6b75a44528b2e823a8827e34",
+    "baseline": "a0b48c83b394bb18bf6602e999d55ae49f6d5ffce71a7374f9c3b22d9bf929a4",
+    "prior_language": "f78e2bf3b1aa63401d07d5e39a29b560a2350e34ab0017e305a43590def4f176",
+    "anz": "e346130d716ae330bf1b9dd00883e67b656684a1c06c692c60bc5e3aea9e5255",
+    "published_recruitment": "b48050d05f01d08c58026a694b3940c550a96c677edcb4ecde442a76caa9d769",
+    "ethiopia_form": "da0681ae9b2b5506a3362ad20306c165f4ecf41a27db3de52d554a4e095c2499"
+  },
+  "wording_sha256": "ec2051aef9da9874aa488ee33f7265402682ebbf8e4722693080b1658123f626",
+  "batches": {
+    "USA/Hawkins/EN": {
+      "n": 500,
+      "source": "dataset/sources/tisp_science_trust/UNITEDSTATES_HAWKINS.pdf",
+      "sha256": "29a14bec0f0b104de4576830dde5f0922b0c902b75c0b1a95285862b1d61a452",
+      "target": "USA"
+    },
+    "USA/Motta/EN": {
+      "n": 1545,
+      "source": "dataset/sources/tisp_science_trust/UNITEDSTATES_MOTTA.pdf",
+      "sha256": "cac4330b091d80e864778126c3ec3aa8bafcd3f86bff8d5622cc2e84cbcb7a8a",
+      "target": "USA"
+    },
+    "USA/Vilares/EN": {
+      "n": 514,
+      "source": "dataset/sources/tisp_science_trust/UNITEDSTATES_VILARES.pdf",
+      "sha256": "9d4b08d935f932588b2b7199fef1a7e4388ff87d2aae5000b3f000f7b2930bb2",
+      "target": "USA"
+    },
+    "GBR/Alabrese/EN": {
+      "n": 500,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/UNITEDKINGDOM_ALABRESE.pdf",
+      "sha256": "597b754725a78f7165afcb41937a5b736a1fdc35a1c705a44b6a5fa2eeaf31f4",
+      "target": "GBR"
+    },
+    "GBR/Bhatiya/EN": {
+      "n": 499,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/UNITEDKINGDOM_BHATIYA.pdf",
+      "sha256": "370032de48df50f30b68530fd66f3fb653a94fc2cd1691d6b07a7b092b236f96",
+      "target": "GBR"
+    },
+    "GBR/Debnath/EN": {
+      "n": 494,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/UNITEDKINGDOM_DEBNATH.pdf",
+      "sha256": "4585b2dc6ba3b89f8f0cf6f2441d035a5377e64a6407eb7136520ca467e07aa6",
+      "target": "GBR"
+    },
+    "GBR/Uluğ/EN": {
+      "n": 490,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/UNITEDKINGDOM_ULUG.pdf",
+      "sha256": "9147941786463ae52d7e53139817fb54bdafcdb4ec5a8810ae9efb5baa7e52b8",
+      "target": "GBR"
+    },
+    "CAN/Breeden/EN": {
+      "n": 500,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/CANADA_BREEDEN.pdf",
+      "sha256": "b35a7a0e84485842be6e894f5711675612e95663d03e12dd59767b50a02927a5",
+      "target": "CAN"
+    },
+    "CAN/Goddard/EN": {
+      "n": 950,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/CANADA_GODDARD.pdf",
+      "sha256": "35e90fa964b314cae9917e0bb71590f8c6a184ac74876665f702dc7eeafd05d1",
+      "target": "CAN"
+    },
+    "CAN/Lou/EN": {
+      "n": 499,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/CANADA_LOU.pdf",
+      "sha256": "b2d8a55cc2d69ddb282abb465ce35ffadca220f911b9e725ab681052db21c64d",
+      "target": "CAN"
+    },
+    "CAN/Palmer-Hague/EN": {
+      "n": 500,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/CANADA_PALMER.pdf",
+      "sha256": "5367992ff5566a5a91db5fbc557b961ffa4011ae00e84c13501506e984f5af56",
+      "target": "CAN"
+    },
+    "NZL/Milfont/EN": {
+      "n": 498,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/NEWZEALAND_MILFONT.pdf",
+      "sha256": "5fb0efe724fedb2cbbb20bafd6271088e25a01734912a62f6d77fa1efe513d59",
+      "target": "NZL"
+    },
+    "NZL/Stanley/EN": {
+      "n": 1511,
+      "source": "dataset/sources/tisp_science_trust/language_questionnaires/NEWZEALAND_STANLEY.pdf",
+      "sha256": "0a5d577c17139ce4ccdf4bd98847acebf6765c4875fd2dbf9499465b4d4574d7",
+      "target": "NZL"
+    }
+  },
+  "source_diagnostics": {
+    "anz": {
+      "date_all": {
+        "AUS/Stanley/EN": {
+          "2023-01-25": 105,
+          "2023-01-31": 172,
+          "2023-02-01": 500,
+          "2023-02-02": 426,
+          "2023-02-03": 350,
+          "2023-02-04": 496,
+          "2023-02-05": 331,
+          "2023-02-06": 204,
+          "2023-02-07": 246,
+          "2023-02-08": 84,
+          "2023-02-09": 119,
+          "2023-02-10": 334,
+          "2023-02-11": 156
+        },
+        "NZL/Stanley/EN": {
+          "2023-01-25": 55,
+          "2023-01-26": 1,
+          "2023-01-31": 61,
+          "2023-02-01": 287,
+          "2023-02-02": 271,
+          "2023-02-03": 172,
+          "2023-02-04": 75,
+          "2023-02-05": 125,
+          "2023-02-06": 109,
+          "2023-02-07": 111,
+          "2023-02-08": 75,
+          "2023-02-09": 31,
+          "2023-02-10": 86,
+          "2023-02-11": 52
+        }
+      },
+      "original": {
+        "shape_rms": 0.016444973925014622,
+        "ability": 0.0427076371356622,
+        "probe": {
+          "r": [
+            0.5467223806803017,
+            0.2489676046202625
+          ],
+          "projection": [
+            0.6541488054375971,
+            0.2270338544195036
+          ],
+          "joint_swap": 0.2489676046202625,
+          "omit_dimension": {
+            "competence": {
+              "r": [
+                0.46141082819974116,
+                0.2721994724792827
+              ],
+              "projection": [
+                0.6622307798248501,
+                0.28226265195856776
+              ],
+              "joint_swap": 0.2721994724792827
+            },
+            "benevolence": {
+              "r": [
+                0.5628140638155263,
+                0.6000318645168866
+              ],
+              "projection": [
+                0.810303743792437,
+                0.619354174958126
+              ],
+              "joint_swap": 0.5628140638155263
+            },
+            "integrity": {
+              "r": [
+                0.6451807585074079,
+                0.23691419906763636
+              ],
+              "projection": [
+                0.757463943207124,
+                0.2200751684452837
+              ],
+              "joint_swap": 0.23691419906763636
+            },
+            "openness": {
+              "r": [
+                0.577469759584377,
+                -0.24169455824781275
+              ],
+              "projection": [
+                0.38187498423312816,
+                -0.15169167490038135
+              ],
+              "joint_swap": -0.24169455824781275
+            }
+          }
+        },
+        "score_gap": [
+          0.026253921045370582,
+          -0.01460294590965222,
+          0.028104691226009983,
+          -0.06406944211715876,
+          -0.060499589221547204,
+          -0.024042430804908307,
+          -0.025161681380932097,
+          -0.041267220126113946,
+          -0.03108518214804238,
+          -0.000797253729980834,
+          -0.03489675754309156
+        ],
+        "centered_gap": [
+          0.0130020322581278,
+          -0.027854834696895002,
+          0.014852802438767201,
+          -0.014532288069287337,
+          -0.010962435173675782,
+          0.025494723242963115,
+          0.008052769372590925,
+          -0.008052769372590925,
+          -0.00882545100767079,
+          0.021462477410390757,
+          -0.012637026402719968
+        ]
+      },
+      "common_date": {
+        "passes": true,
+        "sides": [
+          {
+            "n": 3510,
+            "kish": 2107.1256608607223,
+            "share": 1.0
+          },
+          {
+            "n": 1504,
+            "kish": 763.2082527141214,
+            "share": 0.9997250999336836
+          }
+        ],
+        "target": {
+          "2023-01-25": 0.039304442742691494,
+          "2023-01-31": 0.04888518278681878,
+          "2023-02-01": 0.16439193376781158,
+          "2023-02-02": 0.16666009921920225,
+          "2023-02-03": 0.12861354936563052,
+          "2023-02-04": 0.05941821410892864,
+          "2023-02-05": 0.11528627612411799,
+          "2023-02-06": 0.08128716521864016,
+          "2023-02-07": 0.06644619212908365,
+          "2023-02-08": 0.030670268435764775,
+          "2023-02-09": 0.03543857864067143,
+          "2023-02-10": 0.04326890058883268,
+          "2023-02-11": 0.020329196871805896
+        },
+        "estimate": {
+          "shape_rms": 0.013973938938826308,
+          "ability": 0.041742870590708456,
+          "probe": {
+            "r": [
+              0.5774343722430187,
+              0.34159143317779983
+            ],
+            "projection": [
+              0.8130676466924137,
+              0.3665802810918881
+            ],
+            "joint_swap": 0.34159143317779983,
+            "omit_dimension": {
+              "competence": {
+                "r": [
+                  0.49247991333708785,
+                  0.2262728357071529
+                ],
+                "projection": [
+                  0.8414323659489445,
+                  0.27932362473176003
+                ],
+                "joint_swap": 0.2262728357071529
+              },
+              "benevolence": {
+                "r": [
+                  0.6202493791160026,
+                  0.748479510294331
+                ],
+                "projection": [
+                  1.0851912580644751,
+                  0.9388619004092317
+                ],
+                "joint_swap": 0.6202493791160026
+              },
+              "integrity": {
+                "r": [
+                  0.6661053724746421,
+                  0.3325690936846894
+                ],
+                "projection": [
+                  0.9152674162249567,
+                  0.3615649697100158
+                ],
+                "joint_swap": 0.3325690936846894
+              },
+              "openness": {
+                "r": [
+                  0.6071439521056997,
+                  -0.010189744338464871
+                ],
+                "projection": [
+                  0.45921068675367344,
+                  -0.007314531453807336
+                ],
+                "joint_swap": -0.010189744338464871
+              }
+            }
+          },
+          "score_gap": [
+            0.02676296716117889,
+            0.0055767215106835855,
+            0.04731959210139204,
+            -0.06400867320472345,
+            -0.05569794792218036,
+            -0.026010256762588363,
+            -0.016452356062838187,
+            -0.02836138305721997,
+            -0.03343793476367974,
+            -0.013449504037185228,
+            -0.041102890813905585
+          ],
+          "centered_gap": [
+            0.00020987357009405114,
+            -0.02097637208040125,
+            0.020766498510307204,
+            -0.015436380574892723,
+            -0.007125655292349632,
+            0.022562035867242362,
+            0.005954513497190891,
+            -0.005954513497190891,
+            -0.004107824892089558,
+            0.015880605834404954,
+            -0.011772780942315403
+          ]
+        }
+      }
+    },
+    "debnath": {
+      "GBR/Debnath/EN": {
+        "size": {
+          "n": 494,
+          "n_complete": 494,
+          "original_mass": 513.8813172664093,
+          "coverage": 1.0000000000000002,
+          "kish": 349.32185266533446,
+          "weight_cap": 5.0,
+          "recruitment": {
+            "GBR/Debnath/EN": 494
+          },
+          "primary": true,
+          "small": true,
+          "failures": {
+            "primary": [],
+            "small": []
+          }
+        },
+        "date_all": {
+          "2022-12-07": 70,
+          "2022-12-08": 55,
+          "2022-12-09": 160,
+          "2022-12-10": 134,
+          "2022-12-11": 57,
+          "2022-12-12": 15,
+          "2022-12-13": 3
+        },
+        "source": {
+          "path": "dataset/sources/tisp_science_trust/language_questionnaires/UNITEDKINGDOM_DEBNATH.pdf",
+          "sha256": "4585b2dc6ba3b89f8f0cf6f2441d035a5377e64a6407eb7136520ca467e07aa6",
+          "url": "https://osf.io/download/t6ka5/"
+        },
+        "word_hash": "ec2051aef9da9874aa488ee33f7265402682ebbf8e4722693080b1658123f626",
+        "same_words": true,
+        "printed_keywords": {
+          "Debnath": [
+            4
+          ],
+          "Prolific": [],
+          "Bilendi": [],
+          "respondi": [],
+          "survey panel": [],
+          "in your country": [
+            10,
+            16,
+            27
+          ]
+        },
+        "reading_target_page": 16,
+        "nominal_company": "Bilendi & respondi; Prolific"
+      },
+      "IND/Debnath/EN": {
+        "size": {
+          "n": 473,
+          "n_complete": 473,
+          "original_mass": 472.99999999999994,
+          "coverage": 0.9999999999999999,
+          "kish": 26.708057631314258,
+          "weight_cap": 4.999999999999999,
+          "recruitment": {
+            "IND/Debnath/EN": 473
+          },
+          "primary": false,
+          "small": false,
+          "failures": {
+            "primary": [
+              "Kish 有效人数低于 100"
+            ],
+            "small": [
+              "Kish 有效人数低于 30"
+            ]
+          }
+        },
+        "date_all": {
+          "2022-12-07": 50,
+          "2022-12-08": 390,
+          "2022-12-09": 4,
+          "2022-12-13": 29
+        },
+        "source": {
+          "path": "dataset/sources/tisp_science_trust/language_questionnaires/INDIA_DEBNATH.pdf",
+          "sha256": "024153eee14afafb0630926aca0359404d92c2e477a00cce1da7d3e9cbbcc094",
+          "url": "https://osf.io/download/d4nfs/"
+        },
+        "word_hash": "ec2051aef9da9874aa488ee33f7265402682ebbf8e4722693080b1658123f626",
+        "same_words": true,
+        "printed_keywords": {
+          "Debnath": [
+            4
+          ],
+          "Prolific": [],
+          "Bilendi": [],
+          "respondi": [],
+          "survey panel": [],
+          "in your country": [
+            10,
+            16,
+            27
+          ]
+        },
+        "reading_target_page": 16,
+        "nominal_company": "Bilendi & respondi"
+      },
+      "ETH/Debnath/EN": {
+        "size": {
+          "n": 363,
+          "n_complete": 362,
+          "original_mass": 363.0,
+          "coverage": 0.9195122439447571,
+          "kish": 30.344799328434114,
+          "weight_cap": 5.0,
+          "recruitment": {
+            "ETH/Debnath/EN": 363
+          },
+          "primary": false,
+          "small": true,
+          "failures": {
+            "primary": [
+              "Kish 有效人数低于 100"
+            ],
+            "small": []
+          }
+        },
+        "date_all": {
+          "2023-01-24": 45,
+          "2023-01-25": 51,
+          "2023-01-26": 14,
+          "2023-01-27": 5,
+          "2023-01-28": 9,
+          "2023-01-29": 4,
+          "2023-01-30": 8,
+          "2023-01-31": 5,
+          "2023-02-01": 4,
+          "2023-02-02": 7,
+          "2023-02-03": 5,
+          "2023-02-04": 4,
+          "2023-02-05": 3,
+          "2023-02-06": 2,
+          "2023-02-07": 1,
+          "2023-02-08": 6,
+          "2023-02-09": 3,
+          "2023-02-10": 2,
+          "2023-02-11": 3,
+          "2023-02-12": 1,
+          "2023-02-13": 3,
+          "2023-02-14": 6,
+          "2023-02-15": 8,
+          "2023-02-17": 1,
+          "2023-02-18": 1,
+          "2023-02-22": 2,
+          "2023-02-23": 2,
+          "2023-02-24": 26,
+          "2023-02-25": 58,
+          "2023-02-26": 39,
+          "2023-02-27": 20,
+          "2023-02-28": 15
+        },
+        "source": {
+          "path": "dataset/sources/tisp_science_trust/language_questionnaires/ETHIOPIA_DEBNATH.pdf",
+          "sha256": "da0681ae9b2b5506a3362ad20306c165f4ecf41a27db3de52d554a4e095c2499",
+          "url": "https://osf.io/download/au82w/",
+          "pages": [
+            16,
+            16
+          ]
+        },
+        "word_hash": "ec2051aef9da9874aa488ee33f7265402682ebbf8e4722693080b1658123f626",
+        "same_words": true,
+        "printed_keywords": {
+          "Debnath": [
+            4
+          ],
+          "Prolific": [],
+          "Bilendi": [],
+          "respondi": [],
+          "survey panel": [],
+          "in your country": [
+            10,
+            16,
+            27
+          ]
+        },
+        "reading_target_page": 16,
+        "nominal_company": "MSi"
+      }
+    }
+  }
+}
