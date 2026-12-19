@@ -30,6 +30,12 @@ sources: [10.21338/ess8e02_3, 10.21338/ess9e03_3, 10.21338/ess10e03_3, 10.21338/
 
 年龄分段原件为 `raw/report/ess8-weighting-strategy.pdf` 第 5–6 页。公开出处为 `https://www.europeansocialsurvey.org/sites/default/files/2023-06/ESS8_weighting_strategy.pdf`。SHA-256 为 `0357babc76f91c4c7b266db79f68b17705107732c0d8841e7c0b227f2f83b7ce`。
 
+### 同时允许人口配平和缺答的极端范围
+
+2026-12-20 04:40
+
+同一批公开聚合表以合格人口格配平，对每个缺答允许六个档位，并用同行已答档限制胜、平、负。第 8、9 波，平等、理解异见及忠诚组保守下界 +11.60、+2.46 点，帮助身边人 +11.46、+0.21，自主冒险原组 +1.09、+1.98。均过原权和等权门槛。环境组第 8 和 10 波保留正向。第 9 波未配平下界 +0.46，合并配平与缺答区间 −0.26 至 +7.86。第 11 波同样不能界定方向。此界涵盖公开权重精度与缺答，没有抽样方差。176 份源回执及 8,768 项独立复算。结果见 ModelBorders 的 `dataset/sources/ess_values_v1/nonresponse_bounds.json`。
+
 ## 与既有题源的联系
 
 - [[world-values-survey-crosswave-20261219|WVS 两波中美问卷和原权重]]。部分肖像语义相同，调查样本独立。WVS 英文 V74「造福社会」和 ESS Hl「帮助身边人」区分。
