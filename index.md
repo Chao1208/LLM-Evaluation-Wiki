@@ -22,6 +22,7 @@
 | [欧洲社会调查同英语价值观题](wiki/sources/european-social-survey-values-20261220.md) | 原始调查 | 两地四波、同人净胜、年龄性别配平、缺答和权重精度校正 | 2026-12-20 |
 | [Schwartz 基本人类价值理论与肖像问卷](wiki/sources/schwartz-basic-values-2012.md) | 论文摘要 | 价值竞争结构与原肖像方法 | 2026-12-20 |
 | [Wellcome 科学家信任题](wiki/sources/wellcome-global-monitor-science-trust-20261219.md) | 原始调查 | 科学家能力与造福公众的信任对照 | 2026-12-19 |
+| [端点作答与跨组测量等值性](wiki/sources/liu-2017-extreme-response-style.md) | 心理测量论文 | 四档量表模拟、端点与内档、负控制局限 | 2026-12-20 |
 | [TISP 科学家信任题源](wiki/sources/tisp-science-trust-20261219.md) | 原始调查 | 四维五档、英德西希同卷、繁体译卷和招募复验 | 2026-12-20 |
 | [TISS 英美科学家诚信题对](wiki/sources/tiss-integrity-uk-us-20261220.md) | 英语同卷与同人统计 | 诚实与合乎道德、美国前测溯源、英美差区间 | 2026-12-20 |
 | [十国科学家情景的诚实与责任](wiki/sources/scientist-scenario-integrity-20261220.md) | 原始情景实验 | 四档同答、共同情景和实际施测语言缺口 | 2026-12-20 |

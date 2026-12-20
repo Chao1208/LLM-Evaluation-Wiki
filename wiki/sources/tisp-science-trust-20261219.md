@@ -71,6 +71,12 @@ ModelBorders 核对了英语母本、中国问卷与三份美国问卷。中国�
 
 [TISS 英美英语同卷](tiss-integrity-uk-us-20261220.md)问是否应当相信科学家诚实与合乎道德。同人净胜的英减美为 +1.23 点，区间覆盖零。[十国科学家情景研究](scientist-scenario-integrity-20261220.md)问具体虚构科学家的诚实和责任。后者归于善意，部分跨地结果缺实际施测语言确认。两项均提供独立受访者和同人序数比较。
 
+## 同一受访者的锚题使用配平
+
+2026-12-20 23:08
+
+六道科学家公共参与和八道科学与社会各自统计 1 或 5 的合计频率及第 3 档频率。只在完全作答锚题和原 11 题的个体中，取两地有足够人数和有效人数的单元共同分布。原权下，全美减中国的胜任减聪明同人净胜差为 +30.63 点，按两题块配平后为 +34.34、+30.92 点。两套锚题在原权、截断及等权下，MiniCPM5 逐题五档扣除均分方向后六次居首。完整五档第 1 至第 9。Phi-4 未复现。科学与社会分半一侧覆盖不足。锚题本身研究科学的社会角色，配平无法鉴别内容与心理风格。见 ModelBorders 的 `openspec/changes/cultural-tisp-response-style-standardization/reproduction.md` 和 [[liu-2017-extreme-response-style|测量等值性研究]]。
+
 ## 相关页面
 
 - [[wellcome-global-monitor-science-trust-20261219|Wellcome 科学家信任题]]
