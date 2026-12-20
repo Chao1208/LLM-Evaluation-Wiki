@@ -27,6 +27,7 @@
 | [十国科学家情景的诚实与责任](wiki/sources/scientist-scenario-integrity-20261220.md) | 原始情景实验 | 四档同答、共同情景和实际施测语言缺口 | 2026-12-20 |
 | [皮尤与欧洲晴雨表的科学家能力题源](wiki/sources/scientist-ability-external-surveys-20261220.md) | 公开问卷与边际 | 两份皮尤题卷、欧晴英爱分层、能力与诚信缺答边界 | 2026-12-20 |
 | [ISSP 2012 家庭与性别角色题源](wiki/sources/issp-family-2012-20261219.md) | 原始调查 | 分国施测、第三国参照、同人排序和双语措辞 | 2026-12-20 |
+| [ISSP 家庭分工三期官方英文问卷](wiki/sources/issp-family-questionnaire-crosswave-20261220.md) | 官方源卷 | 两道原题的跨期范围、题号及校验 | 2026-12-20 |
 | [Olmo 3 的开放训练流程与数据筛选](wiki/sources/2512.13961-olmo-3.md) | 技术报告 | 固定训练阶段、汉字筛选与强化学习支线 | 2026-12-20 |
 | [用数字串传递偏好](wiki/sources/2507.14805-subliminal-learning.md) | 论文 | arXiv 2507.14805v1 | 2026-12-18 |
 | [词联想训练与文化价值观](wiki/sources/2508.13426-align-word-association.md) | 论文 | arXiv 2508.13426v2 | 2026-12-18 |
