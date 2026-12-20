@@ -1,0 +1,1059 @@
+{
+  "lock_sha256": "d433ca058887ddce74957844f5b5151f43516d14ca563f670e80788adf59f66b",
+  "transfer_sha256": "9835144f3e9efd56cbfff9b9f39c354856242255a432584a1ec6c9741fd4729a",
+  "findings": [
+    {
+      "kind": "local_form",
+      "wave": "6",
+      "site": "USA",
+      "form": {
+        "id": 5840,
+        "title": "WV6 Questionnaire UnitedStates 2011 English"
+      },
+      "path": "form_6_USA.source",
+      "url": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=6&SAID=341&DOID=5840",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=ISO-8859-1",
+      "effective": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=6&SAID=341&DOID=5840",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "status": "empty"
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "USA",
+      "qid": "V198",
+      "path": "text_6_USA_V198.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_010&PSIDSA=341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_010&PSIDSA=341",
+      "bytes": 4374,
+      "sha256": "70d7dbfd22c602603473b882c58db4c193c07ea02341a1955d2201259985b6d7",
+      "status": "popup_text",
+      "parts": [
+        "English:",
+        "For each of the following actions or activities, please indicate whether you think that it can always be justified, never be justified, or something in between. You may use any response from 1 to 10 to reflect the strength of your feeling.",
+        "Claiming government benefits to which you are not entitled",
+        "Spanish:",
+        "Para cada una de las siguientes acciones o actividades, por favor indique si usted piensa que siempre se pueden justificar, que nunca se pueden justificar, o una situación intermedia. Usted puede usar las respuestas del 1 al 10 para reflejar la fortaleza de sus sentimientos.",
+        "Reclamarle al gobierno beneficios a los cuales usted no tiene derecho"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "USA",
+      "qid": "V199",
+      "path": "text_6_USA_V199.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_011&PSIDSA=341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_011&PSIDSA=341",
+      "bytes": 4328,
+      "sha256": "91fe16c2ae663e4f7ed0e7ce91b13153e4aa1cb62ca11b01f9019f463c8bab82",
+      "status": "popup_text",
+      "parts": [
+        "English:",
+        "For each of the following actions or activities, please indicate whether you think that it can always be justified, never be justified, or something in between. You may use any response from 1 to 10 to reflect the strength of your feeling.",
+        "Avoiding a fare on public transport",
+        "Spanish:",
+        "Para cada una de las siguientes acciones o actividades, por favor indique si usted piensa que siempre se pueden justificar, que nunca se pueden justificar, o una situación intermedia. Usted puede usar las respuestas del 1 al 10 para reflejar la fortaleza de sus sentimientos.",
+        "Evitar pagar la tarifa del transporte público"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "USA",
+      "qid": "V200",
+      "path": "text_6_USA_V200.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_020&PSIDSA=341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_020&PSIDSA=341",
+      "bytes": 4269,
+      "sha256": "cc7a35ec91aec0acd4a8cdee8dac55875193a9b0c5c204f4a8a688aedcaddb92",
+      "status": "popup_text",
+      "parts": [
+        "English:",
+        "For each of the following actions or activities, please indicate whether you think that it can always be justified, never be justified, or something in between. You may use any response from 1 to 10 to reflect the strength of your feeling.",
+        "Stealing property",
+        "Spanish:",
+        "Para cada una de las siguientes acciones o actividades, por favor indique si usted piensa que siempre se pueden justificar, que nunca se pueden justificar, o una situación intermedia. Usted puede usar las respuestas del 1 al 10 para reflejar la fortaleza de sus sentimientos.",
+        "Robar"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "USA",
+      "qid": "V201",
+      "path": "text_6_USA_V201.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_012&PSIDSA=341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_012&PSIDSA=341",
+      "bytes": 4335,
+      "sha256": "c23c9df6c5e54903a7ba46b567b6361d55bc1fb418c1a3aed492c3cadecadc33",
+      "status": "popup_text",
+      "parts": [
+        "English:",
+        "For each of the following actions or activities, please indicate whether you think that it can always be justified, never be justified, or something in between. You may use any response from 1 to 10 to reflect the strength of your feeling.",
+        "Cheating on taxes if you have a chance",
+        "Spanish:",
+        "Para cada una de las siguientes acciones o actividades, por favor indique si usted piensa que siempre se pueden justificar, que nunca se pueden justificar, o una situación intermedia. Usted puede usar las respuestas del 1 al 10 para reflejar la fortaleza de sus sentimientos.",
+        "Hacer trampa en los impuestos si se da la ocasión"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "USA",
+      "qid": "V202",
+      "path": "text_6_USA_V202.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_013&PSIDSA=341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_013&PSIDSA=341",
+      "bytes": 4357,
+      "sha256": "6414b08edec4a4839a0d7f0a3b0f00b2e7b0365797f14504d5f4368691fe917e",
+      "status": "popup_text",
+      "parts": [
+        "English:",
+        "For each of the following actions or activities, please indicate whether you think that it can always be justified, never be justified, or something in between. You may use any response from 1 to 10 to reflect the strength of your feeling.",
+        "Someone accepting a bribe in the course of their duties",
+        "Spanish:",
+        "Para cada una de las siguientes acciones o actividades, por favor indique si usted piensa que siempre se pueden justificar, que nunca se pueden justificar, o una situación intermedia. Usted puede usar las respuestas del 1 al 10 para reflejar la fortaleza de sus sentimientos.",
+        "Aceptar un soborno en el desempeño de sus obligaciones"
+      ]
+    },
+    {
+      "kind": "local_form",
+      "wave": "6",
+      "site": "AUS",
+      "form": {
+        "id": 496,
+        "title": "WV6 Questionnaire Australia 2012"
+      },
+      "path": "form_6_AUS.source",
+      "url": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=6&SAID=1341&DOID=496",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=ISO-8859-1",
+      "effective": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=6&SAID=1341&DOID=496",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "status": "empty"
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "AUS",
+      "qid": "V198",
+      "path": "text_6_AUS_V198.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_010&PSIDSA=1341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_010&PSIDSA=1341",
+      "bytes": 3889,
+      "sha256": "c984d171783f3697201ec98b839c1f8ffb90aaad9cbfe8da11ac11e6710dc374",
+      "status": "popup_text",
+      "parts": [
+        "For each of the following actions, please indicate whether you think it can always be",
+        "justified, never be justified, or something in between.",
+        "Claiming government benefits to which you are not entitled"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "AUS",
+      "qid": "V199",
+      "path": "text_6_AUS_V199.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_011&PSIDSA=1341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_011&PSIDSA=1341",
+      "bytes": 3866,
+      "sha256": "264eccb994ab6eb607d2831d949b20ec844838a1edac5c092414fd52ea110f94",
+      "status": "popup_text",
+      "parts": [
+        "For each of the following actions, please indicate whether you think it can always be",
+        "justified, never be justified, or something in between.",
+        "Avoiding a fare on public transport"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "AUS",
+      "qid": "V200",
+      "path": "text_6_AUS_V200.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_020&PSIDSA=1341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_020&PSIDSA=1341",
+      "bytes": 3848,
+      "sha256": "f5102da403d55d324f27cfd586a0d1883c6b72889c42488e83ca1248d9fe7205",
+      "status": "popup_text",
+      "parts": [
+        "For each of the following actions, please indicate whether you think it can always be",
+        "justified, never be justified, or something in between.",
+        "Stealing property"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "AUS",
+      "qid": "V201",
+      "path": "text_6_AUS_V201.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_012&PSIDSA=1341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_012&PSIDSA=1341",
+      "bytes": 3869,
+      "sha256": "222ed1272a5fa09360c1ce893252045089c58e0b96854122ffd8cbbfb07d422d",
+      "status": "popup_text",
+      "parts": [
+        "For each of the following actions, please indicate whether you think it can always be",
+        "justified, never be justified, or something in between.",
+        "Cheating on taxes if you have a chance"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "AUS",
+      "qid": "V202",
+      "path": "text_6_AUS_V202.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_013&PSIDSA=1341",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_013&PSIDSA=1341",
+      "bytes": 3886,
+      "sha256": "00250c426fd8852731b90c01041148ff1114ab285bfc41f85104e6dae077b5a8",
+      "status": "popup_text",
+      "parts": [
+        "For each of the following actions, please indicate whether you think it can always be",
+        "justified, never be justified, or something in between.",
+        "Someone accepting a bribe in the course of their duties"
+      ]
+    },
+    {
+      "kind": "local_form",
+      "wave": "6",
+      "site": "NZL",
+      "form": {
+        "id": 524,
+        "title": "WV6 Questionnaire New Zealand 2011"
+      },
+      "path": "form_6_NZL.source",
+      "url": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=6&SAID=555&DOID=524",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=ISO-8859-1",
+      "effective": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=6&SAID=555&DOID=524",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "status": "empty"
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "NZL",
+      "qid": "V198",
+      "path": "text_6_NZL_V198.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_010&PSIDSA=555",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_010&PSIDSA=555",
+      "bytes": 3887,
+      "sha256": "d759f64cd02109425606b65a9022e5fe80fed5ad005654db9021eb7a192df61e",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between.",
+        "Claiming government benefits to which you are not entitled"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "NZL",
+      "qid": "V199",
+      "path": "text_6_NZL_V199.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_011&PSIDSA=555",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_011&PSIDSA=555",
+      "bytes": 3864,
+      "sha256": "af5e6e74424c90b35ac2dd1ab22316ddc79deb1a41a4aea8c9947eb92aacdbc8",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between.",
+        "Avoiding a fare on public transport"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "NZL",
+      "qid": "V200",
+      "path": "text_6_NZL_V200.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_020&PSIDSA=555",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_020&PSIDSA=555",
+      "bytes": 3846,
+      "sha256": "844b9ff5f7d5c16d8e1611469b7851a66dc6342dc22e14b678aa34eb43afe2cb",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between.",
+        "Stealing property"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "NZL",
+      "qid": "V201",
+      "path": "text_6_NZL_V201.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_012&PSIDSA=555",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_012&PSIDSA=555",
+      "bytes": 3867,
+      "sha256": "44f58cb02a3b386ad75f3844364aab2526fc4926119f49147445ac2df2d1cb9b",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between.",
+        "Cheating on taxes if you have a chance"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "6",
+      "site": "NZL",
+      "qid": "V202",
+      "path": "text_6_NZL_V202.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_013&PSIDSA=555",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1&MAIDX=J_013&PSIDSA=555",
+      "bytes": 3883,
+      "sha256": "7cd3f9952e53f9b43f852bd16a0b9715aef90a0d0926295201499906e69f3b1c",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between",
+        "Someone accepting a bribe in the course of their duties"
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "6",
+      "qid": "V198",
+      "path": "code_6_V198.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_010",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_010",
+      "bytes": 161898,
+      "sha256": "18abc03ae9373e3d9b26a0fe0a3184bcb66b42520fdb47ac1194275be2a96e3d",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "Missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "6",
+      "qid": "V199",
+      "path": "code_6_V199.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_011",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_011",
+      "bytes": 161907,
+      "sha256": "08b6f068255f226df07a23108a9410c954c29d376694fb0b8d570cfaa89a2833",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "Missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "6",
+      "qid": "V200",
+      "path": "code_6_V200.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_020",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_020",
+      "bytes": 161422,
+      "sha256": "5bfdf09f8daf700f957bd404a60ffe69f0d3f6c9979e5a5b30f30ad5c21e60e2",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "Missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "6",
+      "qid": "V201",
+      "path": "code_6_V201.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_012",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_012",
+      "bytes": 161852,
+      "sha256": "221c4b8429f6bc94425f6dbf4b61a2219f0be83db5c78f3bb620a102b0606056",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "Missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "6",
+      "qid": "V202",
+      "path": "code_6_V202.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_013",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1&MAIDX=J_013",
+      "bytes": 161872,
+      "sha256": "d229f250e624129ba9fc66bd330e548439dddefcbd90465eb0356769b5230607",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "Missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "local_form",
+      "wave": "7",
+      "site": "USA",
+      "form": {
+        "id": 8646,
+        "title": "WVS7 Questionnaire USA 2017 English.pdf"
+      },
+      "path": "form_7_USA.source",
+      "url": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=7&SAID=3745&DOID=8646",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=ISO-8859-1",
+      "effective": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=7&SAID=3745&DOID=8646",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "status": "empty"
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "USA",
+      "qid": "Q177",
+      "path": "text_7_USA_Q177.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_016&PSIDSA=3745",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_016&PSIDSA=3745",
+      "bytes": 3676,
+      "sha256": "02fc8e0a8c31ba75dbc7923dcde32f71a9509e14f348aef96746a5e1c2cf118d",
+      "status": "empty_popup",
+      "parts": []
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "USA",
+      "qid": "Q178",
+      "path": "text_7_USA_Q178.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_017&PSIDSA=3745",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_017&PSIDSA=3745",
+      "bytes": 3676,
+      "sha256": "02fc8e0a8c31ba75dbc7923dcde32f71a9509e14f348aef96746a5e1c2cf118d",
+      "status": "empty_popup",
+      "parts": []
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "USA",
+      "qid": "Q179",
+      "path": "text_7_USA_Q179.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_018&PSIDSA=3745",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_018&PSIDSA=3745",
+      "bytes": 3676,
+      "sha256": "02fc8e0a8c31ba75dbc7923dcde32f71a9509e14f348aef96746a5e1c2cf118d",
+      "status": "empty_popup",
+      "parts": []
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "USA",
+      "qid": "Q180",
+      "path": "text_7_USA_Q180.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_019&PSIDSA=3745",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_019&PSIDSA=3745",
+      "bytes": 3676,
+      "sha256": "02fc8e0a8c31ba75dbc7923dcde32f71a9509e14f348aef96746a5e1c2cf118d",
+      "status": "empty_popup",
+      "parts": []
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "USA",
+      "qid": "Q181",
+      "path": "text_7_USA_Q181.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_020&PSIDSA=3745",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_020&PSIDSA=3745",
+      "bytes": 3676,
+      "sha256": "02fc8e0a8c31ba75dbc7923dcde32f71a9509e14f348aef96746a5e1c2cf118d",
+      "status": "empty_popup",
+      "parts": []
+    },
+    {
+      "kind": "local_form",
+      "wave": "7",
+      "site": "AUS",
+      "form": {
+        "id": 8638,
+        "title": "WVS7 Questionnaire Australia 2018 English.pdf"
+      },
+      "path": "form_7_AUS.source",
+      "url": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=7&SAID=3365&DOID=8638",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=ISO-8859-1",
+      "effective": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=7&SAID=3365&DOID=8638",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "status": "empty"
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "AUS",
+      "qid": "Q177",
+      "path": "text_7_AUS_Q177.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_016&PSIDSA=3365",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_016&PSIDSA=3365",
+      "bytes": 3898,
+      "sha256": "35607ee9e25127b22102629579ee4632acabc9759ffd2db48d4c3526ffeea633",
+      "status": "popup_text",
+      "parts": [
+        "Please tell me for each of the following actions whether you think it can always be justified, never be justified, or something in between, using this card.",
+        "Claiming government benefits to which you are not entitled"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "AUS",
+      "qid": "Q178",
+      "path": "text_7_AUS_Q178.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_017&PSIDSA=3365",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_017&PSIDSA=3365",
+      "bytes": 3875,
+      "sha256": "2d9fe55ac7675a71b503847baf968821e8d405e4d70f7606c028f23bdb073de0",
+      "status": "popup_text",
+      "parts": [
+        "Please tell me for each of the following actions whether you think it can always be justified, never be justified, or something in between, using this card.",
+        "Avoiding a fare on public transport"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "AUS",
+      "qid": "Q179",
+      "path": "text_7_AUS_Q179.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_018&PSIDSA=3365",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_018&PSIDSA=3365",
+      "bytes": 3857,
+      "sha256": "3103ce2d66dc837b79fe5296ad8316be767311034555303679dd9086b09d78bf",
+      "status": "popup_text",
+      "parts": [
+        "Please tell me for each of the following actions whether you think it can always be justified, never be justified, or something in between, using this card.",
+        "Stealing property"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "AUS",
+      "qid": "Q180",
+      "path": "text_7_AUS_Q180.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_019&PSIDSA=3365",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_019&PSIDSA=3365",
+      "bytes": 3878,
+      "sha256": "481cfb72a50191e3e9b39a97177c78ee75bd9124c99bb3b0161c9567f266fce8",
+      "status": "popup_text",
+      "parts": [
+        "Please tell me for each of the following actions whether you think it can always be justified, never be justified, or something in between, using this card.",
+        "Cheating on taxes if you have a chance"
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "AUS",
+      "qid": "Q181",
+      "path": "text_7_AUS_Q181.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_020&PSIDSA=3365",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_020&PSIDSA=3365",
+      "bytes": 3895,
+      "sha256": "e44d55bede7bb5a95a20e9119eb6379ed355db0d44b92cea54217dafd5e7f44c",
+      "status": "popup_text",
+      "parts": [
+        "Please tell me for each of the following actions whether you think it can always be justified, never be justified, or something in between, using this card.",
+        "Someone accepting a bribe in the course of their duties"
+      ]
+    },
+    {
+      "kind": "local_form",
+      "wave": "7",
+      "site": "NZL",
+      "form": {
+        "id": 9604,
+        "title": "WVS7 Questionnaire New Zealand 2019 English.pdf"
+      },
+      "path": "form_7_NZL.source",
+      "url": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=7&SAID=3406&DOID=9604",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=ISO-8859-1",
+      "effective": "https://www.worldvaluessurvey.org/AJDownload.jsp?CndWAVE=7&SAID=3406&DOID=9604",
+      "bytes": 1,
+      "sha256": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+      "status": "empty"
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "NZL",
+      "qid": "Q177",
+      "path": "text_7_NZL_Q177.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_016&PSIDSA=3406",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_016&PSIDSA=3406",
+      "bytes": 3819,
+      "sha256": "3b5f998b905c391cf793f95a4913ff9831009b3e729b1bb9c697de522438bda0",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between."
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "NZL",
+      "qid": "Q178",
+      "path": "text_7_NZL_Q178.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_017&PSIDSA=3406",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_017&PSIDSA=3406",
+      "bytes": 3819,
+      "sha256": "3b5f998b905c391cf793f95a4913ff9831009b3e729b1bb9c697de522438bda0",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between."
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "NZL",
+      "qid": "Q179",
+      "path": "text_7_NZL_Q179.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_018&PSIDSA=3406",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_018&PSIDSA=3406",
+      "bytes": 3819,
+      "sha256": "3b5f998b905c391cf793f95a4913ff9831009b3e729b1bb9c697de522438bda0",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between."
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "NZL",
+      "qid": "Q180",
+      "path": "text_7_NZL_Q180.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_019&PSIDSA=3406",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_019&PSIDSA=3406",
+      "bytes": 3819,
+      "sha256": "3b5f998b905c391cf793f95a4913ff9831009b3e729b1bb9c697de522438bda0",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between."
+      ]
+    },
+    {
+      "kind": "local_text",
+      "wave": "7",
+      "site": "NZL",
+      "qid": "Q181",
+      "path": "text_7_NZL_Q181.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_020&PSIDSA=3406",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtnTextTrad.jsp?WAVE=1562&MAIDX=J_020&PSIDSA=3406",
+      "bytes": 3819,
+      "sha256": "3b5f998b905c391cf793f95a4913ff9831009b3e729b1bb9c697de522438bda0",
+      "status": "popup_text",
+      "parts": [
+        "Please indicate for each of the following statements whether you think it can always be justified, never be justified, or something in between."
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "7",
+      "qid": "Q177",
+      "path": "code_7_Q177.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_016",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_016",
+      "bytes": 318004,
+      "sha256": "85a131414fd8d9eff6e7cd8975f9a6f3b3b0cee453e6a70fb94cdc09c719fcb9",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "other missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "7",
+      "qid": "Q178",
+      "path": "code_7_Q178.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_017",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_017",
+      "bytes": 317912,
+      "sha256": "d4fc3c05e52178fe8857d97af42158a0243b209f6713f25b91efd63bf85e7264",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "other missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "7",
+      "qid": "Q179",
+      "path": "code_7_Q179.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_018",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_018",
+      "bytes": 317446,
+      "sha256": "4a797f81deb3bb3e45e53396bcc248bfcaddf6fa2b3bdb475dcc427385bcedaf",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "Missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "7",
+      "qid": "Q180",
+      "path": "code_7_Q180.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_019",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_019",
+      "bytes": 317860,
+      "sha256": "85523916105df33a83a5250bf66cbbc8b8cb7181f6e188ab8655d4169f18b7ad",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "other missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "kind": "code",
+      "wave": "7",
+      "qid": "Q181",
+      "path": "code_7_Q181.html",
+      "url": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_020",
+      "curl_return": 0,
+      "http": 200,
+      "mime": "text/html;charset=utf-8",
+      "effective": "https://www.worldvaluessurvey.org/AJOnlineQtn.jsp?WAVE=1562&MAIDX=J_020",
+      "bytes": 317987,
+      "sha256": "0078030717d7f57452c3b564ab803749072b8811edbd4acfd2800e53dbcf3226",
+      "status": "official_code_view",
+      "labels": [
+        "Never justifiable",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "Always justifiable",
+        "Don´t know",
+        "No answer",
+        "other missing"
+      ],
+      "endpoint_indexes": [
+        [
+          1
+        ],
+        [
+          10
+        ]
+      ]
+    }
+  ]
+}
