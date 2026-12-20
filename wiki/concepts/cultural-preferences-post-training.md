@@ -59,3 +59,5 @@ sources: ["2507.14805-subliminal-learning.pdf", "2508.13426-align-word-associati
 已登记 [[world-values-survey-crosswave-20261219|WVS 两波原表]]、[[wellcome-global-monitor-science-trust-20261219|Wellcome 科学家信任]] 与 [[tisp-science-trust-20261219|TISP 四维科学家信任问卷]]。WVS 的肖像题可作整族留出，Wellcome 两题的最高档在人类中换向，旧适配器未复现。TISP 的各维度可作为同一问卷内的新题，须区分整体选档偏好与逐题方向。
 
 [[scientist-ability-external-surveys-20261220|皮尤与欧洲晴雨表的能力题源]]登记了可继续核查的五档学术能力近邻。欧晴的同人二档还给出了 2021 英爱智力相对沟通评价的发布边际差，2024 缺答后方向未界定。实际语言词句与两波招募方式单列。 2021 的差在年龄和性别分别配平后维持，2024 仍跨零。最新分国 C 卷证实 2024 英国含北爱尔兰，访问方式的 24 人差额仍待核实。
+
+[TISS 英美同人诚信](../sources/tiss-integrity-uk-us-20261220.md)提供英语同卷的独立五档参照，同人净胜的英美点差跨零。[十国情景的诚实与责任](../sources/scientist-scenario-integrity-20261220.md)能够固定人物情景并分别检查随机条件，同语同词句的主比较仍缺证。若用其评估模型，须分别保留题义、受访者共同作答和题干及答档变体。

@@ -43,6 +43,8 @@ Younger-Khan、Weidmann 与 Oswald 的十国同服务商调查在 2023 年纳入
 
 25 份公开原件的出版地址和摘要在 `raw/report/scientist-ability-external-20261220.json`。原件按项目目录留本机。配对统计和题源报告在 ModelBorders 的 `project/experiment_reports/2026-12-20_英爱科学家智力与沟通特征的两波对照_v1.0.html` 与 `project/survey_reports/2026-12-20_皮尤与欧洲晴雨表的科学家能力题源_v1.0.html`。
 
+该情景的完整分母、共同编码条件与实际语言缺口另见[十国科学家情景的诚实与责任](scientist-scenario-integrity-20261220.md)。[TISS 英美英语同卷](tiss-integrity-uk-us-20261220.md)提供诚实与合乎道德的正向五档。这两份资料可与欧晴二档和皮尤的行为描述分开比较。
+
 ## 相关资料
 
 - [[tisp-science-trust-20261219|TISP 科学家信任量表]]

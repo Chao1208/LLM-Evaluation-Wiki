@@ -67,6 +67,10 @@ ModelBorders 核对了英语母本、中国问卷与三份美国问卷。中国�
 
 报告为 ModelBorders 的 `project/experiment_reports/2026-12-20_德瑞同卷的逐人诚信排序_v1.0.html`，复跑在 `openspec/changes/cultural-tisp-german-integrity-order/reproduction.md`。附近独立调查见 [[scientist-ability-external-surveys-20261220|欧洲晴雨表诚信题源]]，其题义和档位不可直接等同。
 
+## 两项独立的科学家诚信参照
+
+[TISS 英美英语同卷](tiss-integrity-uk-us-20261220.md)问是否应当相信科学家诚实与合乎道德。同人净胜的英减美为 +1.23 点，区间覆盖零。[十国科学家情景研究](scientist-scenario-integrity-20261220.md)问具体虚构科学家的诚实和责任。后者归于善意，部分跨地结果缺实际施测语言确认。两项均提供独立受访者和同人序数比较。
+
 ## 相关页面
 
 - [[wellcome-global-monitor-science-trust-20261219|Wellcome 科学家信任题]]

@@ -1,0 +1,101 @@
+{
+  "time": "2026-12-20 09:23",
+  "publication_scope": "此处只归档公开出处、固定文件摘要和项目聚合入口。两项研究的逐人原档、可识别字段、阅览参数不进入知识库。",
+  "scenario": {
+    "primary_doi": "10.1057/s41599-024-03909-2",
+    "public_archive": "OSF 9djwp",
+    "license_reported": "CC BY 4.0",
+    "modelborders_revision": "a34f866",
+    "modelborders_source_manifest": "dataset/collect/cultural_posttraining/scientist_scenario_integrity_sources.json",
+    "modelborders_report": "project/experiment_reports/2026-12-20_十国科学家情景的诚实与责任净胜_v1.0.html",
+    "modelborders_reproduction": "openspec/changes/cultural-scientist-scenario-integrity/reproduction.md",
+    "source_files": [
+      {
+        "kind": "survey",
+        "filename": "fulldata.csv",
+        "bytes": 6351535,
+        "sha256": "08921f5ee5a396f7eeb76a7dbb832e8ef0fe9f7b0ea5db7866db8822c5cadadc"
+      },
+      {
+        "kind": "codebook",
+        "filename": "codebook.xlsx",
+        "bytes": 15429,
+        "sha256": "dd3c4abf70decc1d2627be1548f48d8d083dbc3cb6c428d65e8109433a2a275b"
+      },
+      {
+        "kind": "primary",
+        "filename": "conjoint.pdf",
+        "bytes": 759467,
+        "sha256": "ca3ef37f721a816a079baaafd890f46f79c475ec23f2bfce697c1ee35bc33cfc"
+      },
+      {
+        "kind": "supplement",
+        "filename": "supplement.pdf",
+        "bytes": 463046,
+        "sha256": "134ea39a035290d5d7de67daae2c3b2b885fbf0eddc414e6c76e0c39845b4f71"
+      },
+      {
+        "kind": "preregistration",
+        "filename": "preregistration.pdf",
+        "bytes": 172345,
+        "sha256": "9035eac0bfdcaf00e933855e1f25d58528ac189183a01cc19a9f96778db452ff"
+      },
+      {
+        "kind": "published_model_script",
+        "filename": "2_models_coefplots.R",
+        "bytes": 21806,
+        "sha256": "55ed7e2fd16e0a95be63b1ad24d3fd6584888597c10b2b1a09371ea13b994d78"
+      },
+      {
+        "kind": "published_descriptives_script",
+        "filename": "1_descriptives.R",
+        "bytes": 7290,
+        "sha256": "1d32c0bc24a0f42435d80ff2179ee8482a0317b1970f287501ab36b57fcd3a03"
+      }
+    ]
+  },
+  "tiss": {
+    "replication_doi": "10.1098/rsos.231228",
+    "original_uk_doi": "10.1177/13591053231161891",
+    "original_us_doi": "10.2196/32425",
+    "osf_record": "bce9r",
+    "us_biostudies": "S-EPMC8519341",
+    "license_note": "复现文章以 CC BY 4.0 发布。其逐人数据由论文公布的作者阅览入口提供，OSF 项目未登记再分发许可。",
+    "modelborders_revision": "6e11d98",
+    "modelborders_source_manifest": "openspec/changes/cultural-tiss-integrity-holdout/source-inputs.json",
+    "modelborders_report": "project/experiment_reports/2026-12-20_英美科学家诚信题对的独立同人复验_v1.0.html",
+    "modelborders_reproduction": "openspec/changes/cultural-tiss-integrity-holdout/reproduction.md",
+    "source_files": [
+      {
+        "kind": "responses",
+        "filename": "TISSData_AllSamples.csv",
+        "bytes": 137028,
+        "sha256": "0a88b67c92def93f9855c30921dd3b79190fe87fcb7354b7ffe4b2292256a45c"
+      },
+      {
+        "kind": "codebook",
+        "filename": "TrustinScience_21_CodeBook_final.xlsx",
+        "bytes": 10061,
+        "sha256": "0172cd4f7ca9259a86ffcb804529bbc45bf93f77da11e4f0f803e6efd29db19c"
+      },
+      {
+        "kind": "supplement",
+        "filename": "SupMatWolffetal.pdf",
+        "bytes": 309376,
+        "sha256": "dddc81363342332d4cbf7b5b1228c02ffe200f58ff284bd74f828f0741de7db0"
+      },
+      {
+        "kind": "trial_code",
+        "filename": "jmir_v23i10e32425_app1.docx",
+        "bytes": 35070,
+        "sha256": "46d60afcc7bde723da49f522906ba7d79db6dce30f41547c4f1ee48b20a43aa8"
+      },
+      {
+        "kind": "trial_data",
+        "filename": "jmir_v23i10e32425_app2.zip",
+        "bytes": 101738,
+        "sha256": "9a3e831c0fc528ace248dff5b9bc38c17f74f47abf224370f7f2b8507858814d"
+      }
+    ]
+  }
+}
