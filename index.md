@@ -271,6 +271,8 @@
 
 ## ModelBorders 项目资料
 
+- 2026-12-21 [地区默认值来源与复算](wiki/sources/cldr-49-0-0.md)、[Unicode CLDR 数据](wiki/entities/unicode-cldr.md)和[多地区共用一套格式时如何评估](wiki/concepts/locale-defaults.md)。241 个地区共有 13 种完整组合。
+
 - 2026-12-20 [[modelborders-olmo-tisp-population-20261220|Olmo 3 固定隐层读出的多调查地对照]]。六个本地与十二个迁移读出，52 个调查地和固定美中外部参照。
 
 - 2026-12-18 [文化偏好与后训练](wiki/concepts/cultural-preferences-post-training.md) 汇总直接微调、隐性迁移与隐层干预的证据。

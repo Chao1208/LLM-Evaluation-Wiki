@@ -306,3 +306,9 @@
 归档官方变量页与分国文本收据，记录两波美澳五题高段差及两段模型回执的限制。
 
 2026-12-21 03:05
+
+## [2026-12-21] ingest | Unicode CLDR 地区默认值
+
+登记 [CLDR 49 来源](wiki/sources/cldr-49-0-0.md)和[数据集](wiki/entities/unicode-cldr.md)。[五项默认值的同组比较](wiki/concepts/locale-defaults.md)说明为何 134 地共享一组结果。原件在 raw/report/cldr-49-0-0/。同版 XML 核对地区项，数字格式另按 657 个语言或语言地区条目记载。
+
+2026-12-21 13:51
