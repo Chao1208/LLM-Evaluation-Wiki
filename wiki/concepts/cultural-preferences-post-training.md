@@ -25,6 +25,8 @@ sources: ["2507.14805-subliminal-learning.pdf", "2508.13426-align-word-associati
 
 ## 相关页面
 
+- [群体观点分布对齐与测量](population-opinion-alignment.md)
+
 - [[modelborders-olmo-tisp-population-20261220|Olmo 3 固定读出的 52 地对照]]。偏好优化与最终指令间的固定读出在美中参照下同向，删能力题族后转负。固定预测与各对重拟合的排序口径分开保留。
 
 - [用数字串传递偏好](../sources/2507.14805-subliminal-learning.md)
@@ -52,7 +54,7 @@ sources: ["2507.14805-subliminal-learning.pdf", "2508.13426-align-word-associati
 - [Anthropic 的隐性学习研究介绍](../sources/anthropic-subliminal-learning-20250722.md)
 - [国家媒体与模型回答](../sources/waight-state-media-control-20260513.md)
 - [模型所属地区、语言与政治评价](../sources/buyl-creator-ideology-20260107.md)
-- [GlobalOpinionQA 评测基准](../benchmarks/globalopinionqa.md)
+- GlobalOpinionQA 评测基准（本知识库尚无独立基准页）。
 
 ## 独立调查与同一问卷内的新题
 

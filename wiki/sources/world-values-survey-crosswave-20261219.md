@@ -22,7 +22,7 @@ sources: [wvs-crosswave-audit-20261219.json, wvs-harvard-20261219.json]
 ## 相关页面
 
 - [WVS 分国原始目录记录](world-values-survey-national-catalog-20261219.md)
-- [GlobalOpinionQA 评测基准](../benchmarks/globalopinionqa.md)
+- GlobalOpinionQA 评测基准（本知识库尚无独立基准页）。
 - [文化偏好与后训练](../concepts/cultural-preferences-post-training.md)
 
 2026-12-19 04:56

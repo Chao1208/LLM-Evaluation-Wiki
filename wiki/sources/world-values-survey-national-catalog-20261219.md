@@ -24,8 +24,8 @@ WVS 官方公开目录的下载入口在这次核查中返回单个空格，GESI
 
 ## 相关页面
 
-- [ModelBorders 社会两难人类参照的公开数据核查](modelborders-human-reference-sources-20261218.md)
-- [GlobalOpinionQA 数据卡](globalopinionqa-card-cb28804.md)
+- ModelBorders 社会两难人类参照的公开数据核查（当前 Wiki 未见独立摘要页）。
+- GlobalOpinionQA 数据卡（本知识库尚无独立数据卡页）。
 - [文化偏好与后训练](../concepts/cultural-preferences-post-training.md)
 
 2026-12-19 03:46

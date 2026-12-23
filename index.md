@@ -1,19 +1,27 @@
 # LLM Evaluation Wiki 索引
 
-> 最后更新: 2026-12-18 | 总页面数: 220 | 资料摘要页: 171 | 论文语料: manifest 1641 条（真值源）
+> 最后更新: 2026-12-23 | 总页面数: 260 | 资料摘要页: 205 | 论文语料: manifest 1656 条（真值源）
 >
-> **本机磁盘 1347 篇 PDF，全部经 sha256 逐篇核对与 manifest 一致（2026-09-14 核）。** 仍缺 8 篇（见下），
-> 均从未进过 git，只能按 manifest 里的 arXiv url 重下，而本机 arXiv 全域直连被拦（curl exit 35），待网络可用时跑 `scripts/fetch_papers.py`。
-> 从 git 历史恢复 PDF 用 `scripts/restore_from_lfs.py`（LFS 对象仍在远端；manifest 的 `sha256` 即 LFS oid，故恢复结果可逐字校验）。
-> ⚠ **PDF 未补齐时绝不可跑 `scripts/build_manifest.py`**——它按磁盘现状重建并覆盖 manifest，会静默删掉缺失篇的真值记录；
-> 只登记新论文请用 `scripts/register_new_papers.py`（只追加）。
+> **本机论文 PDF 缓存现有 338 份，清单共 1656 条，1318 份尚未下载。** 2026-12-23 复审新增的 12 份 PDF 均与清单 SHA-256 匹配。对本机已有缓存的完整性核验另发现 326 份历史文件与清单摘要不符，均非本轮新增文件，本轮未覆盖或改写这些缓存。新建环境可按 `scripts/fetch_papers.py --stem <stem>` 补取单篇。
 >
-> **重启入口见 [`HANDOFF.md`](HANDOFF.md)**；项目管理骨架见 `openspec/`
-> （6 个 spec = 已验证事实与纪律，1 个 change = 待业务侧决策的提案）。
+> **协作与维护约定见 [`CLAUDE.md`](CLAUDE.md)**。
 
 ## 资料摘要
 | 页面 | 类型 | 摘要 | 日期 |
 |------|------|------|------|
+| [SubPOP：公共意见分布微调](wiki/sources/subpop.md) | 论文 | 不同群体提示与目标人群的 Wasserstein 距离矩阵 | 2026-12-23 |
+| [调查分布对齐基准](wiki/sources/distributional-alignment.md) | 论文 | 比较概率、采样、直接分布和人类基线 | 2026-12-23 |
+| [Distribution Shift Alignment](wiki/sources/distribution-shift-alignment.md) | 论文 | 训练目标直接约束人口背景变化下的分布差异 | 2026-12-23 |
+| [监督式分布对齐](wiki/sources/distributional-supervision.md) | 论文 | 监督回归校准问卷选项概率并按题留出 | 2026-12-23 |
+| [有限人类数据与有效调查模拟](wiki/sources/valid-survey-simulations.md) | 论文 | 区分合成调查响应和总体估计校正 | 2026-12-23 |
+| [RADIUS 调查模拟评测套件](wiki/sources/radius.md) | 论文 | 同时比较选项排序和响应分布 | 2026-12-23 |
+| [What Do LLMs Know About Opinions](wiki/sources/opinions-probe.md) | 论文 | 多人群、多层隐层探针与特征干预 | 2026-12-23 |
+| [Political Compass or Spinning Arrow](wiki/sources/spinning-arrow.md) | 论文 | 输出约束和问卷格式会改变量表结果 | 2026-12-23 |
+| [DICES 数据集原论文](wiki/sources/dices-dataset.md) | 论文 | 区分 DICES-990 人群标注与 DICES-350 细分人群设计 | 2026-12-23 |
+| [Annotation alignment](wiki/sources/annotation-alignment.md) | 论文 | 研究 DICES 安全标注及群体判断任务 | 2026-12-23 |
+| [人口对齐中的混杂因素](wiki/sources/demographic-alignment-confounders.md) | 论文 | 分析冒犯判断与题目、标注过程因素 | 2026-12-23 |
+| [Demo-SafetyBench](wiki/sources/demo-safetybench.md) | 论文 | 用人口条件提示评估安全敏感性 | 2026-12-23 |
+| [偏相关与条件相关](wiki/sources/partial-and-conditional-correlation.md) | 摘要 | 仅保留 DOI 和出版者摘要，未核全文 | 2026-12-23 |
 | [世界价值观调查第六与第七波中美题源核查](wiki/sources/world-values-survey-national-catalog-20261219.md) | 官方目录 | 核对四份分国条目、版本与取得状态 | 2026-12-19 |
 | [WVS 两波中美原表与权重核验](wiki/sources/world-values-survey-crosswave-20261219.md) | 原始调查 | 覆盖、权重、重复题与肖像题 | 2026-12-19 |
 | [世界价值观调查两波的公民参与题](wiki/sources/world-values-survey-civic-participation-20261220.md) | 官方题文及原档 | 社团成员、投票、样本覆盖与历史题重叠 | 2026-12-20 |
@@ -212,6 +220,7 @@
 ## 评测基准
 | 页面 | 领域 | 摘要 | 资料数 |
 |------|------|------|--------|
+| [DICES 对话安全评价数据集](wiki/benchmarks/dices-dataset-diversity-in-conversational-ai-evaluation-for-safety.md) | 对话安全与人口标注 | 990 题美印标注者池和 350 题美国多人口组设计；Q_overall 是整体安全判断 | 1 |
 | [PRBench](wiki/benchmarks/prbench.md) | 法律+金融 | Scale AI，1,100 任务 / 19,356 criteria，专家 IRA 93.9% | 2 |
 | [HealthBench](wiki/benchmarks/healthbench.md) | 医疗 | OpenAI，5,000 对话 / 48,562 criteria，Consensus 机制，后训练主评测台 | 3 |
 | [BigLaw Bench](wiki/benchmarks/biglaw-bench.md) | 法律 | Harvey AI，三层架构 Core+Workflows+Retrieval，正负分 rubric | 2 |
@@ -234,6 +243,7 @@
 ## 概念与方法论
 | 页面 | 摘要 | 资料数 |
 |------|------|--------|
+| [群体观点分布对齐与测量](wiki/concepts/population-opinion-alignment.md) | 区分整体分布、群体差异、总体推断、隐层读出与题面敏感性，列出共同基线和留出要求 | 12 |
 | [Rubric-Based 评测方法论](wiki/concepts/rubric-based-evaluation.md) | 细粒度评分标准替代模糊打分，五大原则、六阶段构建流程、四种指标体系、自动 Rubric 生成前沿、rubric-as-reward、语音模态扩展 | 16 |
 | [LLM-as-Judge](wiki/concepts/llm-as-judge.md) | 用 LLM 作为自动评审者，三种校准方法，一致率基准，评测分解与自适应前沿（DeCE/AdaRubric/UCS），Rubric-RM，误差相关性、rating indeterminacy（2026-08-12 更正为「目标参数不可识别」）与上下文框架攻击，语音 Judge | 17 |
 | [标注噪声与标注流水线质量](wiki/concepts/annotation-noise-and-pipeline-quality.md) | 参考标签自身的噪声：十二个主题簇（标签聚合/两阶段流水线/核验偏差与可识别性/弱监督依赖/judge 误差相关性/PPI 与 active testing/噪声基准/盲验证跨领域先例/锚定效应实测/抽检与验收抽样设计/干预设计买识别力/部分识别与自适应推断），155 篇文献索引 | 27 |
@@ -257,6 +267,7 @@
 ## 分析报告
 | 页面 | 问题 | 日期 |
 |------|------|------|
+| [ModelBorders 研究价值复审：文化与群体差异方向](wiki/researches/modelborders-cultural-alignment-review-20261223.md) | 复核 DICES 指标、六地迁移、隐层与提示候选，因现有结果未通过新颖性和识别门槛而停止当前论文化 | 2026-12-23 |
 | [392 Rubrics 可用性提升分析](wiki/analyses/392-rubric-improvement.md) | 392 评测集 rubrics 的五大改进方向：原子化拆分、模板化、统一评分、校准闭环、能力标签 | 2026-04-09 |
 | [数字人视频重建人工评测量表 v1.0](wiki/analyses/digital-human-eval-rubric-v1.md) | 8+1 维度评分体系（对齐 caption 四层结构）、评分流程 SOP、校准培训、VLM 衔接方案 | 2026-04-16 |
 | [视觉模型训练数据全景研究](wiki/analyses/visual-model-training-data-landscape.md) | VLM/图像生成/视频生成训练数据系统梳理：规模对比、多阶段范式、合成 caption 方法论、配比策略 | 2026-05-06 |
@@ -271,6 +282,8 @@
 | [010 多模型 Judge 融合方法调研](wiki/researches/010-multi-judge-fusion-survey.md) | 融合方法四族全景：A 无模型规则（多数票/平均/**几何中位数** RoPoLL 抗污染）、B 潜变量模型（Dawid-Skene→谱方法→依赖感知 Ising/CARE/FUSE→高阶信息 ISP）、C 交互生成（ChatEval 辩论/meta-judge 面板 +15.55%/辩论自适应停机 NeurIPS 2025）、D 推断纠偏（PPI+gold 层，与前三族正交）。**承重负面结果：瓶颈不在聚合算法在误差相关**——9 judge 有效票数 ≈2.2，oracle 金标签加权也只关 ≤11% Condorcet gap，DS 高相关下反噬（MNLI 输给多数票），最好单 judge 常胜一切聚合；同家族相关仅比跨家族高 +0.047（削弱 PoLL 跨家族论据）。工程顺序：多样性（不同证据通道）> 聚合规则；下游估计走 PPI；上 DS/CARE 前先跑 009 空白 A 诊断。含证据级别三档声明与检索条件 | 2026-08-30 |
 
 ## ModelBorders 项目资料
+- 2026-12-23 [研究价值复审](wiki/researches/modelborders-cultural-alignment-review-20261223.md)结论为停止当前论文写作和新增实验。相关方法近邻已汇入[群体观点分布对齐与测量](wiki/concepts/population-opinion-alignment.md)，DICES 条目见[对话安全评价数据集](wiki/benchmarks/dices-dataset-diversity-in-conversational-ai-evaluation-for-safety.md)。
+
 
 - 2026-12-21 [地区默认值来源与复算](wiki/sources/cldr-49-0-0.md)、[Unicode CLDR 数据](wiki/entities/unicode-cldr.md)和[多地区共用一套格式时如何评估](wiki/concepts/locale-defaults.md)。241 个地区共有 13 种完整组合。
 
