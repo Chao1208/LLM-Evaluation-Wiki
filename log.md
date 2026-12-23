@@ -312,3 +312,9 @@
 登记 [CLDR 49 来源](wiki/sources/cldr-49-0-0.md)和[数据集](wiki/entities/unicode-cldr.md)。[五项默认值的同组比较](wiki/concepts/locale-defaults.md)说明为何 134 地共享一组结果。原件在 raw/report/cldr-49-0-0/。同版 XML 核对地区项，数字格式另按 657 个语言或语言地区条目记载。
 
 2026-12-21 13:51
+
+## [2026-12-23] ingest | WVS 第七波中美移民影响题编码核对
+
+保存官方 WVS 在线目录和七道中美交叉表摘录。Q122、Q123、Q124、Q126、Q127、Q128、Q129 均为移民对本国发展的影响题。以两国同年微数据和 W_WEIGHT 复算类别，厘清实质答案编码从 0 开始，并将七题与 GlobalOpinionQA 的条件比例对齐。
+
+2026-12-23 14:16

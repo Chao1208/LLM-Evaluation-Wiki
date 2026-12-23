@@ -18,6 +18,7 @@
 | [WVS 两波中美原表与权重核验](wiki/sources/world-values-survey-crosswave-20261219.md) | 原始调查 | 覆盖、权重、重复题与肖像题 | 2026-12-19 |
 | [世界价值观调查两波的公民参与题](wiki/sources/world-values-survey-civic-participation-20261220.md) | 官方题文及原档 | 社团成员、投票、样本覆盖与历史题重叠 | 2026-12-20 |
 | [世界价值观调查美澳新公共诚信五题](wiki/sources/world-values-survey-integrity-english-20261221.md) | 官方题文及原档 | 两波十档、当地文本和两段回执的可比性 | 2026-12-21 |
+| [WVS 第七波中美移民影响题编码核对](wiki/sources/world-values-survey-immigration-codes-20261223.md) | 官方在线题目与边际 | 七题题意、0–2 实质编码和中美加权汇总复核 | 2026-12-23 |
 | [世界价值观调查第六波的十个价值观肖像](wiki/sources/world-values-survey-value-portraits-20261220.md) | 官方题文及原档 | 六档肖像、同人排序与翻译 | 2026-12-20 |
 | [特立尼达和多巴哥的英语价值观肖像](wiki/sources/world-values-survey-tto-english-20261220.md) | 官方题文及采样元数据 | 第六波当地题源、日期冲突与同人净胜范围 | 2026-12-20 |
 | [欧洲社会调查同英语价值观题](wiki/sources/european-social-survey-values-20261220.md) | 原始调查 | 两地四波、同人净胜、年龄性别配平、缺答和权重精度校正 | 2026-12-20 |
