@@ -25,7 +25,7 @@ DeepSeek V4 Pro 对 GPT-5.5/5.6 Sol，各抽 10 次，比较两者如何框定�
 
 同厂换代改变结论的个案，支持把版本项放进分解。
 
-相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
+相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

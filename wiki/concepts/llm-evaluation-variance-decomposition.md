@@ -62,8 +62,8 @@ HiBayES（arXiv 2505.05602）、Madaan 2024（种子方差）、Mizrahi 2024（�
 
 ## 项目报告
 
-- ModelBorders `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`（2026-12-24 12:29 版，SHA-256 `0b64ac65516f1394089731fd757abd18e8a4030e4c33db372ddb9c65574ff3e6`）：方向 A 查新，状态 partially_covered，附 D12 采集数据对上述区分点的覆盖盘点。
-- ModelBorders `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`：方向 C 查新，其中“与方向 A 的交叉”一节列出 Nguyen 2026、Schlippe 2026 必须在方向 A 中正面引用。
+- ModelBorders `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`（2026-12-24 12:29 版，SHA-256 `0b64ac65516f1394089731fd757abd18e8a4030e4c33db372ddb9c65574ff3e6`）：方向 A 查新，状态 partially_covered，附 D12 采集数据对上述区分点的覆盖盘点。
+- ModelBorders `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`：方向 C 查新，其中“与方向 A 的交叉”一节列出 Nguyen 2026、Schlippe 2026 必须在方向 A 中正面引用。
 
 ## 相关页面
 

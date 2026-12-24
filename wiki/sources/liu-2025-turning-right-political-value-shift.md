@@ -25,7 +25,7 @@ sources: ["https://doi.org/10.1057/s41599-025-04465-z"]
 
 单厂版本漂移的证据。
 
-相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
+相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

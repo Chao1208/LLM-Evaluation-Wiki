@@ -25,7 +25,7 @@ LLM 的问卷回答在每个议题上偏差强、方差小，偏差方向随议�
 
 社会学侧的测量批评，不复核具体结论。
 
-相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
+相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

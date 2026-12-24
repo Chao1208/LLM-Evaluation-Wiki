@@ -27,7 +27,7 @@ Political Compass or Spinning Arrow? Towards More Meaningful Evaluations for Val
 
 本地文件 `raw/papers/2024_Rottger_Political_Compass_Spinning_Arrow.pdf`，SHA-256 `9ec229b697b897d3cbb00a3ca3f25ac64b90fb8b0fb1d428c6b1b78e6fc7c0ff`。
 
-查新报告：ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`；ModelBorders 的 `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`。
+查新报告：ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`；ModelBorders 的 `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`。
 
 ## 相关页面
 

@@ -58,7 +58,7 @@ sources: ["2024_Dominguez-Olmedo_Questioning_Survey_Responses.pdf", "2025_Khan_R
 
 ## 方向 C 能与不能主张的
 
-查新状态 partially_covered：没有找到“按冻结规则选多篇已发表文化或群体对齐结论、套同一组负对照、报告通过率”的工作，但每个组成部分都有先例。
+查新状态 partially_covered：没有找到“按冻结规则选多篇已发表文化或群体对齐结论、套同一组负对照、报告通过率”的工作，但每个组成部分都有先例。 文化与群体对齐方向之外，Linde 2026（arXiv 2605.19745，仅读摘要）已对 3 篇已发表 CSS 研究做 multiverse 复核，所以“多篇复核”本身不是新体裁。
 
 不得声称：首次引入负对照（Lin 2026）；首次发现对齐度是参照群体的性质（Dominguez-Olmedo 2024）；首次发现国家提示效应等同安慰剂（Mukherjee 2024、Schäfer 2024、Chuyao Wang 2026）；首次用无模型基线推翻已发表 LLM 结论（Panda 2026）。也不能把贡献落在“对齐评测不可靠”这个大故事上，Dominguez-Olmedo §5 与 Nguyen 2026 合起来已经讲过。
 
@@ -70,8 +70,8 @@ WebSearch 全程 503，OpenAlex 429；中文文献（CNKI、万方）未检索�
 
 ## 项目报告
 
-- ModelBorders `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`（2026-12-24 12:30 版，SHA-256 `b67bd5078a67613404f7dfb9ca84a1ce44c762e6defcdf0b749c936549a04459`）：方向 C 查新与审计对象清单。
-- ModelBorders `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`：方向 A 查新，其中“测量效度锚点”一节与本页共用 Dominguez-Olmedo、Röttger、Khan 三篇锚点。
+- ModelBorders `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`（2026-12-24 12:30 版，SHA-256 `b67bd5078a67613404f7dfb9ca84a1ce44c762e6defcdf0b749c936549a04459`）：方向 C 查新与审计对象清单。
+- ModelBorders `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`：方向 A 查新，其中“测量效度锚点”一节与本页共用 Dominguez-Olmedo、Röttger、Khan 三篇锚点。
 
 ## 相关页面
 

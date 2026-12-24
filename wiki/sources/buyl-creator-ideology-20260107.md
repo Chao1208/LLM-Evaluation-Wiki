@@ -21,7 +21,7 @@ Buyl 等，npj Artificial Intelligence，2026-01-07。19 款模型用六种语�
 
 本地文件 `raw/papers/2024_Buyl_LLMs_Reflect_Ideology_of_Creators.pdf`，SHA-256 `5d8df7fd97bfe1178d2030c1d1c8038864968e7c2df4f5e0638e04d51ee144fa`。
 
-查新报告：ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`。
+查新报告：ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`。
 
 ## 相关页面
 

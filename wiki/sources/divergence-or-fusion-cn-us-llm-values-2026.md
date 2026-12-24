@@ -25,7 +25,7 @@ Divergence or Fusion? CN and US LLMs Value Comparison in An AI-Oriented Measurem
 
 方向与方向 A 一致。正文未读，可能含方差分解，是可能推翻查新结论的三处之一。
 
-相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
+相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

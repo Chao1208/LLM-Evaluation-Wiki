@@ -25,7 +25,7 @@ GPT-4o-mini、Llama-3.3、DeepSeek-V3、Qwen-3 共 4 个模型，60 个美/中�
 
 2 对 2 的模型比较却在回答层推断，属伪重复，可列为方向 C 的审计候选。
 
-相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`；ModelBorders 的 `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
+相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`；ModelBorders 的 `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

@@ -27,7 +27,7 @@ Robustness and Confounders in the Demographic Alignment of LLMs with Human Perce
 
 本地文件 `raw/papers/2025_Alipour_Robustness_Confounders_Demographic_Alignment.pdf`，SHA-256 `9e74e20539d68e2e6026ddbbabaa5d2335e3b83d91138e99a16cfa8c26c588b7`。
 
-查新报告：ModelBorders 的 `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`。
+查新报告：ModelBorders 的 `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`。
 
 ## 相关页面
 

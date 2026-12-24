@@ -25,7 +25,7 @@ Do AI Models Have Values? Measuring Cultural Value Orientations Across 30 Large 
 
 如果正文按开发者与发布年份做了分解，会覆盖方向 A 的“产地对版本”比较。这是方向 A 最大的未读风险，设计定稿前应取得全文。
 
-相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
+相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

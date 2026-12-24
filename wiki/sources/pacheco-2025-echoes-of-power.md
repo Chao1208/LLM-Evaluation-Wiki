@@ -19,13 +19,13 @@ Echoes of power: investigating geopolitical bias in US and China large language 
 
 ## 主要内容
 
-GPT-4o 对 DeepSeek-R1，50 道地缘问题，定性加定量分析。摘要称 DeepSeek 的立场更显性地偏向本国。
+按摘要：ChatGPT 与 DeepSeek 两个模型都有偏差，部分题上回答比预期更一致。产地与厂商完全混淆（仅读摘要）。
 
 ## 与 ModelBorders 的关系
 
 只有 2 个模型，产地与厂商完全混淆。
 
-相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
+相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

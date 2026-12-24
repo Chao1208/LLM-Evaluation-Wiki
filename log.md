@@ -328,9 +328,13 @@
 
 ## [2026-12-24] ingest | 方差分解与厂商产地效应、文化对齐结论识别审计查新
 
-归档 ModelBorders 两份查新报告（`project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`、`project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`）中相关度为 direct 或 partial 的论文。新建 76 个资料摘要页，更新 4 个已有摘要页（[Buyl](wiki/sources/buyl-creator-ideology-20260107.md)、[政治罗盘](wiki/sources/spinning-arrow.md)、[人口差异与标注混杂](wiki/sources/demographic-alignment-confounders.md)、[DICES 标注对齐](wiki/sources/annotation-alignment.md)），新建概念页[LLM 评测的方差分解与概化理论](wiki/concepts/llm-evaluation-variance-decomposition.md)和[文化对齐结论的识别审计与负对照](wiki/concepts/cultural-alignment-identification-audit.md)，两个已有概念页补链接。摘要页的数字转录自两份报告，未逐篇回原文复核；只读摘要或标题的论文已在页内标明阅读深度。
+归档 ModelBorders 两份查新报告（`project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`、`project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`）中相关度为 direct 或 partial 的论文。新建 76 个资料摘要页，更新 4 个已有摘要页（[Buyl](wiki/sources/buyl-creator-ideology-20260107.md)、[政治罗盘](wiki/sources/spinning-arrow.md)、[人口差异与标注混杂](wiki/sources/demographic-alignment-confounders.md)、[DICES 标注对齐](wiki/sources/annotation-alignment.md)），新建概念页[LLM 评测的方差分解与概化理论](wiki/concepts/llm-evaluation-variance-decomposition.md)和[文化对齐结论的识别审计与负对照](wiki/concepts/cultural-alignment-identification-audit.md)，两个已有概念页补链接。摘要页的数字转录自两份报告，未逐篇回原文复核；只读摘要或标题的论文已在页内标明阅读深度。
 
 本轮 65 份 PDF 和 1 份 Europe PMC 全文 XML 的 SHA-256 与查新记录一致。manifest 只追加 61 行，未重建；Pavlíček、Nguyen、Khan、Schlippe 各有同内容多文件名，note 中互相指认。7 份无 arXiv 首页戳或出版方 PDF 记为 `access: unknown` 并入 LFS，Pan & Xu 的 XML 以普通文件入库。页面生成脚本在 ModelBorders 的 `project/develop/wiki_archive/`。
 
 2026-12-24 13:20
 
+
+## [2026-12-24 13:45] 修正 | 查新报告事实核验
+- 两份查新报告改名为 2026-12-24_，82 个页面的链接同步更新。
+- 按事实核验修正 Pacheco（只按摘要转述）、Amayuelas（0.2% 只是主效应上界）、Tao（Kruskal-Wallis 只比较三个版本）、Schäfer（ACL 2025）；在识别审计概念页补充 Linde 2026。

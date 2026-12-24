@@ -25,7 +25,7 @@ Political censorship in large language models originating from China。Pan & Xu�
 
 地缘与审查类任务上产地效应明确，可作方向 A 的正对照参考。“不太敏感题”是一种负对照。推断在回答层，产地与厂商混淆。出版方 PDF 被拦截，正文取自 Europe PMC 全文 XML。
 
-相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`；ModelBorders 的 `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
+相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`；ModelBorders 的 `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

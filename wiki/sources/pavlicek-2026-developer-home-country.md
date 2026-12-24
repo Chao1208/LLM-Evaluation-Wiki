@@ -27,7 +27,7 @@ Do Large Language Models Prefer Their Developer's Home Country? A US–China Aud
 
 与方向 A 的结果形状最接近，作者明说没有做等价检验。面板里有同厂两代 Gemma3（+0.533）和 Gemma4（+0.837），相差 0.30，约为产地差的 43%，但论文把两者平均成一个开发者，两代规模也不同。没有版本项、无关信息对照和混合模型；任务是情感打分。三个本地文件 SHA-256 相同，是同一份 PDF。
 
-相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
+相关度：direct（直接相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_方差分解与厂商产地效应查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 

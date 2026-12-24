@@ -25,7 +25,7 @@ Simulated responses from large language models are weak proxies for human econom
 
 与项目持有的 GPS 数据和国家标签的作用相关；不是审计。
 
-相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
+相关度：partial（部分相关）。数字转录自ModelBorders 的 `project/survey_reports/2026-12-24_文化对齐结论识别审计查新_v1.0.html`，未在本页重新核对原文。
 
 ## 相关页面
 
