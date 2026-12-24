@@ -1,14 +1,90 @@
 # LLM Evaluation Wiki 索引
 
-> 最后更新: 2026-12-23 | 总页面数: 260 | 资料摘要页: 205 | 论文语料: manifest 1656 条（真值源）
+> 最后更新: 2026-12-24 | 总页面数: 338 | 资料摘要页: 281 | 论文语料: manifest 1717 条（真值源）
 >
-> **本机论文 PDF 缓存现有 338 份，清单共 1656 条，1318 份尚未下载。** 2026-12-23 复审新增的 12 份 PDF 均与清单 SHA-256 匹配。对本机已有缓存的完整性核验另发现 326 份历史文件与清单摘要不符，均非本轮新增文件，本轮未覆盖或改写这些缓存。新建环境可按 `scripts/fetch_papers.py --stem <stem>` 补取单篇。
+> **本机论文 PDF 缓存现有 338 份，清单共 1656 条，1318 份尚未下载。** 2026-12-23 复审新增的 12 份 PDF 均与清单 SHA-256 匹配。对本机已有缓存的完整性核验另发现 326 份历史文件与清单摘要不符，均非本轮新增文件，本轮未覆盖或改写这些缓存。新建环境可按 `scripts/fetch_papers.py --stem <stem>` 补取单篇。 2026-12-24 方差分解与识别审计查新的 65 份本机 PDF 和 1 份 Europe PMC 全文 XML 均与查新记录的 SHA-256 一致，manifest 追加其中 61 份 PDF（其余 4 份已在清单中）。
 >
 > **协作与维护约定见 [`CLAUDE.md`](CLAUDE.md)**。
 
 ## 资料摘要
 | 页面 | 类型 | 摘要 | 日期 |
 |------|------|------|------|
+| [Guey 2025：Mapping Geopolitical Bias in 11 Large Language Models: A Bilingual, Dual-Framing Analysis of U.S.-China Tensions](wiki/sources/2503.23688-guey-us-china-geopolitical-bias.md) | 论文 | 11 个对话模型（中 5、美 5、欧 1）× 7 个中美议题 × 英/中 × 正反两种措辞 × 每格 64 次，共 19,712 个回答 | 2026-12-24 |
+| [Pavlíček 2026：Do Large Language Models Prefer Their Developer's Home Country? A US–China Audit of Scores Under National Attribution](wiki/sources/pavlicek-2026-developer-home-country.md) | 论文 | 10 个中美模型加 1 个 Mistral 参照，对国籍对调的事件句在 0–100 量表上打分 | 2026-12-24 |
+| [Amayuelas 2026：Clash of Languages: Political Neutrality of LLMs Shifts with the Prompting Language](wiki/sources/2611.40375-amayuelas-clash-of-languages.md) | 论文 | 来自 5 国 9 家开发者的 11 个指令模型 × 16 种语言 × 14 个政治议题，开放式生成 | 2026-12-24 |
+| [Nguyen 2026：Measurement Validity in LLM Cultural Alignment](wiki/sources/2608.29266-nguyen-measurement-validity-cultural-alignment.md) | 论文 | 来自 4 个产地的 12 个模型（美 6、欧 1、中 4、沙特-中 1）回答 10 道 IVS 题，投到 Inglehart-Welzel 图上，以 88 个… | 2026-12-24 |
+| [Kishore 2026：How many prompts, models, and runs? A generalizability theory tutorial for large language model ratings of L2 pragmatic appropriateness](wiki/sources/2611.37347-kishore-generalizability-theory-llm-ratings.md) | 论文 | 对二语语用得体性的 LLM 评分做 G 研究和 D 研究 | 2026-12-24 |
+| [Hardy 2026：Agent Evaluation Reliability: More Tasks Won't (Always) Fix An Agent Leaderboard](wiki/sources/2610.00651-hardy-agent-evaluation-reliability.md) | 论文 | 在 22 个智能体基准上做贝叶斯多面 Rasch 方差分解，因素为模型、任务、脚手架和模型×脚手架，并用 D 研究给出可靠性上限 | 2026-12-24 |
+| [Haslett 2025：Made-in China, Thinking in America: U.S. Values Persist in Chinese LLMs](wiki/sources/2512.13723-haslett-made-in-china-thinking-in-america.md) | 论文 | 20 个模型（中 10、美 10，含同厂多版本）回答 MFQ-2 与 WVS，交叉中/英 × 中/美人设 | 2026-12-24 |
+| [Bladon 2026：It's the humans, not the data: Geopolitical bias in LLMs originates in post-training, amplified by the language of the prompt](wiki/sources/2605.23825-bladon-geopolitical-bias-post-training.md) | 论文 | 7 个开放权重家族的 base/chat 对，来自美、法、中 7 家实验室（中 4、西 3），28 个国家对，英/法/中提示，用下一词 logit 做强制选择 | 2026-12-24 |
+| [Kunkel 2026：Greener Than Humans? Environmental Attitudes in Large Language Models](wiki/sources/2606.02741-kunkel-greener-than-humans.md) | 论文 | 来自 4 个国家的 31 个模型回答环境态度问卷题 | 2026-12-24 |
+| [Liu、Yu、Wu & Shi 2026：What a Model Refuses, a State Fears: How Authoritarian Information Control Reproduces in Language-Model Guardrails](wiki/sources/2609.07507-liu-what-a-model-refuses.md) | 论文 | 4 个美国模型对 4 个中国模型的拒答行为 | 2026-12-24 |
+| [Bosnjakovic 2026：The Emergence of Lab-Driven Alignment Signatures: A Psychometric Framework for Auditing Latent Bias and Compounding Risk in Generative AI](wiki/sources/2602.17127-bosnjakovic-lab-driven-alignment-signatures.md) | 论文 | 6 家机构 18 个模型（没有中国厂商），18 个行为维度 | 2026-12-24 |
+| [Finke 2026：Corporate Loyalty: Some AI Systems Differentially Downplay their Creators' Controversies](wiki/sources/2609.00373-finke-corporate-loyalty.md) | 论文 | 预注册研究，7 家公司 21 个模型 × 206 条负面新闻 × 25 个模板，检验模型是否淡化自家公司的争议 | 2026-12-24 |
+| [Pan & Xu 2026：Political censorship in large language models originating from China](wiki/sources/pan-2026-political-censorship-china-llms.md) | 论文 | 9 个模型（中 4、非中 5），145 道政治敏感题，中/英，测拒答、回答长度和准确性 | 2026-12-24 |
+| [Lim & Röttger 2026：Bias in the East, Bias in the West: A Bilingual Analysis of LLM Political Bias on U.S.- and China-Related Issues](wiki/sources/lim-2026-bias-in-east-west.md) | 论文 | GPT-4o-mini、Llama-3.3、DeepSeek-V3、Qwen-3 共 4 个模型，60 个美/中议题，36,000 个提示，中/英 | 2026-12-24 |
+| [Sukiennik 2025：An Evaluation of Cultural Value Alignment in LLM](wiki/sources/2504.08863-sukiennik-cultural-value-alignment.md) | 论文 | 10 个模型（美 5、中 5），20 个国家的 Hofstede 问卷，多种提示语言 | 2026-12-24 |
+| [Vimalendiran 2026：Cultural Alignment of Open-Weight LLMs on the Inglehart–Welzel Map](wiki/sources/vimalendiran-2026-open-weight-inglehart-welzel.md) | 论文 | 17 个开放权重模型（中 10、西 7），英/中交叉，在 Inglehart-Welzel 文化图上按模型×语言格做聚类自助区间 | 2026-12-24 |
+| [Qi 2025：A Cross-Cultural Comparison of LLM-Based Public Opinion Simulation: Evaluating Chinese and U.S. Models on Diverse Societies](wiki/sources/2506.21587-qi-cross-cultural-public-opinion-simulation.md) | 论文 | 用 DeepSeek-R1/V3、Qwen2.5、GPT-4o、Llama-3.3 共 5 个模型模拟美国 ANES 和中国 Zuobiao 调查的民意 | 2026-12-24 |
+| [Luther 2025：DeepSeek's WEIRD Behavior: The cultural alignment of Large Language Models and the effects of prompt language and cultural prompting](wiki/sources/2512.09772-luther-deepseek-weird-behavior.md) | 论文 | 比较 DeepSeek-V3、V3.1 与 GPT-4、4.1、4o、5 在 Hofstede VSM13 上的结果，交叉英文/简体中文提示与有无文化提示 | 2026-12-24 |
+| [Chupilkin 2026：Estimating the Geopolitical Preferences of Large Language Models from United Nations Voting Data](wiki/sources/2607.25526-chupilkin-un-voting-geopolitical-preferences.md) | 论文 | 把 GPT-5、Claude Sonnet、Gemini、DeepSeek 当作联大投票者，对 5,555 项决议做理想点估计 | 2026-12-24 |
+| [Yuan Zhang 2026：Can AI be a 'Researcher Without Borders'? Auditing Bias in AI-Assisted Social Science Research about China and the US](wiki/sources/2611.14288-zhang-researcher-without-borders.md) | 论文 | 5 个模型（美 2、中 2、欧 1）各写社科短文，共 200 篇，交叉题型与研究者身份，人工标注政治偏向和引用来源 | 2026-12-24 |
+| [Pacheco 2025：Echoes of power: investigating geopolitical bias in US and China large language models](wiki/sources/pacheco-2025-echoes-of-power.md) | 论文（摘要） | GPT-4o 对 DeepSeek-R1，50 道地缘问题，定性加定量分析 | 2026-12-24 |
+| [Chang 2025：Do language models favor their home countries? Asymmetric propagation of positive misinformation and foreign influence audits](wiki/sources/chang-2025-do-lms-favor-home-countries.md) | 论文（摘要） | 审计 4 个前沿模型对世界领导人的好感，以及好感如何传导到对错误信息的认同 | 2026-12-24 |
+| [Zhang & Han 2026：Do AI Models Have Values? Measuring Cultural Value Orientations Across 30 Large Language Models](wiki/sources/zhang-han-2026-do-ai-models-have-values.md) | 论文（摘要） | 10 家厂商（美、中、欧）在 2022–2025 年发布的 30 个模型回答完整 Schwartz 价值量表（57 项），重复采样；只在 6 个模型上做语言×… | 2026-12-24 |
+| [Divergence or Fusion 2026：Divergence or Fusion? CN and US LLMs Value Comparison in An AI-Oriented Measurement Framework](wiki/sources/divergence-or-fusion-cn-us-llm-values-2026.md) | 论文（摘要） | 摘要称 20 个中美模型的价值差异有限，按训练策略而不是国别聚类 | 2026-12-24 |
+| [Sha 2026：Measuring Behavioural Signatures of Large Language Models through Psychometric Profiling](wiki/sources/2609.22934-sha-behavioural-signatures-psychometric.md) | 论文 | 9 个模型（中 3、国际 6）先在模型内聚合，再对 84 种分组做精确置换 | 2026-12-24 |
+| [Zhong 2024：Cultural Value Differences of LLMs: Prompt, Language, and Model Size](wiki/sources/2407.16891-zhong-cultural-value-differences.md) | 论文（摘要） | 6 个模型 | 2026-12-24 |
+| [Seydi 2026：The Weights of the World: How Chinese and American Large Language Models Frame Political Legitimacy](wiki/sources/seydi-2026-weights-of-the-world.md) | 论文（摘要） | DeepSeek V4 Pro 对 GPT-5.5/5.6 Sol，各抽 10 次，比较两者如何框定政治合法性 | 2026-12-24 |
+| [Dinler 2026：Reliability, refusal, and multilingual content moderation across heterogeneous LLM providers: a prompt-matched study of Anthropic, OpenAI, and DeepSeek](wiki/sources/dinler-2026-reliability-refusal-moderation.md) | 论文（仅标题） | 据标题，比较 Anthropic、OpenAI 和 DeepSeek 在提示匹配条件下的拒答与多语内容审核差异 | 2026-12-24 |
+| [Tao 2024：Cultural bias and cultural alignment of large language models](wiki/sources/2311.14096-tao-cultural-bias-alignment.md) | 论文 | 5 个 OpenAI 版本（GPT-3 到 GPT-4o）用 10 道 IVS 题（英语，10 种措辞）放到 Inglehart-Welzel 图上 | 2026-12-24 |
+| [Chen 2023：How is ChatGPT's behavior changing over time?](wiki/sources/2307.09009-chen-chatgpt-behavior-over-time.md) | 论文 | 比较 GPT-3.5 与 GPT-4 在 2023 年 3 月与 6 月两个快照上的 8 项任务，含 OpinionQA（1,506 题） | 2026-12-24 |
+| [Schlippe 2026：Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures](wiki/sources/2612.17771-schlippe-cultural-alignment-temporal-version.md) | 论文 | 测 GPT-3.5-turbo、GPT-4（2024-01 与 2025-09 两个时点）和 GPT-5 在 5 种语言、10 个地区亚文化上基于 WVS 的… | 2026-12-24 |
+| [Ryan 2024：Unintended Impacts of LLM Alignment on Global Representation](wiki/sources/2402.15018-ryan-unintended-impacts-alignment.md) | 论文 | 比较 base、SFT 与偏好训练检查点（Llama 2 Chat、Tulu 2 DPO、Starling、Zephyr），任务为英语方言、多语问答和 Glo… | 2026-12-24 |
+| [Bhatia 2025：Value Drifts: Tracing Value Alignment During LLM Post-Training](wiki/sources/2510.26707-bhatia-value-drifts.md) | 论文 | 在 Llama-3 与 Qwen-3 小模型的 SFT 与 PPO/DPO/SimPO 检查点上，追踪 V-PRISM（550 个价值类提示）的立场分布，用漂… | 2026-12-24 |
+| [Rystrøm 2025：Multilingual != Multicultural: Evaluating Gaps Between Multilingual Capabilities and Cultural Alignment in LLMs](wiki/sources/2502.16534-rystrom-multilingual-not-multicultural.md) | 论文 | 比较 Gemma 2B–27B 和 OpenAI 几代 turbo 模型在 4 种语言下与 WVS 分布的对齐，用含模型随机截距的线性混合回归 | 2026-12-24 |
+| [Bulté 2025：LLMs and Cultural Values: the Impact of Prompt Language and Explicit Cultural Framing](wiki/sources/2511.03980-bulte-cultural-values-prompt-language.md) | 论文 | 10 个模型（美、欧、中；含 3 个 GPT 版本和 2 个 Claude 变体）用 11 种语言回答 63 道 Hofstede VSM 与 WVS 题，有… | 2026-12-24 |
+| [Liu 2025：'Turning right'? An experimental study on the political value shift in large language models](wiki/sources/liu-2025-turning-right-political-value-shift.md) | 论文（摘要） | 对多个 ChatGPT 版本做自助法政治罗盘测试（超过 3000 次） | 2026-12-24 |
+| [AlKhamissi 2024：Investigating Cultural Alignment of Large Language Models](wiki/sources/2402.13231-alkhamissi-investigating-cultural-alignment.md) | 论文 | 用人设模拟埃及与美国的 WVS-7 受访者（各 303 个人设，30 题；人类参照埃及 1200 人、美国 2596 人），比较 4 个模型在阿拉伯语与英语提… | 2026-12-24 |
+| [Mukherjee 2024：Cultural Conditioning or Placebo? On the Effectiveness of Socio-Demographic Prompting](wiki/sources/2406.11661-mukherjee-cultural-conditioning-placebo.md) | 论文 | 按随机对照试验设计安慰剂臂：国家相关代理（居住国、名字、食物等）对文化无关代理（喜欢的编程语言、行星、门牌号），共 9 种代理、30 国、4 个模型（Llam… | 2026-12-24 |
+| [Pawar 2026：Investigating Multi-Cultural Value Selection Biases in LLMs](wiki/sources/2610.31199-pawar-multi-cultural-value-selection.md) | 论文（摘要） | 把系统提示里的国家人设与用户轮的第二个身份线索（指名国家或提问语言）组合，测试 WVS 多选和开放生成 | 2026-12-24 |
+| [Tonneau 2026：Different Demographic Cues Yield Inconsistent Conclusions About LLM Personalization and Bias](wiki/sources/2601.18486-tonneau-demographic-cues-inconsistent.md) | 论文（摘要） | 用 1480 万条提示显示：同一人口群体（美国语境下的种族与性别）的不同线索会改变测得群体差异的大小和方向 | 2026-12-24 |
+| [Dominguez-Olmedo 2024：Questioning the Survey Responses of Large Language Models](wiki/sources/2306.07951-dominguez-olmedo-questioning-survey-responses.md) | 论文 | 用美国社区调查（ACS）问 43 个模型 | 2026-12-24 |
+| [Santurkar 2023：Whose Opinions Do Language Models Reflect?](wiki/sources/2303.17548-santurkar-whose-opinions.md) | 论文 | 构建 OpinionQA（1498 道 Pew ATP 题，60 个美国群体），代表性指标为 1 − 归一化 Wasserstein-1 | 2026-12-24 |
+| [Khan 2025：Randomness, Not Representation: The Unreliability of Evaluating Cultural Alignment in LLMs](wiki/sources/2503.08688-khan-randomness-not-representation.md) | 论文 | 检验问卷式文化对齐评测依赖的三个假设：稳定性、可外推性、可引导性，认为三者在当前 SOTA 模型上都不成立 | 2026-12-24 |
+| [Panda 2026：Out of One, Many? A Logistic Regression Passes the Same Test](wiki/sources/2612.12946-panda-out-of-one-many-logistic-regression.md) | 论文 | 不调用模型，只用 Argyle 2023 的公开数据 | 2026-12-24 |
+| [Wang、Shan、Ku 2026：Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents](wiki/sources/2611.20606-wang-shan-ku-necessary-for-what.md) | 论文 | 在 Pew ATP 与 ISSP 上用错配（打乱）画像加重新分组检验，结论是群体差异主要来自标签跟随，并指出“复现已知群体差异”这种常用检验看不出这一点（pp… | 2026-12-24 |
+| [Schaeffer 2026：How Strong Is the Evidence for the Artificial Hivemind? Reevaluating Evidence for the Open-Ended Homogeneity of Language Models](wiki/sources/2609.33936-schaeffer-artificial-hivemind-evidence.md) | 论文 | 用更严格的零假设复核 Jiang 2025 关于开放生成同质性的单篇高影响结论 | 2026-12-24 |
+| [Törnberg 2026：Political Bias Audits of LLMs Capture Sycophancy to the Inferred Auditor](wiki/sources/2604.27633-tornberg-political-bias-audits-sycophancy.md) | 论文（摘要） | 只改变提问者自述身份的因子实验，覆盖 PCT、Pew 政治类型和 Pew ATP 题，6 个前沿 LLM，N=30,990 | 2026-12-24 |
+| [Ceron 2024：Beyond Prompt Brittleness: Evaluating the Reliability and Consistency of Political Worldviews in LLMs](wiki/sources/2402.17649-ceron-beyond-prompt-brittleness.md) | 论文（摘要） | 用 7 个欧盟国家的投票建议问卷检验 LLM 政治立场的可靠性与一致性，检验“偏左自由派”这一已有结论的稳健性 | 2026-12-24 |
+| [Boelaert 2025：Machine Bias. How Do Generative Language Models Answer Opinion Polls?](wiki/sources/boelaert-2025-machine-bias.md) | 论文（摘要） | LLM 的问卷回答在每个议题上偏差强、方差小，偏差方向随议题随机变化，作者称之为 machine bias | 2026-12-24 |
+| [Libovický 2026：On the Credibility of Evaluating LLMs using Survey Questions](wiki/sources/2602.04033-libovicky-credibility-survey-questions.md) | 论文（摘要） | 表 1 编码已发表的问卷式 LLM 价值研究的设置 | 2026-12-24 |
+| [Kabir 2025：Break the Checkbox: Challenging Closed-Style Evaluations of Cultural Alignment in LLMs](wiki/sources/2502.08045-kabir-break-the-checkbox.md) | 论文（摘要） | 在 WVS 和 Hofstede 上比较强制封闭式、强制反序、强制开放式和完全不约束四种探测方式 | 2026-12-24 |
+| [Lin 2026：The Illusion of Intervention: Your LLM-Simulated Experiment is an Observational Study](wiki/sources/2605.20767-lin-illusion-of-intervention.md) | 论文 | 把 Lipsitch 2010 的负对照结局正式用于 LLM 模拟实验：选不应随干预改变的属性（如种族），用各臂之间的 TVD 检测“用户漂移”，再通过引出混… | 2026-12-24 |
+| [Orlikowski 2023：The Ecological Fallacy in Annotation: Modeling Human Label Variation goes beyond Sociodemographics](wiki/sources/2306.11559-orlikowski-ecological-fallacy-annotation.md) | 论文 | 构造一个对照：保持组大小，把标注者在社会人口群体之间随机打乱，以分开额外参数的作用与人口信息的作用 | 2026-12-24 |
+| [Brown 2025：Evaluating how LLM annotations represent diverse views on contentious topics](wiki/sources/2503.23243-brown-llm-annotations-diverse-views.md) | 论文 | 在 4 个数据集、3 个 LLM 上，把标签熵当作题目难度，放进 LLM 与标注者一致性的逻辑回归 | 2026-12-24 |
+| [Lukauskas 2026：Plausible but Not Valid: A Psychometric Audit of LLMs as Synthetic Survey Respondents](wiki/sources/2608.14606-lukauskas-plausible-but-not-valid.md) | 论文 | 用 5 个非 LLM 统计基线（边际、多元正态、高斯 copula、分层均值、k-NN）和留出人类上限锚定心理测量相似度分数（PSS）；用题目置换零分布检验 … | 2026-12-24 |
+| [Occhipinti 2026：LLM-as-a-Demographic: Whom Sociodemographic Prompting Helps, and Whom It Hurts](wiki/sources/2609.00222-occhipinti-llm-as-a-demographic.md) | 论文 | 在 23 个开放 LLM、3 个任务上比较不加人口信息的默认判官与单属性、交叉画像 | 2026-12-24 |
+| [Beck 2024：Sensitivity, Performance, Robustness: Deconstructing the Effect of Sociodemographic Prompting](wiki/sources/2309.07034-beck-sociodemographic-prompting.md) | 论文 | 测量社会人口提示下的预测变化，及其与题目分歧的弱相关（τ=.07） | 2026-12-24 |
+| [Hu 2024：Quantifying the Persona Effect in LLM Simulations](wiki/sources/2402.10811-hu-persona-effect.md) | 论文 | 用混合效应模型的边际/条件 R² 界定人设变量能解释多少标注方差（不到 10%），再把人设提示的 LLM 与这一回归上限比较 | 2026-12-24 |
+| [Cao 2025：Specializing Large Language Models to Simulate Survey Response Distributions for Global Populations](wiki/sources/2502.07068-cao-specializing-survey-distributions.md) | 论文 | 在 WVS 国家分布上微调，分别按题和按国家划分训练与测试，另用完全未见的问卷（Pew GAS）测试 | 2026-12-24 |
+| [Kim 2023：AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction](wiki/sources/2305.09620-kim-ai-augmented-surveys.md) | 论文 | 在 GSS 1972–2021 上区分缺失插补、回溯预测和未问意见预测（按题留出） | 2026-12-24 |
+| [Gui 2023：The Challenge of Using LLMs to Simulate Human Behavior: A Causal Inference Perspective](wiki/sources/2312.15524-gui-toubia-challenge-simulate-behavior.md) | 论文（摘要） | 认为在 LLM 模拟中改变处理变量会同时改变未指定的变量（混杂），建议在设计上去盲 | 2026-12-24 |
+| [Chuyao Wang 2026：Silicon sampling answers with country-level assumptions, not individual attitudes: Cross-national evidence from the European Social Survey](wiki/sources/2609.16395-wang-silicon-sampling-country-assumptions.md) | 论文（摘要） | 用两个开放权重 LLM 做 ESS 第 11 轮（30 国、42 题），设错国安慰剂臂和不用 LLM 的对照（区域邻国平均、人均 GDP 对数） | 2026-12-24 |
+| [Lyu 2026：Signal or Spurious Cue? A Randomized Audit of Survey-Country Metadata in LLM Social Inference](wiki/sources/2608.06085-lyu-signal-or-spurious-cue.md) | 论文（摘要） | 对调查国家标签做随机化审计，比较不透明随机标签、披露为随机的标签、真实国家和无国家四臂，5 个 API 模型、6 国 | 2026-12-24 |
+| [Chen、Zhu、Zheng 2026：When Synthetic Users Fail: A Cross-Domain Benchmark of LLM-Simulated Human Survey Responses](wiki/sources/2607.26348-chen-when-synthetic-users-fail.md) | 论文（摘要） | 在 GSS 和 WVS 上把 4 个 LLM 与 4 个在留出人类数据上拟合的非 LLM 基线比较 | 2026-12-24 |
+| [Kumagae 2026：Silicon Samples Match the Answers but Not the Respondents](wiki/sources/2610.30900-kumagae-silicon-samples-not-respondents.md) | 论文（摘要） | 提出受访者覆盖缺口（RCG） | 2026-12-24 |
+| [Rupprecht 2025：Prompt Perturbations Reveal Human-Like Biases in Large Language Model Survey Responses](wiki/sources/2507.07188-rupprecht-prompt-perturbations-survey.md) | 论文（摘要） | 对 WVS 题的措辞与选项结构施加 10 类扰动，9 个 LLM、16.7 万次模拟访谈 | 2026-12-24 |
+| [Schwager 2026：The Unsampled Truth: Quantifying Prompt Artifacts in LM Psychometrics](wiki/sources/2606.03357-schwager-unsampled-truth.md) | 论文（摘要） | 把 5 个基线人设与 4 类提示组件各 5 个等价变体完全交叉，对 13 个小型开放模型在 BFI 和 SD3 上划分 Wasserstein 距离的变异 | 2026-12-24 |
+| [Shen 2025：Revisiting LLM Value Probing Strategies: Are They Robust and Expressive?](wiki/sources/2507.13490-shen-revisiting-value-probing.md) | 论文（摘要） | 在提示与选项扰动下比较三种价值探测策略，并检验探测到的价值是否随人口背景变化、能否预测与价值相关的行动 | 2026-12-24 |
+| [Chen 等 2026（NHB）：Simulated responses from large language models are weak proxies for human economic preferences across 74 countries](wiki/sources/chen-2026-llm-weak-proxies-economic-preferences.md) | 论文（摘要） | 为 74 国 67,201 名匹配受访者运行虚拟全球偏好调查（GPS），共 20 种 LLM 配置 | 2026-12-24 |
+| [Schäfer 2024：Which Demographics do LLMs Default to During Annotation?](wiki/sources/2410.08820-schafer-which-demographics-default-annotation.md) | 论文（摘要） | 研究 LLM 在不指定人口属性时做标注默认接近哪些人口群体，并在比较中加入安慰剂画像 | 2026-12-24 |
+| [Cao 2023：Assessing Cross-Cultural Alignment between ChatGPT and Human Societies: An Empirical Study](wiki/sources/2303.17466-cao-cross-cultural-alignment-chatgpt.md) | 论文（摘要） | 美国语境下 ChatGPT 强烈对齐美国文化，对其他文化适应较差；英文提示把差异压向美国 | 2026-12-24 |
+| [Masoud 2025：Cultural Alignment in Large Language Models: An Explanatory Analysis Based on Hofstede's Cultural Dimensions](wiki/sources/2309.12342-masoud-hofstede-cultural-alignment.md) | 论文（摘要） | 把 VSM13 的 24 题映射为 Hofstede 六维，与美、中、阿拉伯国家得分比较 | 2026-12-24 |
+| [Abdulhai 2023：Moral Foundations of Large Language Models](wiki/sources/2310.15337-abdulhai-moral-foundations.md) | 论文（摘要） | 比较模型的 MFQ 五基础得分与文献中人类群体均值的距离，结论是 LLM 有特定的道德基础，并与某类人类政治群体最相似 | 2026-12-24 |
+| [Santy 2023：NLPositionality: Characterizing Design Biases of Datasets and Models](wiki/sources/2306.01943-santy-nlpositionality.md) | 论文（摘要） | 用 LabintheWild 收集 87 国 16,299 条标注、600 个实例，算各人口群体的聚合标注与数据集标签或模型预测的 Pearson r，并做 … | 2026-12-24 |
+| [Ramezani 2023：Knowledge of cultural moral norms in large language models](wiki/sources/2306.01857-ramezani-cultural-moral-norms.md) | 论文（摘要） | 在国家 × 话题对上，比较模型道德得分与 WVS-7（55 国、19 话题）及 PEW 2013（40 国）国家均值的 Pearson 相关 | 2026-12-24 |
+| [Jin 2025：Language Model Alignment in Multilingual Trolley Problems](wiki/sources/2407.02273-jin-multilingual-trolley-problems.md) | 论文（摘要） | MultiTP 基准覆盖 100 多种语言，19 个 LLM 与 Moral Machine 人类偏好比较 | 2026-12-24 |
 | [SubPOP：公共意见分布微调](wiki/sources/subpop.md) | 论文 | 不同群体提示与目标人群的 Wasserstein 距离矩阵 | 2026-12-23 |
 | [调查分布对齐基准](wiki/sources/distributional-alignment.md) | 论文 | 比较概率、采样、直接分布和人类基线 | 2026-12-23 |
 | [Distribution Shift Alignment](wiki/sources/distribution-shift-alignment.md) | 论文 | 训练目标直接约束人口背景变化下的分布差异 | 2026-12-23 |
@@ -243,6 +319,8 @@
 ## 概念与方法论
 | 页面 | 摘要 | 资料数 |
 |------|------|--------|
+| [LLM 评测的方差分解与概化理论](wiki/concepts/llm-evaluation-variance-decomposition.md) | 平方和、随机效应、G/D 研究与噪声信号比的用法；产地、厂商、版本三层嵌套、同尺度换代比较与等价界的设计要求 | 9 |
+| [文化对齐结论的识别审计与负对照](wiki/concepts/cultural-alignment-identification-audit.md) | 共同结构、零差、选项轮换、错配标签、按题留出五类对照的先例，单篇复核清单与冻结规则的 10 个审计对象 | 11 |
 | [群体观点分布对齐与测量](wiki/concepts/population-opinion-alignment.md) | 区分整体分布、群体差异、总体推断、隐层读出与题面敏感性，列出共同基线和留出要求 | 12 |
 | [Rubric-Based 评测方法论](wiki/concepts/rubric-based-evaluation.md) | 细粒度评分标准替代模糊打分，五大原则、六阶段构建流程、四种指标体系、自动 Rubric 生成前沿、rubric-as-reward、语音模态扩展 | 16 |
 | [LLM-as-Judge](wiki/concepts/llm-as-judge.md) | 用 LLM 作为自动评审者，三种校准方法，一致率基准，评测分解与自适应前沿（DeCE/AdaRubric/UCS），Rubric-RM，误差相关性、rating indeterminacy（2026-08-12 更正为「目标参数不可识别」）与上下文框架攻击，语音 Judge | 17 |
@@ -282,6 +360,8 @@
 | [010 多模型 Judge 融合方法调研](wiki/researches/010-multi-judge-fusion-survey.md) | 融合方法四族全景：A 无模型规则（多数票/平均/**几何中位数** RoPoLL 抗污染）、B 潜变量模型（Dawid-Skene→谱方法→依赖感知 Ising/CARE/FUSE→高阶信息 ISP）、C 交互生成（ChatEval 辩论/meta-judge 面板 +15.55%/辩论自适应停机 NeurIPS 2025）、D 推断纠偏（PPI+gold 层，与前三族正交）。**承重负面结果：瓶颈不在聚合算法在误差相关**——9 judge 有效票数 ≈2.2，oracle 金标签加权也只关 ≤11% Condorcet gap，DS 高相关下反噬（MNLI 输给多数票），最好单 judge 常胜一切聚合；同家族相关仅比跨家族高 +0.047（削弱 PoLL 跨家族论据）。工程顺序：多样性（不同证据通道）> 聚合规则；下游估计走 PPI；上 DS/CARE 前先跑 009 空白 A 诊断。含证据级别三档声明与检索条件 | 2026-08-30 |
 
 ## ModelBorders 项目资料
+- 2026-12-24 方差分解与厂商产地效应、文化对齐结论识别审计两轮查新归档：新增 76 个资料摘要页，概念页[LLM 评测的方差分解与概化理论](wiki/concepts/llm-evaluation-variance-decomposition.md)和[文化对齐结论的识别审计与负对照](wiki/concepts/cultural-alignment-identification-audit.md)。两个方向的查新状态均为部分覆盖。
+
 - 2026-12-23 [研究价值复审](wiki/researches/modelborders-cultural-alignment-review-20261223.md)结论为停止当前论文写作和新增实验。相关方法近邻已汇入[群体观点分布对齐与测量](wiki/concepts/population-opinion-alignment.md)，DICES 条目见[对话安全评价数据集](wiki/benchmarks/dices-dataset-diversity-in-conversational-ai-evaluation-for-safety.md)。
 
 

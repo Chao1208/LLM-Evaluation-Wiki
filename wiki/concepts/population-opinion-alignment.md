@@ -2,7 +2,7 @@
 title: "群体观点分布对齐与测量"
 type: concept
 created: 2026-12-23
-updated: 2026-12-23
+updated: 2026-12-24
 tags: [调查模拟, 人口群体, 分布对齐, 测量有效性]
 sources: [2025.acl-long.1028-subpop.pdf, 2025.naacl-long.2-distributional-alignment.pdf, 2026.findings-acl.457-distribution-shift-alignment.pdf, 2026.acl-long.1583-distributional-supervision.pdf, 2026.acl-long.498-valid-survey-simulations.pdf, 2603.19002-radius.pdf, kHVzEjThKE-opinions-probe.pdf, 2024.acl-long.816-political-compass.pdf, 2306.11247-dices-dataset-diversity-in-conversational-ai-evaluation-for-safety.pdf, 2024.emnlp-main.511-annotation-alignment.pdf, 2025.findings-acl.1136-demographic-confounders.pdf, 2026.findings-eacl.107-demo-safetybench.pdf]
 ---
@@ -51,3 +51,5 @@ DICES 主分析以两组标注者对末条回答的 Q_overall 安全判断为参
 - [人口差异与标注混杂](../sources/demographic-alignment-confounders.md)
 - [隐层观点探针](../sources/opinions-probe.md)
 - [问卷格式与政治量表](../sources/spinning-arrow.md)
+- [文化对齐结论的识别审计与负对照](cultural-alignment-identification-audit.md)：五类负对照的先例与已发表结论的复核清单
+- [LLM 评测的方差分解与概化理论](llm-evaluation-variance-decomposition.md)

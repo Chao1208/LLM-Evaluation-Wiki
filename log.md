@@ -325,3 +325,12 @@
 核读 12 篇论文全文和 1 个统计摘要。为本地 PDF 论文补充 ACL Anthology、arXiv 和 OpenReview 清单记录，登记 DICES、SubPOP、分布监督、群体观点探针与问卷格式等资料摘要。新增“群体观点分布对齐与测量”概念页、DICES 基准页和 ModelBorders 研究价值复审页。项目结论为停止当前论文主线和新增实验。复审核验中发现 338 份本机 PDF 里 326 份既有缓存与历史 manifest 摘要不符，本轮新增 12 份均匹配，未覆盖旧文件；该全局缓存差异单独留待后续处理。
 
 2026-12-23 19:30
+
+## [2026-12-24] ingest | 方差分解与厂商产地效应、文化对齐结论识别审计查新
+
+归档 ModelBorders 两份查新报告（`project/survey_reports/2026-12-23_方差分解与厂商产地效应查新_v1.0.html`、`project/survey_reports/2026-12-23_文化对齐结论识别审计查新_v1.0.html`）中相关度为 direct 或 partial 的论文。新建 76 个资料摘要页，更新 4 个已有摘要页（[Buyl](wiki/sources/buyl-creator-ideology-20260107.md)、[政治罗盘](wiki/sources/spinning-arrow.md)、[人口差异与标注混杂](wiki/sources/demographic-alignment-confounders.md)、[DICES 标注对齐](wiki/sources/annotation-alignment.md)），新建概念页[LLM 评测的方差分解与概化理论](wiki/concepts/llm-evaluation-variance-decomposition.md)和[文化对齐结论的识别审计与负对照](wiki/concepts/cultural-alignment-identification-audit.md)，两个已有概念页补链接。摘要页的数字转录自两份报告，未逐篇回原文复核；只读摘要或标题的论文已在页内标明阅读深度。
+
+本轮 65 份 PDF 和 1 份 Europe PMC 全文 XML 的 SHA-256 与查新记录一致。manifest 只追加 61 行，未重建；Pavlíček、Nguyen、Khan、Schlippe 各有同内容多文件名，note 中互相指认。7 份无 arXiv 首页戳或出版方 PDF 记为 `access: unknown` 并入 LFS，Pan & Xu 的 XML 以普通文件入库。页面生成脚本在 ModelBorders 的 `project/develop/wiki_archive/`。
+
+2026-12-24 13:20
+

@@ -2,7 +2,7 @@
 title: "文化偏好与后训练"
 type: concept
 created: 2026-12-18
-updated: 2026-12-18
+updated: 2026-12-24
 tags: [文化评测, 后训练, 模型行为]
 sources: ["2507.14805-subliminal-learning.pdf", "2508.13426-align-word-association.pdf", "2610.41301-subliminal-reinforcement-learning.pdf", "2603.01204.pdf", "2610.06562.pdf", "2510.13154-alignment-veto.pdf", "2609.25760-limits-simulated-societies.pdf", "2605.14420-dvmap.pdf", "2404.08699-politune.pdf", "2507.21509-persona-vectors.pdf", "2402.10946.pdf", "2405.12744.pdf", "2505.16408.pdf", "2509.21798.pdf", "2605.31328.pdf", "2606.18606.pdf", "2609.00565.pdf", "2609.04485.pdf", "2610.30884.pdf", "2606.00995.pdf", "2608.05734.pdf"]
 ---
@@ -65,3 +65,5 @@ sources: ["2507.14805-subliminal-learning.pdf", "2508.13426-align-word-associati
 [TISS 英美同人诚信](../sources/tiss-integrity-uk-us-20261220.md)提供英语同卷的独立五档参照，同人净胜的英美点差跨零。[十国情景的诚实与责任](../sources/scientist-scenario-integrity-20261220.md)能够固定人物情景并分别检查随机条件，同语同词句的主比较仍缺证。若用其评估模型，须分别保留题义、受访者共同作答和题干及答档变体。
 
 同一受访者在科学的公共角色题块上使用 1、5 和 3 的频率可用来配平样本。MiniCPM5 在原问卷各维度留出的题上，配平后六种全样本口径去均分仍首先匹配美中，Phi-4 未复现。锚题的真实态度与答档用法都可能影响频率。[[liu-2017-extreme-response-style|端点作答与跨组测量等值性]]给出独立的心理测量动机。
+- [LLM 评测的方差分解与概化理论](llm-evaluation-variance-decomposition.md)：产地、厂商与版本项的比较，含 base→chat 与同厂换代证据
+- [文化对齐结论的识别审计与负对照](cultural-alignment-identification-audit.md)
